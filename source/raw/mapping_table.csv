@@ -1,0 +1,911 @@
+original_diagnosis,n_cases,pass1_category,final_category
+Drug-induced ANCA vasculitis secondary to hydralazine,1,ANCA-associated vasculitis,ANCA-associated vasculitis
+ANCA-associated vasculitis induced by propylthiouracil (PTU),1,ANCA-associated vasculitis,ANCA-associated vasculitis
+Achalasia type II,1,Achalasia,Achalasia
+Acrodermatitis continua of Hallopeau (ACH),2,Acrodermatitis continua of Hallopeau,Acrodermatitis continua of Hallopeau
+Rifampin-induced acute renal failure due to heme pigment-related injury,1,Acute renal failure,Acute kidney injury
+Acute lymphoblastic leukemia relapse,1,Acute lymphoblastic leukemia,Acute lymphoblastic leukemia
+Type 2 acute macular neuroretinopathy (AMN),1,Acute macular neuroretinopathy,Acute macular neuroretinopathy
+Acute macular neuroretinopathy (AMN),1,Acute macular neuroretinopathy,Acute macular neuroretinopathy
+Type 2 myocardial infarction secondary to right coronary artery vasospasm,1,Type 2 myocardial infarction,Acute myocardial infarction
+Acute posterior and inferior myocardial infarction (STEMI equivalent) due to saphenous vein graft occlusion,1,Acute myocardial infarction,Acute myocardial infarction
+Window-Period Acute Myocardial Infarction,1,Acute myocardial infarction,Acute myocardial infarction
+Mirror-image dextrocardia with acute inferior wall and right ventricular myocardial infarction due to proximal right coronary artery occlusion,1,Acute myocardial infarction,Acute myocardial infarction
+"Acute myocardial infarction due to critical stenosis of the proximal left anterior descending artery, presenting with de Winter ECG pattern evolving to Wellens syndrome",1,Acute myocardial infarction,Acute myocardial infarction
+Acute non–ST-segment elevation myocardial infarction (NSTEMI) with Aslanger pattern,1,Non-ST-elevation myocardial infarction,Acute myocardial infarction
+Recurrent plaque erosion presenting as Non-ST-segment elevation myocardial infarction (NSTEMI),1,Non-ST-elevation myocardial infarction,Acute myocardial infarction
+Loperamide-induced acute pancreatitis with associated pancreatic duct leak,1,Acute pancreatitis,Acute pancreatitis
+Linagliptin-induced acute pancreatitis,1,Acute pancreatitis,Acute pancreatitis
+Acute pancreatitis with renal failure,1,Acute pancreatitis,Acute pancreatitis
+Acute-on-chronic liver failure due to acute hepatitis C virus infection,1,Acute-on-chronic liver failure,Acute-on-chronic liver failure
+Catastrophic Adult-onset Still Disease (AOSD) with secondary hemophagocytic lymphohistiocytosis/macrophage activation syndrome (MAS),1,Adult-onset Still disease,Adult-onset Still disease
+Autosomal dominant Alport syndrome,1,Alport syndrome,Alport syndrome
+Primary systemic (AL) amyloidosis,1,AL amyloidosis,"Amyloidosis, AL"
+Localized light chain amyloidosis (AL) of the lacrimal sac,1,AL amyloidosis,"Amyloidosis, AL"
+Hepatic AL (light-chain) amyloidosis,1,AL amyloidosis,"Amyloidosis, AL"
+Nodular amyloid,1,Nodular amyloidosis,"Amyloidosis, other specified"
+Bullous amyloidosis,1,Bullous amyloidosis,"Amyloidosis, other specified"
+Systemic transthyretin amyloidosis acquired through domino liver transplantation,1,Transthyretin amyloidosis,"Amyloidosis, transthyretin"
+Hereditary transthyretin cardiac amyloidosis (ATTRv) with Ala19Asp variant,1,Transthyretin amyloidosis,"Amyloidosis, transthyretin"
+Familial myocardial amyloidosis (transthyretin amyloidosis type [ATTR]),1,Transthyretin amyloidosis,"Amyloidosis, transthyretin"
+Giant Abdominal Aortic Aneurysm,1,Abdominal aortic aneurysm,"Aneurysm, other specified"
+Giant Coronary Artery Aneurysm (GCAA) of the obtuse marginal 1 (OM1) coronary artery,1,Coronary artery aneurysm,"Aneurysm, other specified"
+Ruptured right vertebral artery aneurysm in the setting of neurofibromatosis type-1,1,Ruptured cerebral aneurysm,"Aneurysm, other specified"
+Ascending aortic anastomosis pseudoaneurysm at the distal anastomosis of the Bentall graft,1,Aortic pseudoaneurysm,"Aneurysm, other specified"
+Ruptured aneurysm in M2 segment of left middle cerebral artery with subarachnoid hemorrhage (SAH) and Takotsubo syndrome,1,Ruptured cerebral aneurysm,"Aneurysm, other specified"
+Atypical aortic coarctation due to Takayasu arteritis with severe cardiac dysfunction,1,Aortic coarctation,Aortic coarctation
+Celiacomesenteric trunk and superior mesenteric artery dissection,1,Mesenteric artery dissection,Arterial dissection
+Idiopathic multiple peripheral arterial dissections,1,Arterial dissection,Arterial dissection
+Near-fatal asthma with type II respiratory failure and respiratory acidosis,1,Asthma,Asthma
+Adult-onset asthma (mild persistent),1,Asthma,Asthma
+Atrial flutter with 1:1 conduction,1,Atrial flutter,Atrial flutter
+Dual tachycardia: Atrial flutter with accelerated idioventricular rhythm (AIVR),1,Atrial flutter,Atrial flutter
+Atrial flutter with 1:1 conduction and QRS widening due to propafenone,1,Atrial flutter,Atrial flutter
+Flecainide-associated 2:1 atrial flutter with QRS widening due to use-dependent toxic effects,1,Atrial flutter,Atrial flutter
+Infranodal second-degree type 1 AV block,1,Second-degree atrioventricular block,Atrioventricular block
+Infrahisian Mobitz type I second-degree AV block (Wenckebach phenomenon occurring in His-Purkinje system),1,Second-degree atrioventricular block,Atrioventricular block
+LMNA-mediated atrioventricular block with tachyarrhythmias,1,Atrioventricular block,Atrioventricular block
+Slow-fast atrioventricular nodal reentry tachycardia (AVNRT),1,Atrioventricular nodal reentrant tachycardia,Atrioventricular nodal reentrant tachycardia
+Atypical Atrioventricular Nodal Reentrant Tachycardia (Atypical AVNRT),1,Atrioventricular nodal reentrant tachycardia,Atrioventricular nodal reentrant tachycardia
+Atrioventricular nodal reentrant tachycardia (AVNRT),1,Atrioventricular nodal reentrant tachycardia,Atrioventricular nodal reentrant tachycardia
+IgLON5 Antibody-Associated Sleep Disorder,1,IgLON5 antibody-associated disease,Autoimmune encephalitis
+Glial fibrillary acidic protein astrocytopathy (GFAP-A),1,GFAP astrocytopathy,Autoimmune encephalitis
+DPPX antibody-mediated autoimmune encephalitis secondary to breast cancer,1,DPPX antibody-associated autoimmune encephalitis,Autoimmune encephalitis
+Chronic lymphocytic leukemia (CLL)-associated warm autoimmune hemolytic anemia,1,Autoimmune hemolytic anemia,Autoimmune hemolytic anemia
+Williamsia spongiae/serinedens/deligens bacteremia,1,Williamsia bacteremia,Bacteremia
+Raoultella planticola bacteremia,1,Raoultella planticola bacteremia,Bacteremia
+Neisseria sicca bacteremia,1,Bacteremia,Bacteremia
+Kalamiella piersonii bacteremia,1,Bacteremia,Bacteremia
+Odoribacter splanchnicus bacteremia,1,Bacteremia,Bacteremia
+Recurrent infiltrative basal cell carcinoma,1,Basal cell carcinoma,Basal cell carcinoma
+Bayés syndrome (Advanced interatrial block with paroxysmal atrial arrhythmias),1,Bayés syndrome,Bayés syndrome
+Advanced interatrial block (IAB) with Bayés syndrome,1,Bayés syndrome,Bayés syndrome
+Neuro-Behçet Disease,1,Neuro-Behçet disease,Behçet disease
+Cutaneous meningeal heterotopia (CMH),1,Cutaneous meningeal heterotopia,"Benign skin tumor or nevus, other specified"
+Nevus comedonicus,1,Nevus comedonicus,"Benign skin tumor or nevus, other specified"
+Apocrine poroma,1,Apocrine poroma,"Benign skin tumor or nevus, other specified"
+Porokeratotic eccrine ostial and dermal duct nevus (PEODDN),1,Porokeratotic eccrine ostial and dermal duct nevus,"Benign skin tumor or nevus, other specified"
+Tumors of the follicular infundibulum (TFI),1,Tumor of follicular infundibulum,"Benign skin tumor or nevus, other specified"
+Fibrous cephalic plaque (FCP) associated with tuberous sclerosis complex (TSC),1,Fibrous cephalic plaque,"Benign skin tumor or nevus, other specified"
+Lentiginous junctional nevus with atypia,1,Junctional nevus,"Benign skin tumor or nevus, other specified"
+Bullous pilomatricoma,1,Pilomatricoma,"Benign skin tumor or nevus, other specified"
+Benign lymphangioendothelioma (BLAE),1,Benign lymphangioendothelioma,"Benign skin tumor or nevus, other specified"
+Eruptive disseminated Spitz nevi,1,Spitz nevus,"Benign skin tumor or nevus, other specified"
+Intranasal steatocystoma simplex,1,Steatocystoma,"Benign skin tumor or nevus, other specified"
+Mucinous nevus,1,Mucinous nevus,"Benign skin tumor or nevus, other specified"
+Severely atypical pigmented epithelioid cell melanocytic proliferation of indeterminate malignant potential,1,Atypical melanocytic proliferation,"Benign skin tumor or nevus, other specified"
+Atypical epidermolysis bullosa nevus (benign),1,Epidermolysis bullosa nevus,"Benign skin tumor or nevus, other specified"
+Pigmented onychomatricoma,1,Onychomatricoma,"Benign skin tumor or nevus, other specified"
+Hair follicle nevus,1,Hair follicle nevus,"Benign skin tumor or nevus, other specified"
+Eruptive syringomas,1,Syringoma,"Benign skin tumor or nevus, other specified"
+Acantholytic dyskeratotic epidermal nevus (ADEN)-like lesion,1,Acantholytic dyskeratotic epidermal nevus,"Benign skin tumor or nevus, other specified"
+Squamous inclusion cyst in cervical lymph node,1,Squamous inclusion cyst,"Benign skin tumor or nevus, other specified"
+Left maxillary giant cell reparative granuloma (GCRG),1,Giant cell reparative granuloma,"Benign tumor, other specified"
+Nevocytic ciliary body nevus with extrascleral extension,1,Ciliary body nevus,"Benign tumor, other specified"
+Neurocristic hamartoma,1,Neurocristic hamartoma,"Benign tumor, other specified"
+Giant cell tumor of soft tissue (GCT-ST),1,Giant cell tumor of soft tissue,"Benign tumor, other specified"
+Hemosiderotic fibrolipomatous tumor (HFLT),1,Hemosiderotic fibrolipomatous tumor,"Benign tumor, other specified"
+Conjunctival papilloma,1,Conjunctival papilloma,"Benign tumor, other specified"
+Umbilical mucosal polyp,1,Umbilical mucosal polyp,"Benign tumor, other specified"
+Exophytic Schneiderian papilloma,1,Schneiderian papilloma,"Benign tumor, other specified"
+Spindle cell lipoma (SCL) with focal intramuscular involvement,1,Spindle cell lipoma,"Benign tumor, other specified"
+Ciliary body myxoma,1,Ciliary body myxoma,"Benign tumor, other specified"
+Rhabdomyomatous mesenchymal hamartoma (RMH) of the cartilaginous portion of the eustachian tube,1,Rhabdomyomatous mesenchymal hamartoma,"Benign tumor, other specified"
+Perivascular endothelial carcinoma (PEComa) of the liver,1,Perivascular epithelioid cell tumor,"Benign tumor, other specified"
+Interatrial septal lipoma causing Superior Vena Cava (SVC) compression,1,Interatrial septal lipoma,"Benign tumor, other specified"
+Tubal angiomyofibroblastoma,1,Angiomyofibroblastoma,"Benign tumor, other specified"
+Intradural extramedullary tailgut cyst,1,Tailgut cyst,"Benign tumor, other specified"
+Myoid Hamartoma of the breast (MHB),1,Myoid hamartoma of the breast,"Benign tumor, other specified"
+Mediastinal bronchogenic cyst infection,1,Bronchogenic cyst,"Benign tumor, other specified"
+Spindle cell hemangioendothelioma (SCH) of the spinal cord,1,Spindle cell hemangioendothelioma,"Benign tumor, other specified"
+Leiomyomatosis peritonealis disseminata (LPD) with endometriosis,1,Leiomyomatosis peritonealis disseminata,"Benign tumor, other specified"
+FH-deficient uterine leiomyoma,1,Uterine leiomyoma,"Benign tumor, other specified"
+Intraneural perineurioma of the left sciatic nerve,1,Perineurioma,"Benign tumor, other specified"
+Serous cystadenoma of the epididymis with concurrent hydrocele testis,1,Serous cystadenoma of the epididymis,"Benign tumor, other specified"
+Angiomyolipoma with epithelial cysts (AMLEC),1,Angiomyolipoma with epithelial cysts,"Benign tumor, other specified"
+Elastofibroma with concurrent aortic stenosis,1,Elastofibroma,"Benign tumor, other specified"
+Bidirectional ventricular tachycardia due to digoxin effect with concurrent hypokalemia,1,Bidirectional ventricular tachycardia,Bidirectional ventricular tachycardia
+Bidirectional ventricular tachycardia due to aconitine poisoning,1,Bidirectional ventricular tachycardia,Bidirectional ventricular tachycardia
+Bidirectional ventricular tachycardia (BVT) induced by cocaine use with associated myocardial injury,1,Bidirectional ventricular tachycardia,Bidirectional ventricular tachycardia
+Spontaneous bladder rupture,1,Bladder rupture,Bladder rupture
+Spontaneous rupture of the bladder (SRUB) with peritonitis,1,Bladder rupture,Bladder rupture
+Gas-containing brain abscess,1,Brain abscess,Brain abscess
+Telangiectatic metastatic breast carcinoma (TMBC),1,Breast carcinoma,Breast carcinoma
+Primary invasive lobular breast carcinoma in heterotopic cutaneous breast tissue,1,Invasive lobular carcinoma of the breast,Breast carcinoma
+Carcinoma erysipelatoides arising from triple-negative breast cancer,1,Carcinoma erysipelatoides,Breast carcinoma
+Primary acinic cell carcinoma of the breast,1,Breast acinic cell carcinoma,Breast carcinoma
+Brucella melitensis soft tissue abscess related to ventriculoperitoneal shunt,1,Brucellosis,Brucellosis
+Secondary Budd-Chiari syndrome caused by compression of suprahepatic inferior vena cava due to bile accumulation in liver caudate lobe,1,Budd-Chiari syndrome,Budd-Chiari syndrome
+Giant bullous emphysema with infected lung bulla secondary to chronic right bronchial foreign body (coin),1,Bullous emphysema,Bullous emphysema
+Heroin-induced bullous emphysema,1,Bullous emphysema,Bullous emphysema
+"Overlap of bullous pemphigoid, anti-p200 pemphigoid, and anti-laminin-332 mucous membrane pemphigoid with anti-CNTN1-positive inflammatory polyneuropathy",1,Bullous pemphigoid,Bullous pemphigoid
+Mucous membrane pemphigoid (MMP),1,Mucous membrane pemphigoid,Bullous pemphigoid
+Dyshidrosiform pemphigoid,1,Dyshidrosiform pemphigoid,Bullous pemphigoid
+Trifascicular heart block (Bifascicular block with first-degree AV block progressing to complete heart block),1,Trifascicular block,Bundle branch block
+Bifascicular block with infra-Hisian Wenckebach block,1,Bifascicular block,Bundle branch block
+"Complete right bundle-branch block (CRBBB) with left anterior fascicular block (LAFB), with an apparent change to CRBBB with left posterior fascicular block (LPFB) due to lead reversal error",1,Bifascicular block,Bundle branch block
+Right Bundle Branch Block (RBBB) with cardiac arrest due to hypoxemia from COPD exacerbation,1,Right bundle branch block,Bundle branch block
+Trifascicular block (Right bundle-branch block with alternating left anterior and left posterior fascicular block),1,Trifascicular block,Bundle branch block
+Exercise-induced Left Bundle Branch Block (LBBB),1,Left bundle branch block,Bundle branch block
+Masquerading bundle-branch block (MBBB) with progression to advanced atrioventricular block,1,Masquerading bundle branch block,Bundle branch block
+COVID-19 with transient transmural ischemic injury due to coronary vasospasm or coronary thrombus with subsequent lysis,1,COVID-19,COVID-19
+Coronavirus Disease 2019 (COVID-19) with Acute Respiratory Distress Syndrome (ARDS),1,COVID-19,COVID-19
+COVID-19 with associated digitate papulosquamous eruption,1,COVID-19,COVID-19
+COVID-19-associated papulovesicular eruption with endotheliitis-like changes,1,COVID-19,COVID-19
+COVID-19 (SARS-CoV-2 infection),1,COVID-19,COVID-19
+COVID-19 with cardiac injury and thrombocytopenia-associated multiple organ failure (TAMOF),1,COVID-19,COVID-19
+Severe SARS-CoV-2 infection,1,COVID-19,COVID-19
+COVID-19-induced inflammatory cardiac channelopathy with refractory ventricular fibrillation,1,COVID-19,COVID-19
+Severe COVID-19 pneumonia with ARDS in pregnancy requiring V-V ECMO support,1,COVID-19,COVID-19
+Persistent SARS-CoV-2 infection in an immunocompromised patient (long COVID),1,Persistent SARS-CoV-2 infection,COVID-19
+COVID-19-related cardiac injury with diffuse myocardial necrosis,1,COVID-19,COVID-19
+Post-COVID-19 syndrome with osteoarticular and neurological manifestations,1,Post-COVID-19 syndrome,COVID-19
+Severe COVID-19 with severe renal impairment,1,COVID-19,COVID-19
+COVID-19 pneumonia with pulmonary artery pseudoaneurysm,1,COVID-19,COVID-19
+COVID-19 pneumonia in an asymptomatic patient,1,COVID-19,COVID-19
+Arrhythmogenic cardiomyopathy (AC) with biventricular involvement,1,Arrhythmogenic cardiomyopathy,"Cardiomyopathy, other specified"
+Arrhythmia-induced cardiomyopathy due to paroxysmal ectopic atrial tachycardia,1,Arrhythmia-induced cardiomyopathy,"Cardiomyopathy, other specified"
+Apical hypertrophic obstructive cardiomyopathy,1,Hypertrophic obstructive cardiomyopathy,"Cardiomyopathy, other specified"
+Dilated cardiomyopathy,1,Dilated cardiomyopathy,"Cardiomyopathy, other specified"
+Isolated Right Ventricular Takotsubo Cardiomyopathy (RV-TTC),1,Takotsubo cardiomyopathy,"Cardiomyopathy, other specified"
+Sepsis-induced cardiomyopathy (SIC) with refractory ventricular fibrillation,1,Sepsis-induced cardiomyopathy,"Cardiomyopathy, other specified"
+Cerebrospinal fluid (CSF) venous fistula causing spontaneous intracranial hypotension (SIH),1,Spontaneous intracranial hypotension,Cerebrospinal fluid leak
+Synchronous cerebrospinal fluid fistulae through the oval and round windows,1,Cerebrospinal fluid fistula,Cerebrospinal fluid leak
+Iatrogenic cerebrospinal fluid leak with pre-existing skull base defect,1,Cerebrospinal fluid leak,Cerebrospinal fluid leak
+Spinal cerebrospinal fluid leak,1,Spinal cerebrospinal fluid leak,Cerebrospinal fluid leak
+Extrahepatic cholangiocarcinoma with paraneoplastic myositis,1,Cholangiocarcinoma,Cholangiocarcinoma
+Intrahepatic cholangiocarcinoma (iCCA) with necrosis,1,Cholangiocarcinoma,Cholangiocarcinoma
+Clivus chordoma associated with Tuberous Sclerosis Complex (TSC),1,Chordoma,Chordoma
+Chronic inflammatory demyelinating polyneuropathy with monoclonal gammopathy of undetermined significance (CIDP-MGUS),1,Chronic inflammatory demyelinating polyneuropathy,Chronic inflammatory demyelinating polyneuropathy
+Focal variant of Chronic Inflammatory Demyelinating Polyneuropathy (CIDP) affecting transplanted sciatic nerve,1,Chronic inflammatory demyelinating polyneuropathy,Chronic inflammatory demyelinating polyneuropathy
+End-stage renal disease,1,End-stage renal disease,Chronic kidney disease
+Chronic myeloid leukemia (CML),1,Chronic myeloid leukemia,Chronic myeloid leukemia
+Chronic Myelogenous Leukemia in Lymphoid Blast Crisis,1,Chronic myeloid leukemia,Chronic myeloid leukemia
+Chronic idiopathic urticaria (CIU) due to methylisothiazolinone contact sensitization,1,Chronic spontaneous urticaria,Chronic spontaneous urticaria
+Chronic Spontaneous Urticaria (CSU),1,Chronic spontaneous urticaria,Chronic spontaneous urticaria
+Disseminated Coccidioidomycosis with endovascular invasion,1,Coccidioidomycosis,Coccidioidomycosis
+Coccidioides meningitis presenting as pseudosubarachnoid hemorrhage,1,Coccidioidal meningitis,Coccidioidomycosis
+Stage 3c (pT4a pN2a M0) Sarcomatoid Carcinoma of the sigmoid colon,1,Colon sarcomatoid carcinoma,Colon adenocarcinoma
+Mucinous (colloid) adenocarcinoma of the colon with peritoneal metastasis,1,Colon adenocarcinoma,Colon adenocarcinoma
+Cecal adenocarcinoma with malignant bowel obstruction and hepatic metastases,1,Colon adenocarcinoma,Colon adenocarcinoma
+Cutaneous metastatic mucinous carcinoma from rectal carcinoma,1,Rectal carcinoma,Colorectal cancer
+Acute Lower-Extremity Posterior Compartment Syndrome,1,Acute compartment syndrome,Compartment syndrome
+Non-traumatic acute bilateral compartment syndrome with rhabdomyolysis,1,Acute compartment syndrome,Compartment syndrome
+Three-vessel obstructive coronary artery disease,1,Coronary artery disease,Coronary artery disease
+Coronary Artery Disease (CAD) with Giant R-wave Syndrome,1,Coronary artery disease,Coronary artery disease
+De novo Crohn disease,1,Crohn disease,Crohn disease
+Primary cutaneous cryptococcosis (PCC),1,Cutaneous cryptococcosis,Cryptococcosis
+Cryptococcemia due to Cryptococcus neoformans,1,Cryptococcosis,Cryptococcosis
+Pagetoid reticulosis (Woringer-Kolopp disease),1,Pagetoid reticulosis,Cutaneous T-cell lymphoma
+CD8-positive granulomatous cutaneous T-cell lymphoma,1,Granulomatous cutaneous T-cell lymphoma,Cutaneous T-cell lymphoma
+Cutaneous T-cell lymphoma (CTCL) stage IIIB (T2N0M0B2),1,Cutaneous T-cell lymphoma,Cutaneous T-cell lymphoma
+"Rosacea-like angiosarcoma (Cutaneous angiosarcoma, stage IIB - T2aN0M0G2)",1,Cutaneous angiosarcoma,Cutaneous angiosarcoma
+Cutaneous angiosarcoma,1,Cutaneous angiosarcoma,Cutaneous angiosarcoma
+Pyoderma with Staphylococcus simulans,1,Pyoderma,"Cutaneous infection, other specified"
+Demodex folliculorum–associated spinulosus,1,Demodex infestation,"Cutaneous infection, other specified"
+Cytomegalovirus (CMV) cutaneous ulcers,1,Cytomegalovirus infection,Cytomegalovirus infection
+Cutaneous cytomegalovirus (CMV) infection,1,Cytomegalovirus infection,Cytomegalovirus infection
+Multidrug-resistant Cytomegalovirus (CMV) infection,1,Cytomegalovirus infection,Cytomegalovirus infection
+Cytomegalovirus (CMV) Proctitis,1,Cytomegalovirus proctitis,Cytomegalovirus infection
+Cytomegalovirus-induced duodenal ulcer in an AIDS patient,1,Cytomegalovirus duodenal ulcer,Cytomegalovirus infection
+Dengue myocarditis,1,Dengue virus infection,Dengue virus infection
+Dengue virus serotype 1 infection complicated by rhabdomyolysis,1,Dengue virus infection,Dengue virus infection
+Antimelanoma differentiation associated gene 5 clinically amyopathic dermatomyositis,1,Clinically amyopathic dermatomyositis,Dermatomyositis
+Drug-induced dermatomyositis secondary to ipilimumab therapy,1,Dermatomyositis,Dermatomyositis
+Anti-TIF-1γ juvenile dermatomyositis (JDM),1,Juvenile dermatomyositis,Dermatomyositis
+Hydroxyurea-induced dermatomyositis-like eruption,1,Dermatomyositis,Dermatomyositis
+Secukinumab-induced dermatomyositis exacerbation,1,Dermatomyositis,Dermatomyositis
+Wong-type Dermatomyositis,1,Dermatomyositis,Dermatomyositis
+Extensive dermatophytosis due to autosomal recessive CARD9 deficiency (homozygous Q289X mutation),1,Dermatophytosis,Dermatophytosis
+Dermatophyte infection due to Trichophyton interdigitale,1,Dermatophytosis,Dermatophytosis
+Euglycemic Diabetic Ketoacidosis,1,Diabetic ketoacidosis,"Diabetes mellitus, acute complication"
+Lymphomatosis cerebri variant of diffuse large B-cell lymphoma (DLBCL),1,Diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma
+Richter's transformation presenting as penile ulcer (transformation of chronic lymphocytic leukemia to diffuse large B-cell lymphoma),1,Richter transformation,Diffuse large B-cell lymphoma
+CD5+ Diffuse Large B-Cell Lymphoma presenting as Cavernous Sinus Syndrome,1,Diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma
+Posttransplant lymphoproliferative disorder (PTLD) - EBV-negative diffuse large B-cell lymphoma,1,Diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma
+CD5-positive diffuse large B-cell lymphoma,1,Diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma
+HIV-associated diffuse large B-cell lymphoma of the spleen,1,Diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma
+Diffuse large B-cell lymphoma,1,Diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma
+Iberogast®-associated drug-induced liver injury,1,Drug-induced liver injury,Drug-induced liver injury
+Irritant (popper) contact dermatitis,1,Irritant contact dermatitis,"Eczema / dermatitis, other specified"
+Drug-induced eczematous dermatitis secondary to secukinumab therapy,1,Eczematous dermatitis,"Eczema / dermatitis, other specified"
+Very severe chronic atopic hand eczema with moderate to severe atopic dermatitis,1,Atopic dermatitis,"Eczema / dermatitis, other specified"
+Iatrogenic hypercalcemia,1,Hypercalcemia,"Electrolyte disorder, other specified"
+Hypomagnesemia secondary to glucose-mediated osmotic diuresis,1,Hypomagnesemia,"Electrolyte disorder, other specified"
+Type B lactic acidosis secondary to diffuse large B-cell lymphoma,1,Type B lactic acidosis,"Electrolyte disorder, other specified"
+Severe hypokalemia in the setting of anorexia nervosa,1,Hypokalemia,"Electrolyte disorder, other specified"
+Toxic encephalopathy due to systemic absorption of topical ketamine-amitriptyline-lidocaine compound,1,Toxic encephalopathy,Encephalitis / encephalopathy
+Rhombencephalitis caused by Listeria monocytogenes,1,Rhombencephalitis,Encephalitis / encephalopathy
+Mild encephalitis with reversible splenial lesion (MERS) Type I,1,Mild encephalitis with reversible splenial lesion,Encephalitis / encephalopathy
+Tacrolimus-induced encephalopathy,1,Encephalopathy,Encephalitis / encephalopathy
+Stage IA endometrial cancer,1,Endometrial cancer,Endometrial cancer
+Primary umbilical endometriosis,1,Umbilical endometriosis,Endometriosis
+Secondary cutaneous endometriosis (SCE),1,Cutaneous endometriosis,Endometriosis
+Endophthalmitis associated with an intraocular foreign body,1,Endophthalmitis,Endophthalmitis
+Endogenous endophthalmitis with iris abscess,1,Endophthalmitis,Endophthalmitis
+Mycobacterium marinum endophthalmitis,1,Endophthalmitis,Endophthalmitis
+Epidermolysis bullosa pruriginosa (EBP),1,Epidermolysis bullosa pruriginosa,Epidermolysis bullosa
+"Junctional epidermolysis bullosa with renal and respiratory involvement (junctional EB-RR), skin and mucosa-limited variant",1,Junctional epidermolysis bullosa,Epidermolysis bullosa
+Dominant dystrophic epidermolysis bullosa (EB),1,Dystrophic epidermolysis bullosa,Epidermolysis bullosa
+Severe generalized recessive dystrophic epidermolysis bullosa (RDEB) with revertant mosaicism,1,Recessive dystrophic epidermolysis bullosa,Epidermolysis bullosa
+Abdominal epilepsy as sequela of COVID-19,1,Abdominal epilepsy,Epilepsy / seizures
+Non-convulsive seizures (NCSs),1,Non-convulsive seizures,Epilepsy / seizures
+Developmental and Epileptic Encephalopathy-94 (DEE-94) caused by pathogenic CHD2 gene variant,1,Developmental and epileptic encephalopathy 94,Epilepsy / seizures
+"Epileptic encephalopathy with polymorphic seizures, resistant form",1,Epileptic encephalopathy,Epilepsy / seizures
+Epstein-Barr virus (EBV) hepatitis,1,Epstein-Barr virus hepatitis,Epstein-Barr virus infection
+Epstein-Barr virus–associated polymorphic lymphoproliferative disorder involving the adrenal gland,1,Epstein-Barr virus-associated lymphoproliferative disorder,Epstein-Barr virus infection
+Epstein-Barr Virus (EBV) infection presenting as acute acalculous cholecystitis and hepatitis,1,Epstein-Barr virus infection,Epstein-Barr virus infection
+Epstein-Barr virus (EBV) meningoencephalitis,1,Epstein-Barr virus meningoencephalitis,Epstein-Barr virus infection
+Permanent facial palsy and mixed hearing loss secondary to aural irrigation complications,1,Facial palsy,Facial nerve palsy
+Cranial nerve 7 (CN7) paresis secondary to acute bacterial sinusitis,1,Facial nerve palsy,Facial nerve palsy
+Bilateral facial nerve palsy induced by nab-paclitaxel,1,Facial nerve palsy,Facial nerve palsy
+Right peripheral-type facial palsy due to dorsolateral pontine infarction,1,Facial palsy,Facial nerve palsy
+Left posterior fascicular ventricular tachycardia (LPF-VT) associated with anti-ERBB2 therapy,1,Fascicular ventricular tachycardia,Fascicular ventricular tachycardia
+Left posterior fascicular ventricular tachycardia with cardiac memory (T-wave memory),1,Fascicular ventricular tachycardia,Fascicular ventricular tachycardia
+Left posterior fascicular ventricular tachycardia (FVT),1,Fascicular ventricular tachycardia,Fascicular ventricular tachycardia
+"High-grade (3A) follicular lymphoma, stage IVB",1,Follicular lymphoma,Follicular lymphoma
+"Low-grade follicular lymphoma (FL), a peripheral B-cell non-Hodgkin's lymphoma",1,Follicular lymphoma,Follicular lymphoma
+Foreign body (bee stinger) embedded in the laryngeal surface of the epiglottis,1,Laryngeal foreign body,"Foreign body, other specified"
+Pharyngeal fish bone foreign body with penetration,1,Pharyngeal foreign body,"Foreign body, other specified"
+Fournier's gangrene caused by Clostridium ramosum infection,1,Fournier gangrene,Fournier gangrene
+Bouveret Syndrome,1,Bouveret syndrome,Gallstone ileus / Bouveret syndrome
+Metastatic signet ring cell gastric adenocarcinoma with Krukenberg tumor,1,Gastric adenocarcinoma,Gastric adenocarcinoma
+Gastric hyperplastic polyp with intramucosal adenocarcinoma,1,Gastric adenocarcinoma,Gastric adenocarcinoma
+HER2-positive metastatic gastric adenocarcinoma,1,Gastric adenocarcinoma,Gastric adenocarcinoma
+Nivolumab-related Giant cell arteritis (GCA),1,Giant cell arteritis,Giant cell arteritis
+Giant Cell Arteritis (GCA) induced by immune checkpoint inhibitors,1,Giant cell arteritis,Giant cell arteritis
+Glioblastoma (World Health Organization grade IV) with optic nerve invasion and intraocular extension,1,Glioblastoma,Glioblastoma
+Focal segmental necrotising immune-complex glomerulonephritis triggered by chronic LVAD infection with Corynebacterium jeikeium,1,Immune-complex glomerulonephritis,Glomerulonephritis
+Immune checkpoint inhibitor-induced crescentic glomerulonephritis with concurrent skin involvement,1,Crescentic glomerulonephritis,Glomerulonephritis
+Graves' disease with thyroid storm,1,Graves disease,Graves disease
+Multiclass drug-resistant (MDR) HIV infection during pregnancy,1,HIV infection,HIV infection
+Generalized Hailey-Hailey disease,1,Hailey-Hailey disease,Hailey-Hailey disease
+Hailey-Hailey disease (HHD),1,Hailey-Hailey disease,Hailey-Hailey disease
+Nonkeratinizing squamous cell carcinoma of the nasal mucosa with Schneiderian features,1,Nasal cavity squamous cell carcinoma,Head and neck squamous cell carcinoma
+HPV-related squamous cell carcinoma of the base of the tongue,1,Tongue squamous cell carcinoma,Head and neck squamous cell carcinoma
+Acute decompensated right heart failure due to nocturnal central hypoventilation following left medullary stroke,1,Acute right heart failure,Heart failure
+Microvenular hemangioma (MVH),1,Microvenular hemangioma,Hemangioma
+Kaposiform hemangioendothelioma (KHE) of the internal auditory canal,1,Kaposiform hemangioendothelioma,Hemangioma
+Papillary hemangioma,1,Hemangioma,Hemangioma
+Fibrofatty residua of involuted infantile hemangioma,1,Infantile hemangioma,Hemangioma
+Tufted angioma with somatic KDR mutation,1,Tufted angioma,Hemangioma
+Parathyroid hemangioma,1,Parathyroid hemangioma,Hemangioma
+Poikilodermatous plaque-like hemangioma (PPH),1,Hemangioma,Hemangioma
+Congenital disseminated pyogenic granuloma (CDPG),1,Pyogenic granuloma,Hemangioma
+Cavernous haemangioma of the liver (CHL),1,Hepatic cavernous hemangioma,Hemangioma
+Cavernous hemangioma of the sigmoid colon,1,Colonic hemangioma,Hemangioma
+Ipsilateral hemisphere hemorrhagic stroke with peripheral-type facial paralysis,1,Hemorrhagic stroke,Hemorrhagic stroke
+Ureterosciatic hernia with incarceration,1,Ureterosciatic hernia,"Hernia, other specified"
+Strangulated sciatic hernia with intestinal perforation,1,Sciatic hernia,"Hernia, other specified"
+Herpes vegetans,1,Herpes vegetans,Herpes simplex virus infection
+Varicella-zoster virus (VZV) meningoencephalitis,1,Varicella-zoster virus meningoencephalitis,Herpes zoster / varicella-zoster virus infection
+Progressive mucinous histiocytosis (PMH),1,Progressive mucinous histiocytosis,"Histiocytosis, other specified"
+Intralymphatic histiocytosis,1,Intralymphatic histiocytosis,"Histiocytosis, other specified"
+Xanthoma disseminatum,1,Xanthoma disseminatum,"Histiocytosis, other specified"
+Disseminated xanthosiderohistiocytosis (DXSH),1,Disseminated xanthosiderohistiocytosis,"Histiocytosis, other specified"
+Primary intralymphatic histiocytosis (ILH) of the larynx,1,Intralymphatic histiocytosis,"Histiocytosis, other specified"
+Progressive nodular histiocytosis (PNHC),1,Progressive nodular histiocytosis,"Histiocytosis, other specified"
+Primary oral histoplasmosis,1,Oral histoplasmosis,Histoplasmosis
+Cutaneous histoplasmosis,1,Histoplasmosis,Histoplasmosis
+Laryngeal histoplasmosis,1,Histoplasmosis,Histoplasmosis
+Subclinical hypercortisolism due to adrenal incidentaloma,1,Subclinical hypercortisolism,Hypercortisolism
+Severe Hyperkalemia,1,Hyperkalemia,Hyperkalemia
+Severe hyperkalemia due to potassium chloride overdose,1,Hyperkalemia,Hyperkalemia
+Drug-induced hyperkalemia,1,Hyperkalemia,Hyperkalemia
+Severe hyperkalemia with ECG changes,1,Hyperkalemia,Hyperkalemia
+Brown tumor secondary to primary hyperparathyroidism due to parathyroid carcinoma,1,Primary hyperparathyroidism,Hyperparathyroidism
+Hypoglossal nerve palsy secondary to sublingual space abscess,1,Hypoglossal nerve palsy,Hypoglossal nerve palsy
+Bilateral hypoglossal nerve palsy due to colorectal cancer metastases to skull base,1,Hypoglossal nerve palsy,Hypoglossal nerve palsy
+Annular epidermolytic ichthyosis (AEI),1,Annular epidermolytic ichthyosis,Ichthyosis
+IgG4-related rhinosinusitis with concurrent Streptococcus constellatus bacterial rhinosinusitis,1,IgG4-related rhinosinusitis,IgG4-related disease
+Leptomeningeal Immunoglobulin G4–Related Disease (IgG4-RD),1,IgG4-related disease,IgG4-related disease
+IgG4-related disease manifesting as mitral valve pseudotumor,1,IgG4-related disease,IgG4-related disease
+IgG4-Related Gastrointestinal Disease (IgG4-GID),1,IgG4-related disease,IgG4-related disease
+Capnocytophaga canimorsus-induced immune thrombocytopenia,1,Immune thrombocytopenia,Immune thrombocytopenia
+Acute immune thrombocytopenia (ITP),1,Immune thrombocytopenia,Immune thrombocytopenia
+Abiotrophia defectivus infectious endocarditis,1,Infective endocarditis,Infective endocarditis
+Bartonella quintana Endocarditis,1,Infective endocarditis,Infective endocarditis
+PARP inhibitor-induced interstitial lung disease (ILD),1,Interstitial lung disease,Interstitial lung disease
+Organizing pneumonia secondary to amiodarone treatment,1,Organizing pneumonia,Interstitial lung disease
+Mesalazine-induced interstitial pneumonia,1,Interstitial pneumonia,Interstitial lung disease
+Accelerated pulmonary nodulosis with bilateral pneumothoraces in rheumatoid arthritis,1,Rheumatoid pulmonary nodulosis,Interstitial lung disease
+Afatinib-induced interstitial lung disease (ILD),1,Interstitial lung disease,Interstitial lung disease
+Subacute Invasive Aspergillosis (SAIA) with pneumothorax,1,Invasive aspergillosis,Invasive aspergillosis
+Pulmonary Aspergillosis caused by Aspergillus quadrilineatus,1,Pulmonary aspergillosis,Invasive aspergillosis
+Primary cutaneous trichosporonosis caused by Trichosporon mycotoxinivorans,1,Cutaneous trichosporonosis,"Invasive fungal infection, other specified"
+Cutaneous Colletotrichum gloeosporioides infection,1,Colletotrichum infection,"Invasive fungal infection, other specified"
+Candida tropicalis meningoencephalitis,1,Candida meningoencephalitis,"Invasive fungal infection, other specified"
+Phaeohyphomycosis,1,Phaeohyphomycosis,"Invasive fungal infection, other specified"
+Cutaneous disseminated Emmonsia pasteuriana infection with cytomegalovirus (CMV) enteritis,1,Emmonsia infection,"Invasive fungal infection, other specified"
+Magnusiomyces capitatus fungemia with hepatosplenic abscesses,1,Fungemia,"Invasive fungal infection, other specified"
+Curvularia lung infection presenting as a solitary lung mass,1,Curvularia infection,"Invasive fungal infection, other specified"
+Large middle cerebral artery territory embolic stroke,1,Ischemic stroke,Ischemic stroke
+Massive subacute ischemic stroke,1,Ischemic stroke,Ischemic stroke
+Cardioembolic stroke with underlying hypercoagulable state due to metastatic breast cancer and autoimmune hemolytic anemia,1,Cardioembolic stroke,Ischemic stroke
+Acute embolic stroke due to clot formation in retained Impella graft,1,Embolic stroke,Ischemic stroke
+Gas-embolic stroke secondary to necrotizing pneumonia,1,Ischemic stroke,Ischemic stroke
+Bilateral minor embolic stroke of undetermined source (ESUS),1,Embolic stroke of undetermined source,Ischemic stroke
+Acute cerebral infarction of posterior circulation associated with vertebral artery fenestration deformity,1,Cerebral infarction,Ischemic stroke
+Ischemic and Hemorrhagic Cerebrovascular Accident with chronic vegetative state,1,Stroke,Ischemic stroke
+Multisystem Langerhans cell histiocytosis,1,Langerhans cell histiocytosis,Langerhans cell histiocytosis
+Cutaneous Langerhans cell histiocytosis (LCH) with concurrent evolving acute myeloid leukemia (AML),1,Langerhans cell histiocytosis,Langerhans cell histiocytosis
+Mixed Langerhans cell histiocytosis (LCH) and Erdheim-Chester disease (ECD) with renovascular hypertension,1,Mixed Langerhans cell histiocytosis and Erdheim-Chester disease,Langerhans cell histiocytosis
+Borderline-borderline leprosy,1,Leprosy,Leprosy
+Lepromatous leprosy with type 2 leprosy reaction (T2R),1,Lepromatous leprosy,Leprosy
+Histoid leprosy,1,Leprosy,Leprosy
+Leukocytoclastic vasculitis induced by immunotherapy (nivolumab),1,Leukocytoclastic vasculitis,Leukocytoclastic vasculitis
+COVID-19 Vaccine–Induced Cutaneous Small-Vessel Vasculitis (CSVV),1,Cutaneous small-vessel vasculitis,Leukocytoclastic vasculitis
+Thrombotic leukocytoclastic vasculitis,1,Leukocytoclastic vasculitis,Leukocytoclastic vasculitis
+Infliximab-induced leukocytoclastic vasculitis,1,Leukocytoclastic vasculitis,Leukocytoclastic vasculitis
+Inverse lichen planus,1,Lichen planus,Lichen planus
+Annular atrophic lichen planus (AALP),1,Lichen planus,Lichen planus
+Bullous lichen planus of the nails,1,Lichen planus,Lichen planus
+Listeria monocytogenes infection in a liver transplant recipient,1,Listeriosis,Listeriosis
+Listeria monocytogenes ST87 bacteremia in pregnancy,1,Listeriosis,Listeriosis
+"Disseminated Listeria monocytogenes infection (meningoencephalitis, endocarditis, and sepsis)",1,Listeriosis,Listeriosis
+Multiple liver abscesses infected by Fusobacterium necrophorum,1,Liver abscess,Liver abscess
+"Pyogenic liver abscess caused by Klebsiella oxytoca with metastatic complications (septic pulmonary embolism, right hepatic vein thrombosis, spondylodiscitis, and retroperitoneal abscess)",1,Liver abscess,Liver abscess
+Rapid weight loss-associated liver failure,1,Liver failure,Liver failure
+Long QT Syndrome (potentially congenital) with macroscopic T-wave alternans,1,Long QT syndrome,Long QT syndrome
+High-grade lung adenocarcinoma with paraneoplastic leukemoid reaction,1,Lung adenocarcinoma,Lung adenocarcinoma
+ALK-positive lung adenocarcinoma with paraneoplastic RS3PE (Remitting Seronegative Symmetrical Synovitis with Pitting Edema),1,Lung adenocarcinoma,Lung adenocarcinoma
+Lung adenocarcinoma with EML4-ALK fusion and acquired NCOA4-RET fusion,1,Lung adenocarcinoma,Lung adenocarcinoma
+ALK-positive advanced lung adenocarcinoma with transformation to small cell lung cancer,1,Lung adenocarcinoma,Lung adenocarcinoma
+ALK-rearranged lung adenocarcinoma with SCLC-like transformation in metastatic lesions,1,Lung adenocarcinoma,Lung adenocarcinoma
+"Stage IV lung adenocarcinoma with EGFR mutation (exon 19 deletion, T790M, and C797S mutations)",1,Lung adenocarcinoma,Lung adenocarcinoma
+Adenocarcinoma of the right upper lung with intracranial metastasis and MET mutations,1,Lung adenocarcinoma,Lung adenocarcinoma
+Stage IIIA lung adenocarcinoma with EGFR mutations,1,Lung adenocarcinoma,Lung adenocarcinoma
+Metastatic lung adenocarcinoma with BRAF V600E mutation,1,Lung adenocarcinoma,Lung adenocarcinoma
+Stage IV lung adenocarcinoma with MET copy number gain,1,Lung adenocarcinoma,Lung adenocarcinoma
+Stage IV lung adenocarcinoma with EGFR mutation and MET amplification,1,Lung adenocarcinoma,Lung adenocarcinoma
+Lung adenocarcinoma with MET exon 14 skipping mutation,1,Lung adenocarcinoma,Lung adenocarcinoma
+ALK-rearranged minimally invasive adenocarcinoma with atypical adenomatous hyperplasia,1,Lung adenocarcinoma,Lung adenocarcinoma
+"Pulmonary sarcomatoid carcinoma (PSC), stage IVA (cT4N2M1a)",1,Lung sarcomatoid carcinoma,"Lung cancer, other histologic type"
+"Pulmonary large-cell neuroendocrine carcinoma (LCNEC), stage cT4N2M0 (Stage IIIB)",1,Lung large-cell neuroendocrine carcinoma,"Lung cancer, other histologic type"
+Well-differentiated fetal adenocarcinoma (WDFA) with DICER1 syndrome,1,Well-differentiated fetal adenocarcinoma,"Lung cancer, other histologic type"
+Pulmonary pleomorphic carcinoma (PPC) with adrenal metastasis,1,Lung pleomorphic carcinoma,"Lung cancer, other histologic type"
+ST-segment elevation due to myocardial metastasis from squamous cell carcinoma of the lung,1,Lung squamous cell carcinoma,Lung squamous cell carcinoma
+Stage IV squamous cell lung cancer,1,Lung squamous cell carcinoma,Lung squamous cell carcinoma
+Stage IV (cT3N3M1a) Squamous Cell Carcinoma of the lung with ALK and ROS1 double rearrangement,1,Lung squamous cell carcinoma,Lung squamous cell carcinoma
+Histologic transformation of EGFR mutant lung adenocarcinoma to squamous cell carcinoma,1,Lung squamous cell carcinoma,Lung squamous cell carcinoma
+Cutaneous plasmablastic posttransplantation lymphoproliferative disorder (pPTLD),1,Posttransplant lymphoproliferative disorder,"Lymphoma, other specified"
+"Plasmablastic lymphoma (PBL), stage 1 with high-risk features",1,Plasmablastic lymphoma,"Lymphoma, other specified"
+Lymphomatoid granulomatosis grade III,1,Lymphomatoid granulomatosis,"Lymphoma, other specified"
+Leptomeningeal lymphoplasmacytic lymphoma (LPL),1,Lymphoplasmacytic lymphoma,"Lymphoma, other specified"
+Lymphomatoid Granulomatosis (LYG) Grade 3 (EBV+ B-cell lymphoma),1,Lymphomatoid granulomatosis,"Lymphoma, other specified"
+Marfan syndrome with thoracic aortic rupture,1,Marfan syndrome,Marfan syndrome
+Primary B-cell mucosa-associated lymphoid tissue (MALT) lymphoma of the iris,1,MALT lymphoma,Marginal zone lymphoma
+Extranodal marginal zone lymphoma (EMZL) of the pleura,1,Marginal zone lymphoma,Marginal zone lymphoma
+Recurrent postpartum mastitis with concurrent lactotroph hyperplasia,1,Postpartum mastitis,Mastitis
+Mature teratoma of the mandible,1,Mature teratoma,Mature cystic teratoma
+Mature cystic teratoma of the cerebellopontine angle (CPA),1,Mature cystic teratoma,Mature cystic teratoma
+Mature cystic teratoma in the posterior fossa,1,Mature cystic teratoma,Mature cystic teratoma
+Caruncular melanoma,1,Caruncular melanoma,Melanoma
+Stage IIA Malignant Melanoma with subsequent development of metastasis and a second primary melanoma,1,Melanoma,Melanoma
+Neurotropic melanoma with orbital spread,1,Melanoma,Melanoma
+Stage IIIC (T4aN3) melanoma with satellite metastases,1,Melanoma,Melanoma
+Rheumatoid meningitis,1,Rheumatoid meningitis,"Meningitis, other specified"
+Metastatic Crohn disease,2,Metastatic Crohn disease,Metastatic Crohn disease
+Secondary squamous cell carcinoma of the anterior mediastinum with unknown primary site,1,Metastatic squamous cell carcinoma of unknown primary,Metastatic cancer of unknown primary
+Generalized morphea (GM),1,Morphea,Morphea
+Pansclerotic morphea,1,Morphea,Morphea
+Immune checkpoint inhibitor-induced generalized morphea,1,Morphea,Morphea
+Silicone-associated localized scleroderma-like syndrome,1,Localized scleroderma,Morphea
+Mpox,1,Mpox,Mpox
+Severe Mpox in a patient with advanced HIV,1,Mpox,Mpox
+Concurrent pulmonary and cerebral mucormycosis,1,Mucormycosis,Mucormycosis
+Mixed mold infection with Rhizopus microsporus and Mucor racemosus causing disseminated mucormycosis,1,Mucormycosis,Mucormycosis
+Extensive angioinvasive renal mucormycosis,1,Mucormycosis,Mucormycosis
+Multisystem Inflammatory Syndrome in Children (MIS-C) following prenatal COVID-19 exposure,1,Multisystem inflammatory syndrome in children,Multisystem inflammatory syndrome
+Multisystem Inflammatory Syndrome in Children (MIS-C) with COVID-19 associated acute ischemic stroke,1,Multisystem inflammatory syndrome in children,Multisystem inflammatory syndrome
+Multisystem Inflammatory Syndrome–A (MIS-A) with Diffuse Alveolar Hemorrhage,1,Multisystem inflammatory syndrome in adults,Multisystem inflammatory syndrome
+Poikilodermatous mycosis fungoides (PMF) stage IB disease,1,Mycosis fungoides,Mycosis fungoides
+Unilesional folliculotropic mycosis fungoides,1,Folliculotropic mycosis fungoides,Mycosis fungoides
+Ichthyosiform mycosis fungoides,1,Mycosis fungoides,Mycosis fungoides
+Subacute left ventricular free wall rupture (LVFWR) complicating acute myocardial infarction,1,Left ventricular free wall rupture,Myocardial rupture
+Left Ventricular Pseudoaneurysm after Inferior Myocardial Infarction,1,Left ventricular pseudoaneurysm,Myocardial rupture
+Left ventricular free wall rupture following acute myocardial infarction,1,Ventricular free wall rupture,Myocardial rupture
+Hypertrophic cardiomyopathy-related left ventricular pseudoaneurysm,1,Left ventricular pseudoaneurysm,Myocardial rupture
+Myopericarditis,1,Myopericarditis,Myocarditis
+Fulminant Myocarditis,1,Myocarditis,Myocarditis
+Legionella myocarditis,1,Myocarditis,Myocarditis
+Sintilimab-induced myocarditis,1,Myocarditis,Myocarditis
+Myopericarditis with cardiac conduction system involvement due to monkeypox virus infection with concurrent Lyme disease,1,Myopericarditis,Myocarditis
+Fulminant giant cell myocarditis,1,Giant cell myocarditis,Myocarditis
+Definite bilateral Ménière disease,1,Ménière disease,Ménière disease
+"Intravascular NK/T-cell lymphoma, nasal type",1,NK/T-cell lymphoma,NK/T-cell lymphoma
+AIDS-related extra-nodal NK/T-cell lymphoma (ENKTCL),1,Extranodal NK/T-cell lymphoma,NK/T-cell lymphoma
+Metastatic pancreatic neuroendocrine tumor with transformation from gastrinoma to ectopic ACTH-secreting tumor,1,Pancreatic neuroendocrine tumor,Neuroendocrine tumor
+"Primary hepatic neuroendocrine tumor (PHNET), Grade 2",1,Hepatic neuroendocrine tumor,Neuroendocrine tumor
+Histiocytoid Sweet syndrome,1,Sweet syndrome,Neutrophilic dermatosis
+IBD-associated neutrophilic dermatosis with ulcerative colitis,1,Neutrophilic dermatosis,Neutrophilic dermatosis
+Mediastinal metastasis of lung cancer with bilateral pulmonary artery stenosis,1,Lung cancer,Non-small cell lung cancer
+Carcinoma of the Lung,1,Lung carcinoma,Non-small cell lung cancer
+EGFR-mutant non-small cell lung cancer (NSCLC) with T790M mutation and CNS metastases,1,Non-small cell lung cancer,Non-small cell lung cancer
+MET Exon 14 Skipping Mutation-positive Sarcomatoid Non-Small-Cell Lung Cancer,1,Non-small cell lung cancer,Non-small cell lung cancer
+MET-mutated Non-Small Cell Lung Cancer (NSCLC) with acquired resistance to crizotinib through EGFR mutation,1,Non-small cell lung cancer,Non-small cell lung cancer
+"Nonseminomatous germ cell tumor metastatic to the lymph nodes, liver and bone marrow (stage T4 N3 M1b)",1,Nonseminomatous germ cell tumor,Nonseminomatous germ cell tumor
+Disseminated Mycobacterium colombiense infection,1,Mycobacterium colombiense infection,Nontuberculous mycobacterial infection
+Disseminated Mycobacterium kansasii infection,1,Mycobacterium kansasii infection,Nontuberculous mycobacterial infection
+Vertebral osteomyelitis and discitis due to Streptococcus cristatus,1,Vertebral osteomyelitis,Osteomyelitis
+Cardiac Memory (T-wave memory),1,T-wave memory,Other specified arrhythmia or conduction disorder
+Isorhythmic atrioventricular dissociation (AVD) with atrial ectopic rhythm and junctional rhythm,1,Atrioventricular dissociation,Other specified arrhythmia or conduction disorder
+Malignant J wave syndrome,1,J wave syndrome,Other specified arrhythmia or conduction disorder
+Brugada phenocopy induced by hyperkalemia,1,Brugada phenocopy,Other specified arrhythmia or conduction disorder
+Painful Left Bundle-Branch Block (LBBB) Syndrome,1,Painful left bundle-branch block syndrome,Other specified arrhythmia or conduction disorder
+Chemotherapy-induced sinus arrhythmia with cardiotoxicity,1,Sinus arrhythmia,Other specified arrhythmia or conduction disorder
+CAR-T therapy–associated toxic reaction with grade 3 cytokine release syndrome,1,Cytokine release syndrome,Other specified autoimmune or inflammatory disorder
+Good syndrome,1,Good syndrome,Other specified autoimmune or inflammatory disorder
+Autoimmune/inflammatory syndrome induced by adjuvants (ASIA) due to poly-l-lactic acid dermal filler,1,Autoimmune/inflammatory syndrome induced by adjuvants,Other specified autoimmune or inflammatory disorder
+Overlap syndrome involving diffuse systemic sclerosis and systemic lupus erythematosus,1,Overlap syndrome,Other specified autoimmune or inflammatory disorder
+VEXAS syndrome with nonischemic cardiomyopathy,1,VEXAS syndrome,Other specified autoimmune or inflammatory disorder
+"Pancreatitis, Panniculitis, and Polyarthritis (PPP) syndrome secondary to pancreatic-venous fistula associated with intraductal papillary mucinous neoplasm (IPMN)",1,"Pancreatitis, panniculitis, and polyarthritis syndrome",Other specified autoimmune or inflammatory disorder
+Multisystem Inflammatory Syndrome after SARS-CoV-2 vaccination (MIS-V) with myocardial infarction,1,Multisystem inflammatory syndrome,Other specified autoimmune or inflammatory disorder
+Kikuchi-Fujimoto disease (KFD) complicated by hemophagocytosis and aseptic meningitis,1,Kikuchi-Fujimoto disease,Other specified autoimmune or inflammatory disorder
+Immune checkpoint inhibitor (ICI)-associated Hemophagocytic lymphohistiocytosis (HLH),1,Hemophagocytic lymphohistiocytosis,Other specified autoimmune or inflammatory disorder
+Kimura disease,1,Kimura disease,Other specified autoimmune or inflammatory disorder
+Nocardia brasiliensis skin infection,1,Nocardiosis,Other specified bacterial infection
+Cutaneous Bacillus cereus infection with bacteremia,1,Bacillus cereus infection,Other specified bacterial infection
+Edwardsiella tarda infection with empyema,1,Edwardsiella tarda infection,Other specified bacterial infection
+"Hypervirulent Klebsiella pneumoniae (hvKp) infection with multifocal manifestations including bacteremia, tibial osteomyelitis, pyogenic liver abscess, and multifocal osteomyelitis",1,Klebsiella pneumoniae infection,Other specified bacterial infection
+Severe Mycoplasma pneumoniae pneumonia (MPP) with coronary artery dilation (CAD) and necrotizing pneumonia,1,Mycoplasma pneumoniae pneumonia,Other specified bacterial infection
+"Rhodococcus equi infection causing necrotizing pneumonia, bacteremia, and brain abscess in an HIV-positive patient",1,Rhodococcus equi infection,Other specified bacterial infection
+Concurrent Campylobacter coli enteritis and Campylobacter fetus bacteremia complicated by discitis and cardiac implantable electronic device (CIED)-related endocarditis,1,Campylobacter infection,Other specified bacterial infection
+"Leptospirosis with severe pneumonia, acute kidney injury, and acute liver injury",1,Leptospirosis,Other specified bacterial infection
+"Klebsiella pneumoniae invasive syndrome with multiple organ involvement (liver, lungs, kidneys, and brain) complicated by extensive cerebral infarction and pneumocephalus",1,Klebsiella pneumoniae invasive syndrome,Other specified bacterial infection
+NDM-positive Burkholderia cepacia complex (Bcc) lower respiratory tract infection,1,Burkholderia cepacia complex infection,Other specified bacterial infection
+Relapsing fever borreliosis with neuropsychiatric manifestations,1,Relapsing fever borreliosis,Other specified bacterial infection
+Recurrent Clostridioides difficile infection (rCDI) with chronic lymphocytic leukemia (CLL),1,Clostridioides difficile infection,Other specified bacterial infection
+Mixed infection of Mycobacterium marinum and Candida dubliniensis,1,Mixed Mycobacterium marinum and Candida infection,Other specified bacterial infection
+Q fever (Coxiella burnetti infection),1,Q fever,Other specified bacterial infection
+Ostium secundum atrial septal defect (OS-ASD),1,Atrial septal defect,Other specified cardiac disorder
+Cholecystocardial syndrome (CCS) due to poorly differentiated adenocarcinoma of the pancreaticoduodenal junction,1,Cholecystocardial syndrome,Other specified cardiac disorder
+Dextroversion with left bundle branch block,1,Dextroversion,Other specified cardiac disorder
+Mirror-image dextrocardia,1,Dextrocardia,Other specified cardiac disorder
+Primary Chylopericardium,1,Chylopericardium,Other specified cardiac disorder
+Accessory mitral valve tissue (AMVT),1,Accessory mitral valve tissue,Other specified cardiac disorder
+Reversible left ventricular calcification postsepsis,1,Left ventricular calcification,Other specified cardiac disorder
+Quadricuspid aortic valve stenosis in Noonan syndrome with acromegaly,1,Quadricuspid aortic valve stenosis,Other specified cardiac disorder
+Platypnea-Orthodeoxia Syndrome due to Patent Foramen Ovale,1,Platypnea-orthodeoxia syndrome,Other specified cardiac disorder
+Massive idiopathic myocardial calcification with ANK2 gene mutation,1,Myocardial calcification,Other specified cardiac disorder
+Warfarin-induced hemopericardium,1,Hemopericardium,Other specified cardiac disorder
+Persistent left superior vena cava (PLSVC),1,Persistent left superior vena cava,Other specified cardiac disorder
+Patent foramen ovale (PFO) with flow-driven right-to-left shunting secondary to traumatic tricuspid regurgitation,1,Patent foramen ovale,Other specified cardiac disorder
+Organized thrombus formation on native bicuspid aortic valve with ascending aortic aneurysm,1,Aortic valve thrombus,Other specified cardiac disorder
+Fontan Failure with significant energy loss in the Fontan circulation pathway,1,Fontan failure,Other specified cardiac disorder
+Aortico-left ventricular tunnel (ALVT) Type II with giant aneurysm causing right coronary artery compression,1,Aortico-left ventricular tunnel,Other specified cardiac disorder
+Familial cerebral cavernous malformations,1,Cerebral cavernous malformation,Other specified cerebrovascular disorder
+Cerebral amyloid angiopathy (CAA) with concurrent immune thrombocytopenic purpura,1,Cerebral amyloid angiopathy,Other specified cerebrovascular disorder
+Reversible cerebral vasoconstriction syndrome (RCVS),1,Reversible cerebral vasoconstriction syndrome,Other specified cerebrovascular disorder
+Heterozygous HTRA1-related cerebral small vessel disease (CSVD),1,Cerebral small vessel disease,Other specified cerebrovascular disorder
+Eosinophilic angiocentric sclerosis related to IgG4 with isolated eyelid involvement,1,Eosinophilic angiocentric sclerosis,Other specified disorder
+Parkinsonian tremor-induced ECG artifacts (pseudo-arrhythmias),1,ECG artifact,Other specified disorder
+"BRASH syndrome (Bradycardia, Renal failure, AV blockade, Shock, and Hyperkalemia)",1,BRASH syndrome,Other specified disorder
+Cutaneous malakoplakia,2,Malakoplakia,Other specified disorder
+Vasovagal cardioinhibitory syncope,1,Vasovagal syncope,Other specified disorder
+Hydroxyurea-induced squamous dysplasia,1,Squamous dysplasia,Other specified disorder
+Spontaneous cervical chyle leak,1,Chyle leak,Other specified disorder
+Elevated Lipoprotein(a) causing discordance between direct and calculated LDL cholesterol measurements,1,Elevated lipoprotein(a),Other specified disorder
+Pemetrexed-induced inflammatory and sclerotic edema,1,Edema,Other specified disorder
+Pregnancy at 24 weeks gestation,1,Pregnancy,Other specified disorder
+Nivolumab-associated severe oral ulcers with GVH-like reactions,1,Oral ulcers,Other specified disorder
+Scurvy (Vitamin C Deficiency),1,Scurvy,Other specified disorder
+Klingsor Syndrome with schizophrenia,1,Klingsor syndrome,Other specified disorder
+Kennedy Class IV partially edentulous condition,1,Partial edentulism,Other specified disorder
+Benign subcutaneous emphysema,1,Subcutaneous emphysema,Other specified disorder
+Pseudohypoglycemia secondary to PEG-rhG-CSF administration in a patient with small cell lung cancer,1,Pseudohypoglycemia,Other specified disorder
+Idiopathic Systemic Capillary Leak Syndrome (ISCLS) triggered by COVID-19 infection,1,Systemic capillary leak syndrome,Other specified disorder
+Inflammatory pseudotumor of the caudate lobe of the liver caused by fish bone foreign body,1,Inflammatory pseudotumor,Other specified disorder
+Thoracic splenosis,1,Splenosis,Other specified disorder
+Thymic hyperplasia following treatment of Cushing's disease with concurrent primary hyperparathyroidism as part of Multiple Endocrine Neoplasia type 1,1,Thymic hyperplasia,Other specified disorder
+Bilateral nasopharyngeal mucopyoceles,1,Nasopharyngeal mucopyocele,"Other specified ear, nose, throat or dental disorder"
+Choanal atresia with USP9X gene mutation,1,Choanal atresia,"Other specified ear, nose, throat or dental disorder"
+Pott's puffy tumor with sinocutaneous fistula secondary to chronic sinusitis,1,Pott's puffy tumor,"Other specified ear, nose, throat or dental disorder"
+Congenital cholesteatoma with fistula formation in the setting of otomandibular syndrome,1,Congenital cholesteatoma,"Other specified ear, nose, throat or dental disorder"
+Nasopharyngeal mucocele following balloon eustachian tuboplasty (BET),1,Nasopharyngeal mucocele,"Other specified ear, nose, throat or dental disorder"
+Symptomatic apical periodontitis in tooth #17,1,Apical periodontitis,"Other specified ear, nose, throat or dental disorder"
+Suspected extracranial ectopic pituitary tissue in nasopharynx,1,Ectopic pituitary tissue,Other specified endocrine disorder
+Thyroidosis (deposition of thyroid implants following initial surgery),1,Thyroidosis,Other specified endocrine disorder
+Autoimmune Polyglandular Syndrome 2 (APS2),1,Autoimmune polyglandular syndrome type 2,Other specified endocrine disorder
+Acute dacryocystitis with secondary optic nerve injury,1,Acute dacryocystitis,Other specified eye disorder
+Drug-induced bilateral choroidal detachment,1,Choroidal detachment,Other specified eye disorder
+Synchysis scintillans with morning glory disc anomaly and chronic retinal detachment,1,Synchysis scintillans,Other specified eye disorder
+Tertiary amine-induced epithelial keratopathy,1,Keratopathy,Other specified eye disorder
+Inflammation-induced ocular neuropathy associated with SARS-CoV-2–induced panuveitis,1,Optic neuropathy,Other specified eye disorder
+Drug-induced blepharitis and ectropion associated with TNF-α inhibitors (infliximab and adalimumab),1,Blepharitis,Other specified eye disorder
+Optic nerve head drusen,1,Optic disc drusen,Other specified eye disorder
+Dupilumab-associated cicatrizing conjunctivitis,1,Cicatrizing conjunctivitis,Other specified eye disorder
+Nivolumab-associated choroidal depigmentation with disappearance of choroidal nevi,1,Choroidal depigmentation,Other specified eye disorder
+Minocycline-induced ocular pigmentation with retinal pigment epithelium structural changes,1,Ocular pigmentation,Other specified eye disorder
+Asymptomatic posterior corneal dystrophy,1,Posterior corneal dystrophy,Other specified eye disorder
+Acquired nonpigmented vitreous cyst associated with regressed neovascularization of the disc (NVD) from proliferative diabetic retinopathy,1,Vitreous cyst,Other specified eye disorder
+Juvenile-onset glaucoma with compound heterozygous LTBP2 mutations,1,Juvenile glaucoma,Other specified eye disorder
+Penetrating orbital injury due to wooden cake dowel,1,Penetrating orbital injury,Other specified eye disorder
+Mild ocular chemical injury due to electronic cigarette liquid exposure,1,Ocular chemical injury,Other specified eye disorder
+Epithelial downgrowth after Descemet membrane endothelial keratoplasty (DMEK),1,Epithelial downgrowth,Other specified eye disorder
+Raised intraocular pressure secondary to upper arm dialysis fistula with central venous occlusion,1,Ocular hypertension,Other specified eye disorder
+MPO-ANCA−associated orbital inflammatory syndrome,1,Orbital inflammatory syndrome,Other specified eye disorder
+Interface fluid syndrome (IFS) secondary to Posner Schlossman Syndrome (PSS),1,Interface fluid syndrome,Other specified eye disorder
+Bilateral ciliochoroidal detachment with transient myopia,1,Ciliochoroidal detachment,Other specified eye disorder
+Postinfectious altered bowel habits with C. difficile colonization,1,Postinfectious altered bowel habits,Other specified gastrointestinal disorder
+Chemical burns of the pharynx and esophagus due to e-cigarette injury,1,Chemical burns of pharynx and esophagus,Other specified gastrointestinal disorder
+Cricopharyngeus muscle dysfunction secondary to hypoglossal nerve stimulation therapy,1,Cricopharyngeal dysfunction,Other specified gastrointestinal disorder
+Starvation colitis,1,Starvation colitis,Other specified gastrointestinal disorder
+Duodenal perforation with retroperitoneal abscess following ERCP,1,Duodenal perforation,Other specified gastrointestinal disorder
+Sevelamer-associated gastrointestinal mucosal injury,1,Gastrointestinal mucosal injury,Other specified gastrointestinal disorder
+Emphysematous Gastritis,1,Emphysematous gastritis,Other specified gastrointestinal disorder
+Jejunal diverticulitis,1,Jejunal diverticulitis,Other specified gastrointestinal disorder
+Chronic gastric ischemia with recurrent gastric ulcers,1,Chronic gastric ischemia,Other specified gastrointestinal disorder
+Radiation-induced solitary rectal ulcer,1,Solitary rectal ulcer,Other specified gastrointestinal disorder
+Ectopic paraumbilical variceal hemorrhage with portal hypertension secondary to decompensated alcoholic cirrhosis,1,Variceal hemorrhage,Other specified gastrointestinal disorder
+Giant cystic meconium peritonitis,1,Meconium peritonitis,Other specified gastrointestinal disorder
+Phlegmonous enteritis,1,Phlegmonous enteritis,Other specified gastrointestinal disorder
+Dieulafoy's disease,1,Dieulafoy's disease,Other specified gastrointestinal disorder
+Heterotopic pancreas in the distal esophagus,1,Heterotopic pancreas,Other specified gastrointestinal disorder
+Lanthanum Carbonate Gastropathy,1,Gastropathy,Other specified gastrointestinal disorder
+Deficiency of the interleukin-36 receptor antagonist (DITRA),1,Deficiency of interleukin-36 receptor antagonist,Other specified genetic or metabolic disorder
+CTLA-4 deficiency with autoimmune choroiditis,1,CTLA-4 deficiency,Other specified genetic or metabolic disorder
+Adult-onset immunodeficiency due to IFN-γ autoantibodies,1,Adult-onset immunodeficiency due to interferon-gamma autoantibodies,Other specified genetic or metabolic disorder
+Netherton syndrome,1,Netherton syndrome,Other specified genetic or metabolic disorder
+Reed syndrome (Multiple cutaneous and uterine leiomyomatosis - MCUL),1,Reed syndrome,Other specified genetic or metabolic disorder
+Multiple hereditary infundibulocystic basal cell carcinoma syndrome (MHIBCC),1,Multiple hereditary infundibulocystic basal cell carcinoma syndrome,Other specified genetic or metabolic disorder
+Pseudo-α-galactosidase deficiency (PAGD) syndrome with mild neurocognitive disorder,1,Pseudo-alpha-galactosidase deficiency,Other specified genetic or metabolic disorder
+Cutaneous cystinosis,1,Cystinosis,Other specified genetic or metabolic disorder
+Cytotoxic T-lymphocyte antigen−4 (CTLA-4) haploinsufficiency,1,CTLA-4 haploinsufficiency,Other specified genetic or metabolic disorder
+Pseudohypoparathyroidism type Ib (confirmed by genetic testing showing broad GNAS methylation changes with loss of all maternal methylation imprints),1,Pseudohypoparathyroidism type Ib,Other specified genetic or metabolic disorder
+Compound heterozygosity for Hemoglobin Tak and Hemoglobin E with polycythemia,1,Hemoglobinopathy,Other specified genetic or metabolic disorder
+Loeys-Dietz Syndrome 5 (LDS5) confirmed by pathogenic TGFB3 variant c.427A>T (p.Arg143*),1,Loeys-Dietz syndrome,Other specified genetic or metabolic disorder
+Pyruvate Dehydrogenase Complex Deficiency (PDCD) with acute metabolic decompensation,1,Pyruvate dehydrogenase complex deficiency,Other specified genetic or metabolic disorder
+Alanine Aminotransferase (ALT) Deficiency due to compound heterozygous variants in the GPT gene,1,Alanine aminotransferase deficiency,Other specified genetic or metabolic disorder
+Mitochondrial nephropathy caused by m.3243A > G mutation in the MT-TL1 gene,1,Mitochondrial nephropathy,Other specified genetic or metabolic disorder
+Unbalanced complex chromosomal rearrangement (CCR) with 8p23.1 duplication syndrome,1,8p23.1 duplication syndrome,Other specified genetic or metabolic disorder
+Concurrent Microcephaly-capillary malformation syndrome (MIC-CAP) and Mowat-Wilson syndrome (MWS),1,Microcephaly-capillary malformation syndrome,Other specified genetic or metabolic disorder
+WDR19-related NPHP13 (Nephronophthisis 13) with Caroli disease,1,Nephronophthisis,Other specified genetic or metabolic disorder
+SCN4A-associated congenital myopathy with compound heterozygous variants: - c.1841A>T p.(Asn614Ile) - c.4420G>A p.(Ala1474Thr),1,Congenital myopathy,Other specified genetic or metabolic disorder
+Harel-Yoon syndrome (HAYOS) caused by ATAD3A gene mutation,1,Harel-Yoon syndrome,Other specified genetic or metabolic disorder
+Pachyonychia congenita type 6a (PC-k6a),1,Pachyonychia congenita,Other specified genetic or metabolic disorder
+Autosomal recessive congenital myopathy 22a (SCN4A-related skeletal muscle channelopathy) due to compound heterozygous SCN4A mutations (c.3533G>T/p.Gly1178Val and c.4216G>A/p.Ala1406Thr),1,SCN4A-related congenital myopathy,Other specified genetic or metabolic disorder
+Hereditary myopathy with early respiratory failure (HMERF),1,Hereditary myopathy with early respiratory failure,Other specified genetic or metabolic disorder
+Brittle cornea syndrome,1,Brittle cornea syndrome,Other specified genetic or metabolic disorder
+Idiopathic Hemihypertrophy (IH),1,Hemihypertrophy,Other specified genetic or metabolic disorder
+Autosomal recessive non-syndromic deafness-28 (DFNB28) with bilateral sensorineural hearing loss,1,Autosomal recessive non-syndromic deafness,Other specified genetic or metabolic disorder
+"Pseudohypoaldosteronism type II (PHAII) with associated sensory neuronopathy due to KLHL3 gene mutation (c.1582C > T, p.(Arg528Cys))",1,Pseudohypoaldosteronism type II,Other specified genetic or metabolic disorder
+Glycogen Storage Disease Type IXc,1,Glycogen storage disease,Other specified genetic or metabolic disorder
+Acute epididymal orchitis with testicular infarction caused by Pseudomonas aeruginosa infection,1,Epididymo-orchitis,Other specified genitourinary disorder
+TEMPI syndrome,1,TEMPI syndrome,Other specified hematologic disorder
+Clinical tumor lysis syndrome with severe hyperkalemia,1,Tumor lysis syndrome,Other specified hematologic disorder
+Myelodysplastic syndrome (MDS) with refractory anaemia with excess blasts-1 presenting with leukaemic vasculitis,1,Myelodysplastic syndrome,Other specified hematologic disorder
+Delayed Post-transfusion Hyperhemolysis Syndrome,1,Hyperhemolysis syndrome,Other specified hematologic disorder
+Amiodarone-induced bone marrow granuloma,1,Bone marrow granuloma,Other specified hematologic disorder
+Linezolid-induced pancytopenia,1,Pancytopenia,Other specified hematologic disorder
+Hyperviscosity Syndrome in Rheumatoid Arthritis,1,Hyperviscosity syndrome,Other specified hematologic disorder
+Severe congenital neutropenia (SCN) with hepatic abscess caused by Staphylococcus aureus,1,Congenital neutropenia,Other specified hematologic disorder
+Combined dabigatran and apixaban-induced coagulopathy with traumatic hematoma,1,Coagulopathy,Other specified hematologic disorder
+Hemolytic anemia following percutaneous coronary intervention (PCI),1,Hemolytic anemia,Other specified hematologic disorder
+Primary Hypereosinophilic Syndrome (HES),1,Hypereosinophilic syndrome,Other specified hematologic disorder
+Colonic extramedullary hematopoiesis in myelofibrosis,1,Extramedullary hematopoiesis,Other specified hematologic disorder
+"Ruptured hepatic subcapsular hematoma with active bleeding, complicated by hemorrhagic shock",1,Ruptured hepatic subcapsular hematoma,Other specified hepatobiliary or pancreatic disorder
+Complete pancreatic divisum with pancreatic-pleural fistula,1,Pancreatic divisum,Other specified hepatobiliary or pancreatic disorder
+Spontaneous Hepatic Artery Thrombosis,1,Hepatic artery thrombosis,Other specified hepatobiliary or pancreatic disorder
+FIP1L1-PDGFRA–positive chronic eosinophilic leukemia (CEL) with associated generalized eruptive histiocytosis (GEH),1,Chronic eosinophilic leukemia,Other specified leukemia
+Blastic plasmacytoid dendritic cell neoplasm (BPDCN) with polyradiculopathy,1,Blastic plasmacytoid dendritic cell neoplasm,Other specified leukemia
+Leukemia cutis secondary to juvenile myelomonocytic leukemia (JMML),1,Juvenile myelomonocytic leukemia,Other specified leukemia
+T-cell prolymphocytic leukemia (T-PLL),1,T-cell prolymphocytic leukemia,Other specified leukemia
+Histiocytic sarcoma with choroidal involvement,1,Histiocytic sarcoma,Other specified malignant neoplasm
+Syringocystadenocarcinoma papilliferum in situ (SCACPIS) arising in a precursor lesion of syringocystadenoma papilliferum (SCAP) with macular amyloidosis,1,Syringocystadenocarcinoma papilliferum,Other specified malignant neoplasm
+Pigmented extramammary Paget disease,1,Extramammary Paget disease,Other specified malignant neoplasm
+Secondary cardiac lymphoma,1,Cardiac lymphoma,Other specified malignant neoplasm
+Malignant myopericytoma,1,Malignant myopericytoma,Other specified malignant neoplasm
+Primary isolated cardiac myeloid sarcoma,1,Cardiac myeloid sarcoma,Other specified malignant neoplasm
+Primary Cardiac Synovial Sarcoma (PCSS),1,Cardiac synovial sarcoma,Other specified malignant neoplasm
+Primary Adrenal Choriocarcinoma with pulmonary metastases,1,Adrenal choriocarcinoma,Other specified malignant neoplasm
+Primary Cardiac Angiosarcoma,1,Cardiac angiosarcoma,Other specified malignant neoplasm
+Malignant perivascular epithelioid cell tumor (PEComa) of the jugular foramen,1,Malignant perivascular epithelioid cell tumor,Other specified malignant neoplasm
+Primary leiomyosarcoma of the breast,1,Breast leiomyosarcoma,Other specified malignant neoplasm
+Primary anterior mediastinum mucinous adenocarcinoma with HER-2 mutation,1,Mediastinal mucinous adenocarcinoma,Other specified malignant neoplasm
+Type I cystic pleuropulmonary blastoma (PPB),1,Pleuropulmonary blastoma,Other specified malignant neoplasm
+Gastrointestinal Stromal Tumor (GIST) of the rectum,1,Gastrointestinal stromal tumor,Other specified malignant neoplasm
+Tear of the rectus femoris muscle presenting as a pseudotumor,1,Rectus femoris tear,Other specified musculoskeletal disorder
+Axillary web syndrome (AWS),1,Axillary web syndrome,Other specified musculoskeletal disorder
+Pyomyositis of the levator scapulae muscle caused by Fusobacterium necrophorum,1,Pyomyositis,Other specified musculoskeletal disorder
+Granulomatous myositis of the cricopharyngeus muscle due to sarcoidosis,1,Granulomatous myositis,Other specified musculoskeletal disorder
+Vertebral body erosion due to tracheostomy cannula,1,Vertebral body erosion,Other specified musculoskeletal disorder
+Rhabdomyolysis associated with Relugolix,1,Rhabdomyolysis,Other specified musculoskeletal disorder
+Tumoral Calcinosis (Normophosphatemic subtype),1,Tumoral calcinosis,Other specified musculoskeletal disorder
+Diffuse idiopathic skeletal hyperostosis (DISH) with hypoglossal nerve palsy,1,Diffuse idiopathic skeletal hyperostosis,Other specified musculoskeletal disorder
+Volar dislocation of distal radioulnar joint (DRUJ),1,Distal radioulnar joint dislocation,Other specified musculoskeletal disorder
+Atypical popliteal cyst,1,Popliteal cyst,Other specified musculoskeletal disorder
+Florid cemento-osseous dysplasia (FCOD),1,Cemento-osseous dysplasia,Other specified musculoskeletal disorder
+Traumatic brain injury with early post-traumatic seizure,1,Traumatic brain injury,Other specified neurologic disorder
+Juvenile-onset neuronal intranuclear inclusion disease (NIID),1,Neuronal intranuclear inclusion disease,Other specified neurologic disorder
+Arnold nerve neuropathy due to tympanostomy tube irritation,1,Arnold nerve neuropathy,Other specified neurologic disorder
+Bilateral traumatic vidian nerve injury,1,Vidian nerve injury,Other specified neurologic disorder
+"Progressive Ataxia and Palatal Tremor (PAPT), sporadic type",1,Progressive ataxia and palatal tremor,Other specified neurologic disorder
+Transient left abducens (cranial nerve VI) nerve palsy,1,Abducens nerve palsy,Other specified neurologic disorder
+Post-stroke stereotypy secondary to acute left thalamic infarct,1,Post-stroke stereotypy,Other specified neurologic disorder
+Topical fluorouracil-induced cerebellar ataxia,1,Cerebellar ataxia,Other specified neurologic disorder
+Frontotemporal lobar degeneration–motor neuron disease (FTLD-MND),1,Frontotemporal lobar degeneration,Other specified neurologic disorder
+Complete spinal cord injury (SCI) at C4-C5 level with intramedullary hemorrhage,1,Spinal cord injury,Other specified neurologic disorder
+Anterior thalamic encephalomalacia with transsynaptic degeneration of the limbic system,1,Thalamic encephalomalacia,Other specified neurologic disorder
+Wallerian degeneration of the superior cerebellar peduncle following cerebellar hemorrhage,1,Wallerian degeneration,Other specified neurologic disorder
+Meningocele (open type of spinal dysraphism),1,Meningocele,Other specified neurologic disorder
+Atretic cephalocele,1,Atretic cephalocele,Other specified neurologic disorder
+Iatrogenic stylalgia caused by retained bony fragment in parapharyngeal space following tonsillectomy,1,Stylalgia,Other specified neurologic disorder
+Dobutamine-induced myoclonus in the setting of chronic kidney disease,1,Myoclonus,Other specified neurologic disorder
+Subacute Combined Degeneration due to Nitrous Oxide Exposure,1,Subacute combined degeneration,Other specified neurologic disorder
+Drug-induced acute dystonia caused by sacubitril/valsartan combination therapy,1,Acute dystonia,Other specified neurologic disorder
+Surfer's Myelopathy,1,Surfer's myelopathy,Other specified neurologic disorder
+Horner syndrome secondary to invasive Blastomyces pneumonia,1,Horner syndrome,Other specified neurologic disorder
+Cortical deafness caused by delayed traumatic intracerebral hematoma (DTICH),1,Cortical deafness,Other specified neurologic disorder
+Dropped Head Syndrome (DHS) - Isolated Neck Extensor Myopathy (INEM),1,Dropped head syndrome,Other specified neurologic disorder
+Spinal arachnoid cyst with spinal cord compression,1,Spinal arachnoid cyst,Other specified neurologic disorder
+Olanzapine-induced Restless Arms Syndrome (RAS),1,Restless arms syndrome,Other specified neurologic disorder
+Extrapyramidal syndromes of chronic kidney disease and dialysis (EPS-CKDD),1,Extrapyramidal syndrome,Other specified neurologic disorder
+KMT5B-related neurodevelopmental disorder caused by a novel heterozygous frameshift variant c.438_439ins[TCTT; KT192064.1:1_310] in the KMT5B gene,1,Neurodevelopmental disorder,Other specified neurologic disorder
+Secondary parkinsonism induced by mercury intoxication,1,Secondary parkinsonism,Other specified neurologic disorder
+Broca's aphasia secondary to right hemisphere stroke,1,Broca aphasia,Other specified neurologic disorder
+Dyke-Davidoff-Masson Syndrome (DDMS),1,Dyke-Davidoff-Masson syndrome,Other specified neurologic disorder
+Area postrema syndrome associated with systemic lupus erythematosus (SLE),1,Area postrema syndrome,Other specified neurologic disorder
+Subcutaneous dirofilariasis,1,Dirofilariasis,Other specified parasitic infection
+Neurocysticercosis,1,Neurocysticercosis,Other specified parasitic infection
+Disseminated protothecosis,1,Protothecosis,Other specified parasitic infection
+Co-infection with Plasmodium falciparum and Plasmodium ovale,1,Malaria,Other specified parasitic infection
+Osseous hydatidosis,1,Hydatid disease,Other specified parasitic infection
+Catatonia related to underlying Lewy body dementia,1,Catatonia,Other specified psychiatric disorder
+Schizophrenia with catatonic features and chronic intestinal pseudo-obstruction (CIPO),1,Schizophrenia,Other specified psychiatric disorder
+Academic anxiety disorder specifically related to thesis writing,1,Anxiety disorder,Other specified psychiatric disorder
+Drug-induced Fanconi syndrome,1,Fanconi syndrome,Other specified renal disorder
+Acute Oxalate Nephropathy,1,Acute oxalate nephropathy,Other specified renal disorder
+Giant perinephric abscess caused by Klebsiella pneumoniae ssp pneumoniae in a patient with decompensated liver cirrhosis,1,Perinephric abscess,Other specified renal disorder
+Cervical pneumatocele (postthyroidectomy),1,Pneumatocele,Other specified respiratory disorder
+Pulmonary Reperfusion Injury after catheter-directed thrombectomy for acute pulmonary embolism,1,Pulmonary reperfusion injury,Other specified respiratory disorder
+Diffuse panbronchiolitis (DPB),1,Diffuse panbronchiolitis,Other specified respiratory disorder
+Idiopathic Fibrosing Mediastinitis,1,Fibrosing mediastinitis,Other specified respiratory disorder
+Tracheal injury with coagulation dysfunction following thyroid surgery,1,Tracheal injury,Other specified respiratory disorder
+Traumatic hemopneumothorax with pulmonary hemorrhage,1,Hemopneumothorax,Other specified respiratory disorder
+Pseudochylothorax,1,Pseudochylothorax,Other specified respiratory disorder
+IBD-associated airways disease and inflammatory bronchiectasis,1,Bronchiectasis,Other specified respiratory disorder
+Acute toxic bronchiolitis,1,Toxic bronchiolitis,Other specified respiratory disorder
+Intralobar Pulmonary Sequestration,1,Pulmonary sequestration,Other specified respiratory disorder
+Saturday night retinopathy with orbital compression syndrome,1,Saturday night retinopathy,Other specified retinal disorder
+Enhanced S-cone syndrome (ESCS),1,Enhanced S-cone syndrome,Other specified retinal disorder
+Retinopathy associated with the use of hair dye aromatic amines (RAHDAA),1,Retinopathy associated with hair dye aromatic amines,Other specified retinal disorder
+Myopic macular pit,1,Myopic macular pit,Other specified retinal disorder
+Hyperoleon within a lamellar macular hole,1,Lamellar macular hole,Other specified retinal disorder
+Dexamethasone implant-induced retinal indentation and damage following pars plana vitrectomy with sulfur hexafluoride gas,1,Retinal injury,Other specified retinal disorder
+Pembrolizumab-induced birdshot-like chorioretinopathy,1,Birdshot chorioretinopathy,Other specified retinal disorder
+RET inhibitor-associated reversible macular outer retinal segment abnormality,1,Macular outer retinal segment abnormality,Other specified retinal disorder
+Bilateral foveal photoreceptor and retinal pigment epithelium damage secondary to repeated low-level red-light laser exposure,1,Laser-induced retinal injury,Other specified retinal disorder
+Paracentral acute middle maculopathy in sickle cell disease,1,Paracentral acute middle maculopathy,Other specified retinal disorder
+Preretinal pigmented cell growth with epiretinal membrane formation following human embryonic stem cell–derived retinal pigment epithelial cell transplantation,1,Preretinal pigmented cell growth,Other specified retinal disorder
+Central serous chorioretinopathy-related pigment epithelial detachment (CSCR-related PED),1,Central serous chorioretinopathy,Other specified retinal disorder
+Ipilimumab-associated bilateral serous retinal detachments due to choroidal vascular injury,1,Serous retinal detachment,Other specified retinal disorder
+Anastrozole-associated crystalline retinopathy,1,Crystalline retinopathy,Other specified retinal disorder
+Isolated multifocal choroidal emboli due to calcium hydroxyapatite filler injection,1,Choroidal embolism,Other specified retinal disorder
+Photic maculopathy derived from LED light exposure,1,Photic maculopathy,Other specified retinal disorder
+Scrotal ulceration secondary to induction chemotherapy with ATRA,1,Scrotal ulceration,Other specified skin disorder
+Segmental stiff skin syndrome (SSS),1,Stiff skin syndrome,Other specified skin disorder
+Aquagenic syringeal acrokeratoderma (ASA),1,Aquagenic syringeal acrokeratoderma,Other specified skin disorder
+Facial discoid dermatosis (FDD),1,Facial discoid dermatosis,Other specified skin disorder
+Gadolinium-associated plaques (GAP),1,Gadolinium-associated plaques,Other specified skin disorder
+Cutaneous silica granuloma,1,Cutaneous silica granuloma,Other specified skin disorder
+Extrafacial granuloma faciale,1,Granuloma faciale,Other specified skin disorder
+Pseudoepitheliomatous hyperplasia,1,Pseudoepitheliomatous hyperplasia,Other specified skin disorder
+Inverse psoriasiform eruption with secondary impetiginization,1,Psoriasiform dermatitis,Other specified skin disorder
+Eosinophilic annular erythema (EAE),2,Eosinophilic annular erythema,Other specified skin disorder
+Cutaneous vasculopathy associated with axitinib therapy,1,Cutaneous vasculopathy,Other specified skin disorder
+Neutrophilic sebaceous adenitis (NSA),1,Neutrophilic sebaceous adenitis,Other specified skin disorder
+Idiopathic follicular mucinosis,1,Follicular mucinosis,Other specified skin disorder
+PD-1–associated circumorificial plasmacytosis (CP),1,Circumorificial plasmacytosis,Other specified skin disorder
+Linear atrophoderma of Moulin,1,Atrophoderma of Moulin,Other specified skin disorder
+Anetoderma associated with SDHB mutation,1,Anetoderma,Other specified skin disorder
+Petrified ear,1,Petrified ear,Other specified skin disorder
+Febrile ulceronecrotic Mucha-Habermann disease (FUMHD),1,Mucha-Habermann disease,Other specified skin disorder
+Nodular colloid degeneration of the tongue,1,Nodular colloid degeneration,Other specified skin disorder
+Halo scalp ring (pressure necrosis),1,Halo scalp ring,Other specified skin disorder
+Lipodystrophia centrifugalis abdominalis infantilis (LCAI),1,Lipodystrophia centrifugalis abdominalis infantilis,Other specified skin disorder
+Nonsexually acquired genital ulceration (NSAGU)/Lipschütz ulcers associated with Mycoplasma fermentans infection,1,Lipschütz ulcers,Other specified skin disorder
+Pseudoxanthoma elasticum-like disorder with coagulation deficiency,1,Pseudoxanthoma elasticum-like disorder,Other specified skin disorder
+Reactive angioendotheliomatosis (RAE),1,Reactive angioendotheliomatosis,Other specified skin disorder
+Secukinumab treatment-emergent psoriasiform eruption,1,Psoriasiform eruption,Other specified skin disorder
+Generalized Lichen nitidus,1,Lichen nitidus,Other specified skin disorder
+Actinic prurigo with associated cheilitis,1,Actinic prurigo,Other specified skin disorder
+Intergluteal and sacral hyperhidrosis,1,Hyperhidrosis,Other specified skin disorder
+Juvenile spring eruption (JSE) associated with parvovirus B19 infection,1,Juvenile spring eruption,Other specified skin disorder
+Folliculocentric lichen sclerosus et atrophicus,1,Lichen sclerosus,Other specified skin disorder
+Purpura annularis telangiectodes of Majocchi (PATM),1,Purpura annularis telangiectodes of Majocchi,Other specified skin disorder
+Hypotrichosis simplex of the scalp (OMIM 618275),1,Hypotrichosis simplex,Other specified skin disorder
+Annular lichenoid dermatitis of youth (ALDY),1,Annular lichenoid dermatitis of youth,Other specified skin disorder
+Pigment incontinence following treatment of melanoma with TVEC,1,Pigment incontinence,Other specified skin disorder
+Equestrian perniosis,1,Perniosis,Other specified skin disorder
+SARS-CoV-2–associated reactive infectious mucocutaneous eruption (RIME),1,Reactive infectious mucocutaneous eruption,Other specified skin disorder
+"Eosinophilic, polymorphic, and pruritic eruption associated with radiotherapy (EPPER)",1,"Eosinophilic, polymorphic, and pruritic eruption associated with radiotherapy",Other specified skin disorder
+Euthyroid pretibial mucinosis,1,Pretibial mucinosis,Other specified skin disorder
+Iododerma secondary to amiodarone therapy,1,Iododerma,Other specified skin disorder
+Bullous Wells syndrome,1,Wells syndrome,Other specified skin disorder
+Peeling skin disease (PSD),1,Peeling skin disease,Other specified skin disorder
+Pyoderma vegetans,1,Pyoderma vegetans,Other specified skin disorder
+Annular erythema of infancy (AEI),1,Annular erythema of infancy,Other specified skin disorder
+Necrolytic migratory erythema (NME)-like eruption induced by gefitinib,1,Necrolytic migratory erythema,Other specified skin disorder
+Metastatic calcinosis cutis associated with FGFR inhibitor therapy,1,Calcinosis cutis,Other specified skin disorder
+Multiple minute digitate hyperkeratosis (MMDH),1,Multiple minute digitate hyperkeratosis,Other specified skin disorder
+Sirolimus-exacerbated venous insufficiency ulcers,1,Venous ulcer,Other specified skin disorder
+Actinic folliculitis,1,Actinic folliculitis,Other specified skin disorder
+Drug-induced skin xerosis secondary to antiestrogen therapy,1,Xerosis,Other specified skin disorder
+Clear cell papulosis (CCP),1,Clear cell papulosis,Other specified skin disorder
+Rowell syndrome,1,Rowell syndrome,Other specified skin disorder
+"Hyperkeratosis lenticularis perstans (HLP), unilateral presentation",1,Hyperkeratosis lenticularis perstans,Other specified skin disorder
+Cutaneous B-cell pseudolymphoma (CBPL),1,Cutaneous pseudolymphoma,Other specified skin disorder
+Cutaneous macroglobulinosis associated with Waldenström macroglobulinemia,1,Cutaneous macroglobulinosis,Other specified skin disorder
+Erythema papulosa semicircularis recidivans (EPSR),1,Erythema papulosa semicircularis recidivans,Other specified skin disorder
+Antiplakin dermatosis,1,Antiplakin dermatosis,Other specified skin disorder
+Atrophia maculosa varioliformis cutis (AMVC),1,Atrophia maculosa varioliformis cutis,Other specified skin disorder
+Cutaneous pseudolymphoma arising as Wolf's post-herpetic isotopic response,1,Cutaneous pseudolymphoma,Other specified skin disorder
+Atypical Tuberous Myxoedema (Scleromyxoedema variant),1,Scleromyxedema,Other specified skin disorder
+Pemetrexed-related acute lipodermatosclerosis-like eruption,1,Lipodermatosclerosis,Other specified skin disorder
+Calcinosis cutis in Sjögren syndrome,1,Calcinosis cutis,Other specified skin disorder
+Silicone breast implant rupture-induced granulomatous disease with symptomatic hypercalcemia,1,Silicone-induced granulomatous disease,Other specified skin disorder
+Persistent pityriasis rosea (PPR),1,Pityriasis rosea,Other specified skin disorder
+"Skin necrosis induced by low-molecular-weight heparin, produced at a distance from the point of heparin inoculation",1,Skin necrosis,Other specified skin disorder
+Pityriasis rubra pilaris (PRP) with secondary Kaposi's varicelliform eruption (KVE) and methicillin-resistant Staphylococcus aureus (MRSA) infections,1,Pityriasis rubra pilaris,Other specified skin disorder
+Quincke's disease (isolated angioedema of the uvula) secondary to Entresto (Valsartan/Sacubitril) use,1,Quincke's disease,Other specified skin disorder
+Hepatic silicone granulomas,1,Silicone granuloma,Other specified skin disorder
+Accelerated atrioventricular junctional tachycardia with isorhythmic atrioventricular dissociation,1,Accelerated atrioventricular junctional tachycardia,Other specified tachyarrhythmia
+Dual atrioventricular (AV) nonreentrant tachycardia,1,Dual atrioventricular nonreentrant tachycardia,Other specified tachyarrhythmia
+Accelerated Ventricular Rhythm (AVR),1,Accelerated ventricular rhythm,Other specified tachyarrhythmia
+Mesenteric phlebosclerosis induced by genipin,1,Mesenteric phlebosclerosis,Other specified vascular disorder
+Stewart-Bluefarb syndrome,1,Stewart-Bluefarb syndrome,Other specified vascular disorder
+Acute aortic occlusion (AAO) secondary to thrombosis of an underlying aortic plaque,1,Acute aortic occlusion,Other specified vascular disorder
+Cutaneous cholesterol embolism,1,Cholesterol embolism,Other specified vascular disorder
+Type B aortic intramural hematoma-induced coronary artery spasm,1,Type B aortic intramural hematoma,Other specified vascular disorder
+Aortic Obstruction Syndrome with critical stenosis of the aortic arch,1,Aortic obstruction syndrome,Other specified vascular disorder
+Pylephlebitis with Fusobacterium bacteremia and hepatic abscesses,1,Pylephlebitis,Other specified vascular disorder
+Arteriocolonic fistula of Inferior Mesenteric Artery Aneurysm (IMAA),1,Arteriocolonic fistula,Other specified vascular disorder
+Superior vena cava stenosis with severe calcification complicated by stent migration,1,Superior vena cava stenosis,Other specified vascular disorder
+Traumatic abdominal aortic injury due to vertebral osteophyte following compression fracture,1,Abdominal aortic injury,Other specified vascular disorder
+Atypical hand-foot-mouth disease,1,"Hand, foot and mouth disease",Other specified viral infection
+Chikungunya virus-induced bilateral stromal keratouveitis,1,Chikungunya virus infection,Other specified viral infection
+Extensive cutaneous human papillomavirus (HPV) infection,1,Human papillomavirus infection,Other specified viral infection
+Generalized verrucosis (GV) copresenting with 3C syndrome,1,Generalized verrucosis,Other specified viral infection
+Sycosis vaccinatum,1,Sycosis vaccinatum,Other specified viral infection
+Severe Influenza A (H3N2) infection,1,Influenza A,Other specified viral infection
+Coinfection of Hantaan virus (HTNV) and SARS-CoV-2,1,Hantavirus infection,Other specified viral infection
+Ovarian Sertoli-Leydig cell tumor,1,Ovarian Sertoli-Leydig cell tumor,Ovarian cancer
+Recurrent stage IIIC papillary serous adenocarcinoma of the ovary with BRCA1-positive somatic mutation,1,Ovarian papillary serous adenocarcinoma,Ovarian cancer
+Succinate dehydrogenase (SDH)-deficient paraganglioma of the prostate with multiple and recurrent paragangliomas,1,Paraganglioma,Paraganglioma
+Metastatic paraganglioma of the urinary bladder,1,Paraganglioma,Paraganglioma
+Advanced Parkinson disease,1,Parkinson disease,Parkinson disease
+Parkinson's Disease,1,Parkinson's disease,Parkinson disease
+Vagus-mediated paroxysmal atrioventricular block (VP-AVB),1,Paroxysmal atrioventricular block,Paroxysmal atrioventricular block
+Paroxysmal atrioventricular block with bifascicular block (trifascicular block),1,Paroxysmal atrioventricular block,Paroxysmal atrioventricular block
+Paroxysmal Atrioventricular Block,1,Paroxysmal atrioventricular block,Paroxysmal atrioventricular block
+Pemphigus erythematosus (Senear-Usher syndrome),1,Pemphigus erythematosus,Pemphigus vulgaris
+Peristomal localized pemphigus vulgaris,1,Pemphigus vulgaris,Pemphigus vulgaris
+Pemphigus herpetiformis,1,Pemphigus herpetiformis,Pemphigus vulgaris
+Effusive-constrictive pericarditis,1,Effusive-constrictive pericarditis,Pericarditis
+Peri-infarction pericarditis (PIP),1,Pericarditis,Pericarditis
+Peripheral T-cell non-Hodgkin lymphoma,1,Peripheral T-cell lymphoma,Peripheral T-cell lymphoma
+Subcutaneous panniculitis-like T-cell lymphoma (SPTCL) with hemophagocytic lymphohistiocytosis (HLH),1,Subcutaneous panniculitis-like T-cell lymphoma,Peripheral T-cell lymphoma
+Pheochromocytoma-induced cardiomyopathy,1,Pheochromocytoma,Pheochromocytoma
+Pheochromocytoma presenting as left adrenal incidentaloma with diffuse alveolar hemorrhage,1,Pheochromocytoma,Pheochromocytoma
+Giant macroprolactinoma,1,Prolactinoma,Pituitary adenoma
+EBV-positive plasmacytoma in immunocompetent patient (EPIC),1,Plasmacytoma,Plasma cell neoplasm
+Low-grade epithelioid pleural mesothelioma with tongue metastasis,1,Pleural mesothelioma,Pleural mesothelioma
+Obstructive pneumonia due to bronchial foreign body (fish bone),1,Obstructive pneumonia,Pneumonia
+Pulmonary coinfection with Cedecea lapagei and Aspergillus sydowii,1,Pulmonary coinfection,Pneumonia
+Brimonidine topical gel poisoning,1,Brimonidine poisoning,"Poisoning or adverse drug effect, other specified"
+Fibrosis and ulceration caused by meperidine,1,Drug-induced fibrosis and ulceration,"Poisoning or adverse drug effect, other specified"
+Severe poisoning with a Novichok nerve agent (organophosphorus nerve agent),1,Organophosphorus nerve agent poisoning,"Poisoning or adverse drug effect, other specified"
+Hydroxychloroquine-induced cardiomyopathy,1,Drug-induced cardiomyopathy,"Poisoning or adverse drug effect, other specified"
+Neurotoxicity from supratherapeutic ivermectin ingestion,1,Drug-induced neurotoxicity,"Poisoning or adverse drug effect, other specified"
+Ruxolitinib discontinuation syndrome (RDS) with severe acute respiratory distress syndrome (ARDS) complicated by spontaneous splenic rupture,1,Ruxolitinib discontinuation syndrome,"Poisoning or adverse drug effect, other specified"
+Eruptive pruritic papular porokeratosis (EPPP),1,Porokeratosis,Porokeratosis
+Genital porokeratosis (GP),1,Porokeratosis,Porokeratosis
+Denied pregnancy with stillbirth delivery complicated by eclampsia and posterior reversible encephalopathy syndrome (PRES),1,Eclampsia,Preeclampsia / eclampsia
+Chronically retained intravitreal air with altitude-dependent ocular pain,1,Retained intravitreal air,"Procedure or device complication, other specified"
+Complete orbital enucleation as a complication of functional endoscopic sinus surgery (FESS),1,Orbital enucleation,"Procedure or device complication, other specified"
+Pacemaker pseudofusion,1,Pacemaker pseudofusion,"Procedure or device complication, other specified"
+Retained lumbar catheter tip,1,Retained lumbar catheter tip,"Procedure or device complication, other specified"
+Post-traumatic dehisced wound following degloving injury,1,Wound dehiscence,"Procedure or device complication, other specified"
+Nonocclusive intra-arterial metallic foreign body embolization to retinal artery,1,Retinal artery foreign body embolization,"Procedure or device complication, other specified"
+Polymer microemboli from intravascular stent coating,1,Polymer microembolism,"Procedure or device complication, other specified"
+First-degree ventricular pacemaker exit block due to severe hyperkalemia,1,Ventricular pacemaker exit block,"Procedure or device complication, other specified"
+Pressure necrosis,1,Pressure necrosis,"Procedure or device complication, other specified"
+Type 3 endoleak with migration and fractured endograft in recurrent abdominal aortic aneurysm post-EVAR,1,Type 3 endoleak,"Procedure or device complication, other specified"
+Hydrophilic polymer embolism causing severe left pulmonary artery stenosis with calcification,1,Hydrophilic polymer embolism,"Procedure or device complication, other specified"
+Proximally migrated pancreatic stent with distal end embedded in branch pancreatic duct,1,Pancreatic stent migration,"Procedure or device complication, other specified"
+Twiddler's syndrome in dorsal root ganglion stimulation (DRG-S) device,1,Twiddler's syndrome,"Procedure or device complication, other specified"
+Gastric band erosion with migration to jejunum causing intestinal obstruction and jejunal perforation,1,Gastric band erosion,"Procedure or device complication, other specified"
+Left atrial appendage occluder device embolization with secondary mitral valve damage and acute hemodynamic compromise,1,Occluder device embolization,"Procedure or device complication, other specified"
+Acute coronary artery air embolism following CT-guided percutaneous lung biopsy,1,Coronary air embolism,"Procedure or device complication, other specified"
+Infrapositioned implant in maxillary left central incisor region with associated soft tissue deficiency (Class IVa according to Zuchelli classification),1,Infrapositioned dental implant,"Procedure or device complication, other specified"
+Nephrostomy catheter misplacement into the inferior vena cava with subsequent catheter-related thrombosis,1,Nephrostomy catheter misplacement,"Procedure or device complication, other specified"
+Hyaluronic acid filler-induced systemic complications (respiratory failure and encephalopathy),1,Hyaluronic acid filler complications,"Procedure or device complication, other specified"
+M0 Castration-Resistant Prostate Cancer (CRPC),1,Castration-resistant prostate cancer,Prostate cancer
+"Prostate cancer, clinical stage T3, ISUP Grade 2",1,Prostate cancer,Prostate cancer
+Prurigo pigmentosa,2,Prurigo pigmentosa,Prurigo pigmentosa
+Negative pressure pulmonary oedema with pulmonary haemorrhage,1,Negative pressure pulmonary edema,Pulmonary edema
+Re-expansion Pulmonary Edema (RPE),1,Re-expansion pulmonary edema,Pulmonary edema
+Idiopathic Pulmonary Arterial Hypertension (IPAH) with Patent Foramen Ovale (PFO),1,Pulmonary arterial hypertension,Pulmonary hypertension
+Portopulmonary Hypertension due to idiopathic non-cirrhotic portal hypertension,1,Portopulmonary hypertension,Pulmonary hypertension
+"pT2a, grade 3 clear cell renal cell carcinoma",1,Clear cell renal cell carcinoma,Renal cell carcinoma
+Clear-cell renal cell carcinoma with genomically distinct local recurrence,1,Clear cell renal cell carcinoma,Renal cell carcinoma
+Diffuse type of liver metastasis from renal cell carcinoma,1,Renal cell carcinoma,Renal cell carcinoma
+Macular retinal vein occlusion with chronic cystoid macular edema,1,Retinal vein occlusion,Retinal vascular occlusion
+Branch retinal vein occlusion with preretinal neovascularization,1,Branch retinal vein occlusion,Retinal vascular occlusion
+Branch retinal artery occlusion secondary to traumatic torsion of a prepapillary vascular loop,1,Branch retinal artery occlusion,Retinal vascular occlusion
+Combined central retinal artery occlusion (CRAO) and central retinal vein occlusion (CRVO) from a central retinal arteriovenous fistula (CRAVF) secondary to retrobulbar anesthesia,1,Central retinal artery and vein occlusion,Retinal vascular occlusion
+Bilateral retinoblastoma with subsequent cerebral infarction following intra-arterial chemotherapy,1,Retinoblastoma,Retinoblastoma
+ERK inhibitor-associated retinopathy (ERKAR),1,Retinopathy,Retinopathy
+Erdafitinib-associated retinopathy,1,Retinopathy,Retinopathy
+Lightning-induced retinopathy with delayed-onset cystoid macular abnormalities,1,Retinopathy,Retinopathy
+Acinic cell carcinoma (ACC) with high-grade transformation and ACTH-dependent Cushing syndrome,1,Acinic cell carcinoma,Salivary gland malignancy
+Spinal cord sarcoidosis,1,Neurosarcoidosis,Sarcoidosis
+Renal sarcoidosis with Fanconi syndrome,1,Renal sarcoidosis,Sarcoidosis
+Isolated cardiac sarcoidosis,1,Cardiac sarcoidosis,Sarcoidosis
+Low-grade chondrosarcoma of the mastoid with facial nerve involvement,1,Chondrosarcoma,"Sarcoma, other specified"
+Well-differentiated liposarcoma,1,Well-differentiated liposarcoma,"Sarcoma, other specified"
+Primary cutaneous embryonal rhabdomyosarcoma,1,Embryonal rhabdomyosarcoma,"Sarcoma, other specified"
+Late cutaneous bilharziasis (LCB),1,Schistosomiasis,Schistosomiasis
+Acute schistosomiasis (Katayama fever) due to Schistosoma mansoni,1,Acute schistosomiasis,Schistosomiasis
+Pyriform sinus schwannoma,1,Schwannoma,Schwannoma
+Ancient schwannoma,1,Schwannoma,Schwannoma
+Plexiform schwannomas of the sciatic nerve,1,Schwannoma,Schwannoma
+Keloidal scleroderma,1,Scleroderma,Scleroderma
+Septic shock with anuric kidney failure,1,Septic shock,Sepsis
+Community-acquired methicillin-resistant Staphylococcus aureus (CA-MRSA) sepsis with septic vasculopathy,1,Sepsis,Sepsis
+Vibrio vulnificus sepsis,1,Vibrio vulnificus sepsis,Sepsis
+Vibrio vulnificus septicemia with underlying hepatitis B virus-associated cirrhosis,1,Vibrio vulnificus sepsis,Sepsis
+Sinus node dysfunction in the donor heart's right atrium,1,Sinus node dysfunction,Sinus node dysfunction
+Donor sinus node dysfunction in a post-heart transplant patient with dual sinus node activity,1,Sinus node dysfunction,Sinus node dysfunction
+Sinoatrial (SA) nodal dysfunction in transplanted heart with biatrial anastomosis,1,Sinus node dysfunction,Sinus node dysfunction
+Mycobacterium chelonae sinusitis,1,Sinusitis,Sinusitis
+Burkholderia cenocepacia-associated paranasal sinusitis,1,Paranasal sinusitis,Sinusitis
+Small cell lung carcinoma (SCLC) with extensive stage IV disease,1,Small cell lung carcinoma,Small cell lung carcinoma
+Spontaneous spinal epidural hematoma (SSEH) with underlying vascular malformation,1,Spinal epidural hematoma,Spinal hematoma
+Spinal subdural hematoma (SSDH) secondary to tenecteplase treatment,1,Spinal subdural hematoma,Spinal hematoma
+Type 3 Spontaneous Coronary Artery Dissection (SCAD) involving the distal first obtuse marginal artery,1,Spontaneous coronary artery dissection,Spontaneous coronary artery dissection
+Invasive squamous cell carcinoma arising in a seborrheic keratosis of the eyelid,1,Cutaneous squamous cell carcinoma,Squamous cell carcinoma of skin
+Eruptive squamous atypia (keratoacanthoma),1,Keratoacanthoma,Squamous cell carcinoma of skin
+Valproic acid-induced aplastic crisis and Stevens-Johnson syndrome,1,Stevens-Johnson syndrome,Stevens-Johnson syndrome
+Disseminated Strongyloides stercoralis infection with ocular involvement (choroiditis),1,Strongyloidiasis,Strongyloidiasis
+Disseminated Strongyloides infection with concurrent Aspergillus infection,1,Strongyloidiasis,Strongyloidiasis
+Disseminated Strongyloides stercoralis infection with Syndrome of Inappropriate Anti-diuretic Hormone Secretion (SIADH),1,Strongyloidiasis,Strongyloidiasis
+Bilateral chronic subdural hematoma,1,Chronic subdural hematoma,Subdural hematoma
+Orthodromic Atrioventricular Reentrant Tachycardia (AVRT) with left posterior accessory pathway,1,Atrioventricular reentrant tachycardia,Supraventricular tachycardia
+Intra-atrial reentrant tachycardia (IART) with variable atrioventricular block,1,Intra-atrial reentrant tachycardia,Supraventricular tachycardia
+Ocular syphilis with choroidal gumma,1,Ocular syphilis,Syphilis
+Bilateral syphilitic panuveitis with neurosyphilis,1,Syphilitic panuveitis,Syphilis
+Linear or annular lupus erythematosus panniculitis of the scalp (LALPS),1,Lupus panniculitis,Systemic lupus erythematosus
+Periorbital Discoid Lupus Erythematosus (DLE),1,Discoid lupus erythematosus,Systemic lupus erythematosus
+Nonbullous neutrophilic lupus erythematosus,1,Lupus erythematosus,Systemic lupus erythematosus
+Systemic Lupus Erythematosus with IgA Nephropathy and Acute Progressive Glomerulonephritis,1,Systemic lupus erythematosus,Systemic lupus erythematosus
+Congenital Thrombotic Thrombocytopenic Purpura (cTTP),1,Congenital thrombotic thrombocytopenic purpura,Thrombotic microangiopathy
+Complement-mediated atypical hemolytic uremic syndrome (aHUS) precipitated by recurrent alcohol-induced pancreatitis,1,Atypical hemolytic uremic syndrome,Thrombotic microangiopathy
+Type A thymoma with MINOCA (Myocardial Infarction with Non-Obstructive Coronary Arteries),1,Thymoma,Thymoma
+Follicular thyroid carcinoma with manubrial invasion,1,Follicular thyroid carcinoma,Thyroid carcinoma
+Radioiodine-refractory vesicular thyroid carcinoma (VTC) with sinonasal metastasis,1,Vesicular thyroid carcinoma,Thyroid carcinoma
+Trigeminal neuralgia secondary to dural arteriovenous fistula,1,Trigeminal neuralgia,Trigeminal neuralgia
+Tuberculous serpiginous-like choroiditis,1,Tuberculous choroiditis,Tuberculosis
+Poncet's Disease with tuberculous lymphadenitis,1,Poncet disease,Tuberculosis
+Disseminated Tuberculosis with Hemophagocytic Lymphohistiocytosis (TB-HLH),1,Tuberculosis,Tuberculosis
+Disseminated tuberculosis,1,Tuberculosis,Tuberculosis
+Stage IV invasive renal urothelial carcinoma,1,Renal urothelial carcinoma,Urothelial carcinoma
+Anastrozole-associated uveitis with cystoid macular edema,1,Uveitis,Uveitis
+Macular lymphocytic arteritis,1,Macular lymphocytic arteritis,"Vasculitis, other specified"
+Type I cryoglobulinemia associated with multiple myeloma,1,Type I cryoglobulinemia,"Vasculitis, other specified"
+Propylthiouracil-induced hypersensitivity vasculitis,1,Hypersensitivity vasculitis,"Vasculitis, other specified"
+Methimazole-induced vasculitis,1,Vasculitis,"Vasculitis, other specified"
+Granulomatous Sarcoid Aortitis,1,Granulomatous aortitis,"Vasculitis, other specified"
+Alcohol-induced Prinzmetal variant angina,1,Vasospastic angina,Vasospastic angina
+Coronary spasm with complete atrioventricular block,1,Coronary vasospasm,Vasospastic angina
+Concurrent arterial and venous thromboembolism with heparin resistance,1,Thromboembolism,Venous thromboembolism
+Short-coupled polymorphic ventricular tachycardia/ventricular fibrillation (SC-PMVT/VF) variant of idiopathic ventricular fibrillation,1,Idiopathic ventricular fibrillation,Ventricular fibrillation
+PVC-induced Idiopathic Ventricular Fibrillation,1,Ventricular fibrillation,Ventricular fibrillation
+Position-dependent ventricular tachycardia induced by displaced PICC line,1,Ventricular tachycardia,Ventricular tachycardia
+Right ventricular outflow tract ventricular tachycardia,1,Ventricular tachycardia,Ventricular tachycardia
+Wellens syndrome with critical left anterior descending coronary artery stenosis,1,Wellens syndrome,Wellens syndrome
+Wellens syndrome,1,Wellens syndrome,Wellens syndrome
+Acute pneumonia caused by Tropheryma whipplei infection,1,Whipple disease,Whipple disease
+Wolff-Parkinson-White (WPW) syndrome presenting with ventricular fibrillation,1,Wolff-Parkinson-White syndrome,Wolff-Parkinson-White syndrome
+Wolff-Parkinson-White (WPW) pattern with heart failure exacerbation,1,Wolff-Parkinson-White pattern,Wolff-Parkinson-White syndrome

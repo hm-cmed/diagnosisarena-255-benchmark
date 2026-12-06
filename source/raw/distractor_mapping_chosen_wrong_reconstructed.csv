@@ -1,0 +1,359 @@
+chosen_string,mapped_category,n_cases_chosen_wrong
+ALK-positive lung adenocarcinoma,Lung adenocarcinoma,2
+Achalasia Type III,Achalasia,1
+Acne aestivalis (Mallorca acne),Other specified skin disorder,1
+Aconitine poisoning-induced ventricular tachycardia with cardiogenic shock,Ventricular tachycardia,1
+Acquired epidermodysplasia verruciformis,Other specified viral infection,1
+Acquired hemophilia A (Factor VIII inhibitor),Other specified hematologic disorder,1
+Acute Epstein-Barr Virus (EBV) infection / Infectious Mononucleosis,Epstein-Barr virus infection,1
+Acute Pancreatitis,Acute pancreatitis,1
+Acute coronary syndrome with early post-infarction pericarditis,Acute myocardial infarction,1
+Acute inferior ST-elevation myocardial infarction (secondary to saphenous vein graft occlusion),Acute myocardial infarction,1
+Acute inferoposterolateral ST-segment elevation myocardial infarction (STEMI) secondary to coronary vasospasm,Acute myocardial infarction,1
+Acute ischemic stroke (cardioembolic origin secondary to atrial fibrillation),Ischemic stroke,1
+Acute myeloid leukemia with extramedullary infiltration (myeloid sarcoma),Acute myeloid leukemia,1
+Acute pancreatitis with pancreatic pseudocyst and pancreatic-pleural fistula,Acute pancreatitis,1
+Acute pulmonary embolism,Venous thromboembolism,1
+Acute urticaria (idiopathic),Other specified skin disorder,1
+Acute-on-chronic nonalcoholic steatohepatitis (NASH),Other specified hepatobiliary or pancreatic disorder,1
+Adrenal adenoma with subclinical Cushing’s syndrome,Hypercortisolism,1
+Alcohol-induced Coronary Vasospasm (Vasospastic Angina),Vasospastic angina,1
+Allergic Bronchopulmonary Mycosis (ABPM) due to Curvularia,Allergic bronchopulmonary aspergillosis,1
+Allergic bronchopulmonary aspergillosis (ABPA),Allergic bronchopulmonary aspergillosis,1
+Amiodarone-induced pneumonitis,Interstitial lung disease,1
+Amyotrophic lateral sclerosis-frontotemporal dementia (ALS-FTD) spectrum disorder (TBK1-related),Amyotrophic lateral sclerosis,1
+Anaerobic pyogenic liver abscess,Liver abscess,1
+Anorexia nervosa with severe malnutrition and electrolyte imbalance,Anorexia nervosa,1
+Anti-DPPX encephalitis,Autoimmune encephalitis,1
+Anti–SUMO-activating enzyme (SAE) dermatomyositis,Dermatomyositis,1
+Arnold nerve reflex (cough due to auricular branch vagus nerve irritation),Other specified neurologic disorder,1
+Arteriovenous malformation (low-flow type),Other specified vascular disorder,1
+Atherosclerotic aortoiliac occlusive disease (Leriche syndrome),Other specified vascular disorder,1
+Atrioventricular Reciprocating Tachycardia (AVRT) – Wolff-Parkinson-White (WPW) Syndrome,Wolff-Parkinson-White syndrome,1
+Atrioventricular Reentrant Tachycardia,Supraventricular tachycardia,1
+Atypical acral melanocytic nevus,"Benign skin tumor or nevus, other specified",1
+Auditory verbal agnosia due to bilateral temporal lesions,Other specified neurologic disorder,1
+Autoimmune choroidopathy associated with CVID,Other specified eye disorder,1
+Autosomal recessive hypotrichosis (Hypotrichosis 14) due to LSS gene variants,Other specified skin disorder,1
+Axillary mammary-like gland adenocarcinoma,Breast carcinoma,1
+B-cell Acute Lymphoblastic Leukemia (B-ALL) with Philadelphia chromosome,Acute lymphoblastic leukemia,1
+Bacterial endocarditis with septic emboli,Infective endocarditis,1
+Bacterial skull base osteomyelitis (secondary to complicated rhinosinusitis),Osteomyelitis,1
+Benign mucosal cysts of the torus tubarius with secondary infection,"Other specified ear, nose, throat or dental disorder",1
+Borderline Lepromatous Leprosy,Leprosy,1
+Bradycardia-dependent (phase 4) His-Purkinje block,Paroxysmal atrioventricular block,1
+Branch Retinal Artery Occlusion (BRAO) associated with a congenital prepapillary vascular loop,Retinal vascular occlusion,1
+"Bronchial artery hemorrhage (e.g., Dieulafoy lesion or hypertrophy)",Other specified respiratory disorder,1
+Bullous pemphigoid,Bullous pemphigoid,1
+CAR T-cell–related graft-versus-host disease–like reaction,Other specified autoimmune or inflammatory disorder,1
+COVID-19 pneumonia,COVID-19,1
+COVID-19 pneumonia with acute respiratory distress syndrome (ARDS),COVID-19,1
+COVID-19 vaccine-associated multisystem inflammatory syndrome (MIS-A-like),Multisystem inflammatory syndrome,1
+COVID-19-associated optic neuritis and retinal vasculitis,Other specified eye disorder,1
+COVID-19–associated cerebral vasculitis (ischemic stroke),Other specified cerebrovascular disorder,1
+Carcinoma en cuirasse (cutaneous lymphatic metastasis),Other specified malignant neoplasm,1
+Cardiac amyloidosis,"Amyloidosis, other specified",1
+Cardiac lipomatous hypertrophy with SVC involvement,"Benign tumor, other specified",1
+Cardiac metastasis from lung cancer (intracardiac mass),"Lung cancer, other histologic type",1
+Catatonia (possibly due to major depressive disorder),Other specified psychiatric disorder,1
+Catheter-induced cardiac irritation/ectopy,"Procedure or device complication, other specified",1
+Catheter-related bloodstream infection (CRBSI) with gram-negative bacilli,Bacteremia,1
+Cerebellar stroke sequelae affecting the dentatorubral-olivary pathway (Guillain-Mollaret triangle),Other specified neurologic disorder,1
+Cerebral Cavernous Malformation (CCM1),Other specified cerebrovascular disorder,1
+Cervical hematoma compressing the trachea,Other specified disorder,1
+Chemical burn from alkyl nitrite (poppers/Jungle Juice),Other specified skin disorder,1
+Chemotherapy-induced arrhythmia,Other specified arrhythmia or conduction disorder,1
+Chilblain lupus erythematosus,Other specified skin disorder,1
+Chronic Lyme Disease (Neuroborreliosis),Other specified bacterial infection,1
+Chronic Spontaneous Urticaria,Chronic spontaneous urticaria,1
+Chronic dermatophytosis (Tinea) due to Trichophyton rubrum,Dermatophytosis,1
+Chronic frontal sinusitis with cutaneous fistula,Sinusitis,1
+Chronic mesenteric ischemia (gastric ischemia secondary to mesenteric artery stenosis),Other specified gastrointestinal disorder,1
+Chronic post-traumatic pseudochylothorax,Other specified respiratory disorder,1
+Clear cell (pale cell) basal cell carcinoma,Basal cell carcinoma,1
+Clostridioides difficile infection,Other specified bacterial infection,1
+Combined atopic dermatitis and allergic contact dermatitis,"Eczema / dermatitis, other specified",1
+Common Variable Immunodeficiency (CVID),Other specified genetic or metabolic disorder,1
+Common hepatic artery thrombosis,Other specified vascular disorder,1
+Complete atrioventricular block,Atrioventricular block,1
+Congenital Hemihyperplasia with laryngeal anomalies,Other specified genetic or metabolic disorder,1
+"Congenital Myopathy (e.g., Nemaline Myopathy)",Other specified genetic or metabolic disorder,1
+Congenital dorsal dermal sinus,Other specified neurologic disorder,1
+Congenital malignant melanoma,Melanoma,1
+Congenital myasthenic syndrome,Other specified genetic or metabolic disorder,1
+Constrictive pericarditis,Pericarditis,1
+Contained ascending aortic rupture,Other specified vascular disorder,1
+Coronary artery disease with acute coronary syndrome,Acute myocardial infarction,1
+Cricopharyngeal Dysfunction,"Other specified ear, nose, throat or dental disorder",1
+Crohn disease,Crohn disease,1
+Crohn’s disease with ileal involvement,Crohn disease,1
+Crossed aphasia due to right middle cerebral artery infarction,Other specified neurologic disorder,1
+Cryptococcal meningoencephalitis,Cryptococcosis,1
+Cutaneous Crohn's disease,Metastatic Crohn disease,1
+Cutaneous IgM macroglobulinosis,Other specified skin disorder,1
+Cutaneous cryptococcosis,Cryptococcosis,1
+Cutaneous leiomyoma,"Benign skin tumor or nevus, other specified",1
+Cutis aplasia with hair collar sign,Other specified skin disorder,1
+Cystic Fibrosis,Other specified genetic or metabolic disorder,1
+Cystinosis,Other specified genetic or metabolic disorder,1
+Cytomegalovirus (CMV) perianal ulcers,Cytomegalovirus infection,1
+Cytomegalovirus (CMV) vulvar ulceration,Cytomegalovirus infection,1
+DICER1 Syndrome,Other specified genetic or metabolic disorder,1
+Degenerative conduction system disease,Other specified arrhythmia or conduction disorder,1
+Dermatomyositis flare (amyopathic variant),Dermatomyositis,1
+Dermatomyositis with calcinosis,Dermatomyositis,1
+Dermatophytosis (Tinea) caused by Trichophyton mentagrophytes,Dermatophytosis,1
+Dextrocardia with situs inversus totalis,Other specified cardiac disorder,1
+Dextroversion (situs solitus dextrocardia),Other specified cardiac disorder,1
+Diffuse Axonal Injury,Other specified neurologic disorder,1
+Diffuse idiopathic skeletal hyperostosis (DISH) with cervical osteophyte-induced dysphagia,Other specified musculoskeletal disorder,1
+Diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma,1
+Disseminated Emmonsiosis,"Invasive fungal infection, other specified",1
+Disseminated Mycobacterium tuberculosis infection,Tuberculosis,1
+Disseminated Nocardia infection,Other specified bacterial infection,1
+Disseminated enterovirus infection with bullous lesions,Other specified viral infection,1
+Disseminated mucormycosis with hepatic abscess,Mucormycosis,1
+Disseminated nontuberculous mycobacterial infection with anti-IFN-γ autoantibodies,Nontuberculous mycobacterial infection,1
+Disseminated tuberculosis (miliary TB),Tuberculosis,1
+Dropped Head Syndrome (Cervical Kyphosis),Other specified neurologic disorder,1
+Drug-Induced Hypersensitivity Syndrome (DIHS/DRESS),"Poisoning or adverse drug effect, other specified",1
+Drug-induced cutaneous small vessel (lymphocytic) vasculitis,"Vasculitis, other specified",1
+Drug-induced interstitial lung disease (EGFR-TKI-related),Interstitial lung disease,1
+Drug-induced interstitial lung disease (pneumonitis),Interstitial lung disease,1
+Drug-induced liver injury (DILI) from herbal supplement,Drug-induced liver injury,1
+Drug-induced pigmented purpuric dermatosis,Other specified skin disorder,1
+Dual Atrial Rhythm (Recipient and Donor Atrial Activity),Other specified arrhythmia or conduction disorder,1
+Dual tachyarrhythmias (atrial tachycardia plus slow ventricular tachycardia),Other specified tachyarrhythmia,1
+EBV-positive diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma,1
+Ectopic ACTH syndrome due to malignant parotid neoplasm,Hypercortisolism,1
+Elastofibroma dorsi,"Benign tumor, other specified",1
+Embolic stroke from thoracic aortic mural thrombus,Ischemic stroke,1
+Emulsified silicone oil in a lamellar macular hole,Other specified retinal disorder,1
+Epithelial Downgrowth (Donor-Derived),Other specified eye disorder,1
+Erdheim-Chester Disease,"Histiocytosis, other specified",1
+Eruptive atypical melanocytic nevi,"Benign skin tumor or nevus, other specified",1
+Erythema annulare centrifugum,Other specified skin disorder,1
+Esophageal foreign body (fish bone) with risk of carotid artery injury,"Foreign body, other specified",1
+Extensive hemorrhagic soft-tissue injury with dissecting hematoma (possibly compounded by anticoagulation),Other specified musculoskeletal disorder,1
+Fabry disease,Other specified genetic or metabolic disorder,1
+"Familial progressive cardiac conduction defect (e.g., Lenègre disease)",Other specified arrhythmia or conduction disorder,1
+Filler-induced choroidal infarction (acute choroidal ischemia),Other specified retinal disorder,1
+Focal (partial) epilepsy arising from the right anteromedial thalamic–mammillothalamic tract lesion,Epilepsy / seizures,1
+Focal epilepsy with occipital and temporal involvement (likely post-COVID-19 or autoimmune-related),Epilepsy / seizures,1
+Focal onset epilepsy (right frontal lobe epilepsy),Epilepsy / seizures,1
+Follicular mucinosis,Other specified skin disorder,1
+Folliculotropic mycosis fungoides,Mycosis fungoides,1
+Foreign body granulomatous reaction due to retained mineral fragments,Other specified skin disorder,1
+Fulminant COVID-19 myocarditis,COVID-19,1
+Fungal brain abscess secondary to pulmonary infection,Brain abscess,1
+Fungal meningoencephalitis (Candida tropicalis),"Invasive fungal infection, other specified",1
+Ganciclovir-resistant cytomegalovirus (CMV) infection,Cytomegalovirus infection,1
+Gastric pneumatosis,Other specified gastrointestinal disorder,1
+Genipin-induced drug‐related hyperpigmentation,Other specified skin disorder,1
+Giant cell (sarcomatoid) carcinoma of the lung (metastatic),"Lung cancer, other histologic type",1
+Giant cell arteritis (temporal arteritis),Giant cell arteritis,1
+Giant hepatic hemangioma,Hemangioma,1
+Glycogen storage disease type IX (PHKG2 deficiency),Other specified genetic or metabolic disorder,1
+Gram-negative bacterial sepsis (Enterobacteriaceae),Sepsis,1
+Granulomatous hypersensitivity reaction (foreign-body/sarcoidal) to tattoo pigment,Other specified skin disorder,1
+Graves' disease with thyrotoxic cardiomyopathy,Graves disease,1
+Grover’s disease (transient acantholytic dermatosis),Other specified skin disorder,1
+HIV-associated immunodeficiency-related multiple malignancies,Other specified malignant neoplasm,1
+HTRA1-related autosomal dominant cerebral small vessel disease,Other specified cerebrovascular disorder,1
+Hemophagocytic Lymphohistiocytosis (HLH),"Histiocytosis, other specified",1
+Hepatitis C-associated nail lichen planus,Lichen planus,1
+Hepatitis C-related thrombocytopenia,Other specified hematologic disorder,1
+Hereditary Leiomyomatosis and Renal Cell Carcinoma (HLRCC)-associated uterine leiomyosarcoma,"Sarcoma, other specified",1
+Hydatidiform mole with complications,Other specified genitourinary disorder,1
+Hydroxyurea-induced dermatopathy,Other specified skin disorder,1
+Hyperkalemia-induced arrhythmia/cardiac dysfunction,Hyperkalemia,1
+Hypertrophic actinic keratosis,Other specified skin disorder,1
+Hypertrophic obstructive cardiomyopathy (HOCM),"Cardiomyopathy, other specified",1
+Iatrogenic left pulmonary artery stenosis due to foreign body (suture/granuloma),"Procedure or device complication, other specified",1
+Idiopathic Ventricular Tachycardia (likely Fascicular VT or RVOT VT),Ventricular tachycardia,1
+Idiopathic localized lipoatrophy,Other specified skin disorder,1
+IgG4-related disease,IgG4-related disease,2
+IgG4-related mitral valve disease with thromboembolic complications,IgG4-related disease,1
+Immune checkpoint inhibitor-induced ANCA-associated vasculitis,ANCA-associated vasculitis,1
+Immune checkpoint inhibitor-induced dermatomyositis,Dermatomyositis,1
+Immune checkpoint inhibitor-induced myocarditis,Myocarditis,1
+Immune checkpoint inhibitor–induced psoriasiform dermatitis,Other specified skin disorder,1
+Immunotherapy-induced acute lipodermatosclerosis-like eruption,Other specified skin disorder,1
+Indapamide-induced bilateral ciliary effusion and secondary angle closure,Other specified eye disorder,1
+"Infected mediastinal cyst (e.g., bronchogenic or esophageal duplication cyst)","Benign tumor, other specified",1
+Infliximab-induced interstitial lung disease,Interstitial lung disease,1
+Influenza A (H3N2) pneumonia with acute respiratory distress syndrome (ARDS),Other specified viral infection,1
+Intraperitoneal bladder rupture,Bladder rupture,1
+Intrauterine pregnancy with hyperthyroidism (gestational thyrotoxicosis),Other specified endocrine disorder,1
+Intravascular large T-cell lymphoma,Peripheral T-cell lymphoma,1
+Inverted Papilloma,"Benign tumor, other specified",1
+Ipilimumab-induced Vogt-Koyanagi-Harada–like syndrome,Uveitis,1
+Ischemic stroke with extensive posterior circulation involvement,Ischemic stroke,1
+Junctional epidermolysis bullosa (integrin α3 deficiency),Epidermolysis bullosa,1
+Kaposi’s sarcoma,Kaposi sarcoma,1
+LTBP2‐related ectopia lentis and open‐angle glaucoma,Other specified eye disorder,1
+Lambl’s excrescence,Other specified cardiac disorder,1
+Langerhans cell histiocytosis associated with clonal hematologic malignancy,Langerhans cell histiocytosis,1
+Lanthanum-induced gastric polyposis,Other specified gastrointestinal disorder,1
+Large Saccular Aneurysm of the Abdominal Aorta,"Aneurysm, other specified",1
+Left thalamic intracerebral hemorrhage with intraventricular extension,Hemorrhagic stroke,1
+Leptomeningeal lymphoma (B-cell origin with plasmacytic differentiation),"Lymphoma, other specified",1
+Leukemia-associated Hyperviscosity Syndrome with Inner Ear Involvement,Other specified hematologic disorder,1
+Leukocytoclastic vasculitis secondary to inflammatory bowel disease,Leukocytoclastic vasculitis,1
+Lymphatic thrombosis with recanalization (post-surgical),Other specified vascular disorder,1
+Lymphocytic vasculitis,"Vasculitis, other specified",1
+Lymphoma-associated hemophagocytic lymphohistiocytosis (HLH),"Histiocytosis, other specified",1
+Lynch syndrome–associated endometrial carcinoma,Endometrial cancer,1
+MET-driven advanced lung cancer with treatment-emergent resistance mutations,Non-small cell lung cancer,1
+Malignant pleural mesothelioma with tongue metastasis,Pleural mesothelioma,1
+"Mediport-related Gram-positive rod bacteremia (e.g., Cutibacterium species)",Bacteremia,1
+Melanocytic neurocristic hamartoma,"Benign skin tumor or nevus, other specified",1
+Meperidine-induced panniculitis,Other specified skin disorder,1
+Mesenteric lymphoma with bowel ischemia,"Lymphoma, other specified",1
+"Metabolic crisis (e.g., organic acidemia or fatty acid oxidation defect)",Other specified genetic or metabolic disorder,1
+Metastatic EGFR-mutant non-small cell lung cancer (adenocarcinoma) with acquired resistance mutations (T790M and G724S),Lung adenocarcinoma,1
+Metastatic cutaneous melanoma,Melanoma,1
+Metastatic follicular thyroid carcinoma,Thyroid carcinoma,1
+Metastatic non-small cell lung cancer (NSCLC),Non-small cell lung cancer,1
+Metastatic non-small cell lung cancer (adenocarcinoma) with high PD-L1 expression,Lung adenocarcinoma,1
+"Metastatic skull base involvement (e.g., from primary lung cancer)",Other specified malignant neoplasm,1
+Metastatic urothelial carcinoma (renal pelvis) with paraneoplastic malignant acanthosis nigricans,Urothelial carcinoma,1
+Milk-alkali syndrome,"Electrolyte disorder, other specified",1
+Mitochondrial nephropathy associated with m.3243A>G mutation,Other specified genetic or metabolic disorder,1
+Monkeypox with Myocarditis,Mpox,1
+Monomorphic post-transplant lymphoproliferative disorder (PTLD) – Diffuse large B-cell lymphoma (DLBCL),Diffuse large B-cell lymphoma,1
+Multidrug-resistant Gram-negative bacterial pneumonia (likely due to blaNDM-1 and blaTEM-producing pathogen),Pneumonia,1
+Multiple subacute ischemic strokes (multi-territory cerebrovascular infarctions),Ischemic stroke,1
+Multisystem inflammatory syndrome in children (MIS-C),Multisystem inflammatory syndrome,1
+Muscle herniation (fascial defect) of the rectus femoris,Other specified musculoskeletal disorder,1
+Mycobacterium marinum infection,Nontuberculous mycobacterial infection,1
+Myocardial rupture with hemopericardium,Myocardial rupture,1
+Myxopapillary ependymoma,"Benign tumor, other specified",1
+Müllerian cyst (serous cystadenoma),"Benign tumor, other specified",1
+Nasal epidermoid (sebaceous) cyst,"Benign skin tumor or nevus, other specified",1
+Neisseria meningitidis bacteremia/sepsis,Bacteremia,1
+Neonatal multisystem inflammatory syndrome (MIS-N) associated with maternal SARS-CoV-2 exposure,Multisystem inflammatory syndrome,1
+Neuroleptic malignant syndrome,"Poisoning or adverse drug effect, other specified",1
+Neuronal intranuclear inclusion disease (NIID),Other specified neurologic disorder,1
+Neuropathic pain due to spinal cord stimulator lead migration,"Procedure or device complication, other specified",1
+Neurosarcoidosis,Sarcoidosis,1
+Nevus Trichofollicularis,"Benign skin tumor or nevus, other specified",1
+Nivolumab-induced scleroderma-like reaction,Morphea,1
+Non-cardiogenic pulmonary edema (avalanche lung/negative pressure pulmonary edema),Pulmonary edema,1
+Non-small cell lung cancer with acquired EGFR L861R mutation,Non-small cell lung cancer,1
+Ocular Cicatricial Pemphigoid,Bullous pemphigoid,1
+Ocular surface squamous neoplasia (conjunctival squamous cell carcinoma in situ or invasive),Other specified malignant neoplasm,1
+Ocular syphilis (acute syphilitic posterior placoid chorioretinitis),Syphilis,1
+Omphalomesenteric duct polyp,"Benign tumor, other specified",1
+Oral Colloid Milium,Other specified skin disorder,1
+Oral histoplasmosis,Histoplasmosis,1
+Orbital abscess secondary to acute dacryocystitis,Other specified eye disorder,1
+Orbital venous hypertension secondary to left brachiocephalic vein occlusion from the dialysis fistula,Other specified eye disorder,1
+Other viral or paraviral papulosquamous eruption,Other specified skin disorder,1
+Ovarian sex cord-stromal tumor,Ovarian cancer,1
+Pacemaker lead displacement or malfunction,"Procedure or device complication, other specified",1
+Pacemaker-mediated tachycardia,Other specified tachyarrhythmia,1
+Pancreatitis-Associated Thrombotic Microangiopathy,Thrombotic microangiopathy,1
+Papular elastorrhexis,Other specified skin disorder,1
+Paradoxical eczematous reaction to biologics,"Eczema / dermatitis, other specified",1
+Paradoxical nail psoriasis (drug-induced onychopathy due to secukinumab),Other specified skin disorder,1
+Paraneoplastic hypercalcemia secondary to a new primary squamous cell lung carcinoma,"Electrolyte disorder, other specified",1
+Partial edentulism with multiple posterior and anterior tooth loss,"Other specified ear, nose, throat or dental disorder",1
+Pediatric heart failure with LVAD-associated complications,Heart failure,1
+Peeling skin syndrome,Other specified skin disorder,1
+Perivascular epithelioid cell tumor (PEComa) of the jugular foramen,"Benign tumor, other specified",1
+Persistent apical periodontitis due to complex canal anatomy,"Other specified ear, nose, throat or dental disorder",1
+Persistent craniopharyngeal canal with ectopic pituitary tissue,Other specified endocrine disorder,1
+Persistent or recurrent dorsal subarachnoid cyst causing compressive myelopathy,Other specified neurologic disorder,1
+Pigmented Poroma,"Benign skin tumor or nevus, other specified",1
+Plasmodium falciparum malaria,Other specified parasitic infection,1
+Pneumonia leading to sepsis and encephalopathy,Sepsis,1
+Polymicrobial bacterial iris abscess (Streptococcus intermedius and likely Actinomyces),Endophthalmitis,1
+Porokeratosis Ptychotropica,Porokeratosis,1
+Post-infectious (COVID-19) new-onset asthma,Asthma,1
+Post-traumatic vidian nerve (pterygopalatine ganglion) injury,Other specified neurologic disorder,1
+Primary B-cell lymphoma of the iris (CD20+),"Lymphoma, other specified",1
+Primary adrenal lymphoma,"Lymphoma, other specified",1
+Primary basaloid squamous cell carcinoma of the lung,Lung squamous cell carcinoma,1
+Primary cutaneous meningioma,Meningioma,1
+Primary hyperparathyroidism with osteitis fibrosa cystica and brown tumor,Hyperparathyroidism,1
+Primary localized lacrimal sac amyloidosis,"Amyloidosis, other specified",1
+Propafenone toxicity (excessive sodium channel blockade),"Poisoning or adverse drug effect, other specified",1
+Propylthiouracil-induced ANCA-associated vasculitis,ANCA-associated vasculitis,1
+Pyogenic granuloma (lobular capillary hemangioma),Hemangioma,1
+REM Sleep Behavior Disorder (RBD),Other specified neurologic disorder,1
+Recurrent cardiac infiltration of diffuse large B-cell lymphoma,Diffuse large B-cell lymphoma,1
+Recurrent hepatic cystic echinococcosis (Echinococcus granulosus),Other specified parasitic infection,1
+Recurrent lung cancer with malignant compression of the pulmonary arteries,Non-small cell lung cancer,1
+Recurrent melanoma,Melanoma,1
+"Recurrent or metastatic gastric adenocarcinoma (diffuse type), likely involving the liver and ascending colon",Gastric adenocarcinoma,1
+Recurrent/advanced lung adenocarcinoma with MET exon 13-15 fusion,Lung adenocarcinoma,1
+Recurrent/parasitic pelvic leiomyoma,"Benign tumor, other specified",1
+Reflex Syncope (Cardioinhibitory Type),Other specified disorder,1
+Renal Cell Carcinoma,Renal cell carcinoma,1
+Retained catheter fragment leading to cerebrospinal fluid (CSF) leak,"Procedure or device complication, other specified",1
+Retained organic foreign body,"Foreign body, other specified",1
+Retinitis pigmentosa,Other specified retinal disorder,1
+Retroperitoneal hemorrhage secondary to L3 vertebral fracture,Other specified vascular disorder,1
+Rhabdomyolysis-induced acute kidney injury,Acute kidney injury,1
+Rifampin-induced immune hemolytic anemia with hemoglobin-mediated acute tubular injury,Autoimmune hemolytic anemia,1
+Right vertebral artery pseudoaneurysm with active hemorrhage,"Aneurysm, other specified",1
+Ruptured paraumbilical varices secondary to portal hypertension,Other specified gastrointestinal disorder,1
+Ruptured pseudoaneurysm of the left branch of the inferior mesenteric artery,"Aneurysm, other specified",1
+Ruxolitinib withdrawal–associated systemic inflammatory response,"Poisoning or adverse drug effect, other specified",1
+Scar (abdominal wall) endometriosis,Endometriosis,1
+Schwannoma of the cervical esophagus,Schwannoma,1
+Sciatic hernia with ureteral obstruction,"Hernia, other specified",1
+Segmental Darier disease-like epidermal nevus due to postzygotic GJB2 mutation,"Benign skin tumor or nevus, other specified",1
+Segmental arterial mediolysis,Other specified vascular disorder,1
+Sepsis due to Capnocytophaga canimorsus infection,Sepsis,1
+Septic emboli with skin necrosis,Other specified vascular disorder,1
+Septic shock with myocarditis,Sepsis,1
+Sevelamer-induced colitis,Other specified gastrointestinal disorder,1
+Severe Self-Mutilation Secondary to Acute Psychotic Episode,Other specified psychiatric disorder,1
+Severe dengue infection (with probable cardiopulmonary involvement),Dengue virus infection,1
+Severe descending thoracic aortic coarctation,Aortic coarctation,1
+Severe hyperkalemia (leading to characteristic ECG changes and conduction disturbances),Hyperkalemia,1
+Severe hyperkalemia (secondary to inadequate dialysis),Hyperkalemia,1
+Silicone-induced granulomatous hepatitis,Other specified hepatobiliary or pancreatic disorder,1
+Sinus of Valsalva aneurysm with right coronary artery compression,"Aneurysm, other specified",1
+Sirolimus-induced impaired wound healing,Other specified skin disorder,1
+Spinal infection (discitis) due to S. cristatus,Osteomyelitis,1
+"Spondylodysplastic Ehlers-Danlos syndrome (e.g., B3GALT6-related)",Other specified genetic or metabolic disorder,1
+Spontaneous Intracranial Hypotension (SIH),Cerebrospinal fluid leak,1
+Sporadic (mismatch repair–proficient) cecal adenocarcinoma,Colon adenocarcinoma,1
+Squamous cell carcinoma,Squamous cell carcinoma of skin,1
+"Staphylococcal bullous infection (e.g., bullous impetigo)","Cutaneous infection, other specified",1
+Subarachnoid hemorrhage with multiple intracerebral hemorrhages,Hemorrhagic stroke,1
+Subdural Hygroma,Subdural hematoma,1
+Submucosal hemangioma of the colon,Hemangioma,1
+Substance-induced bullous emphysema (tobacco and methamphetamine),Bullous emphysema,1
+Syndromic craniosynostosis (USP9X-associated),Other specified genetic or metabolic disorder,1
+Synthetic Cannabinoid–Induced Toxic Encephalopathy,"Poisoning or adverse drug effect, other specified",1
+Syphilitic uveitis,Syphilis,1
+Systemic amyloidosis,"Amyloidosis, other specified",1
+TRIOBP-related deafness and neurodevelopmental disorder,Other specified genetic or metabolic disorder,1
+Thymic squamous cell carcinoma,Other specified malignant neoplasm,1
+Titinopathy (TTN-related myopathy),Other specified genetic or metabolic disorder,1
+Tracheal erosion due to tracheostomy tube pressure,"Procedure or device complication, other specified",1
+Tracheal fistula (post-thyroidectomy),"Procedure or device complication, other specified",1
+Transient ischemic attack (TIA) secondary to paradoxical embolism via patent foramen ovale,Other specified cerebrovascular disorder,1
+Traumatic bacterial endophthalmitis (Cellulosimicrobium cellulans),Endophthalmitis,1
+Traumatic hemorrhage (gluteal hematoma) complicating anticoagulant therapy,Other specified musculoskeletal disorder,1
+Traumatic spinal cord injury with spinal cord compression and anterolisthesis,Other specified neurologic disorder,1
+Traumatic subcutaneous air tracking along neurovascular structures,Other specified disorder,1
+Traumatic tympanic membrane perforation with secondary bacterial otitis media and facial neuritis,"Other specified ear, nose, throat or dental disorder",1
+"Tuberculosis (Extrapulmonary, Sinonasal TB)",Tuberculosis,1
+Tuberculosis (disseminated/miliary),Tuberculosis,1
+Tuberous sclerosis complex (TSC)-associated renal lesion,"Benign tumor, other specified",1
+Type B Aortic Intramural Hematoma,Other specified vascular disorder,1
+Ulcerative colitis,Ulcerative colitis,1
+Umbilical endometriosis,Endometriosis,1
+Uremic myoclonus (metabolic encephalopathy due to advanced renal failure),Encephalitis / encephalopathy,1
+Urinary bladder paraganglioma (bladder pheochromocytoma),Paraganglioma,1
+Vaping-associated lung injury (EVALI) or inhalation-induced lung injury,Other specified respiratory disorder,1
+Vascular parkinsonism (small-vessel cerebrovascular disease),Other specified neurologic disorder,1
+Vertebral osteomyelitis (spondylitis) due to Vibrio infection (likely Vibrio parahaemolyticus or Vibrio vulnificus),Osteomyelitis,1
+Viral Pneumonitis,Other specified viral infection,1
+Warfarin-induced hemorrhagic pericardial effusion with cardiac tamponade,Other specified cardiac disorder,1
+Xanthoma disseminatum,"Histiocytosis, other specified",1

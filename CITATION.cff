@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this versioned research evaluation resource and the original DiagnosisArena benchmark."
+title: "DiagnosisArena-255: Fixed-category decision-model evaluation resource"
+type: dataset
+authors:
+  - family-names: Mihara
+    given-names: Hiroshi
+    orcid: "https://orcid.org/0000-0002-8427-2868"
+  - family-names: Koyama
+    given-names: Masayuki
+    orcid: "https://orcid.org/0000-0002-8165-5855"
+  - family-names: Shikino
+    given-names: Kiyoshi
+    orcid: "https://orcid.org/0000-0002-3721-3443"
+version: 1.0.0
+date-released: 2026-12-06
+url: "https://github.com/hm-cmed/diagnosisarena-255-benchmark"
+repository-code: "https://github.com/hm-cmed/diagnosisarena-255-benchmark"
+license: MIT

@@ -1,0 +1,256 @@
+category_id,display_order,category_name,gold_case_count,distractor_only,catch_all
+0,1,Other specified skin disorder,68,0,1
+1,2,Other specified neurologic disorder,30,0,1
+2,3,Other specified genetic or metabolic disorder,28,0,1
+3,4,"Benign tumor, other specified",24,0,1
+4,5,Other specified disorder,21,0,1
+5,6,Other specified eye disorder,20,0,1
+6,7,"Benign skin tumor or nevus, other specified",19,0,1
+7,8,"Procedure or device complication, other specified",19,0,0
+8,9,Other specified cardiac disorder,16,0,1
+9,10,Other specified gastrointestinal disorder,16,0,1
+10,11,Other specified retinal disorder,16,0,1
+11,12,COVID-19,15,0,0
+12,13,Other specified bacterial infection,14,0,1
+13,14,Other specified malignant neoplasm,14,0,1
+14,15,Lung adenocarcinoma,13,0,0
+15,16,Other specified hematologic disorder,12,0,1
+16,17,Other specified musculoskeletal disorder,11,0,1
+17,18,Hemangioma,10,0,0
+18,19,Other specified autoimmune or inflammatory disorder,10,0,1
+19,20,Other specified respiratory disorder,10,0,1
+20,21,Other specified vascular disorder,10,0,1
+21,22,Ischemic stroke,8,0,0
+22,23,Acute myocardial infarction,7,0,0
+23,24,Bundle branch block,7,0,0
+24,25,Diffuse large B-cell lymphoma,7,0,0
+25,26,"Invasive fungal infection, other specified",7,0,0
+26,27,Other specified viral infection,7,0,1
+27,28,"Cardiomyopathy, other specified",6,0,0
+28,29,Dermatomyositis,6,0,0
+29,30,"Histiocytosis, other specified",6,0,0
+30,31,Myocarditis,6,0,0
+31,32,Other specified arrhythmia or conduction disorder,6,0,1
+32,33,"Other specified ear, nose, throat or dental disorder",6,0,1
+33,34,"Poisoning or adverse drug effect, other specified",6,0,0
+34,35,"Aneurysm, other specified",5,0,0
+35,36,Bacteremia,5,0,0
+36,37,Cytomegalovirus infection,5,0,0
+37,38,Interstitial lung disease,5,0,0
+38,39,"Lymphoma, other specified",5,0,0
+39,40,Non-small cell lung cancer,5,0,0
+40,41,Other specified parasitic infection,5,0,1
+41,42,"Vasculitis, other specified",5,0,0
+42,43,Atrial flutter,4,0,0
+43,44,Breast carcinoma,4,0,0
+44,45,Cerebrospinal fluid leak,4,0,0
+45,46,"Electrolyte disorder, other specified",4,0,0
+46,47,Encephalitis / encephalopathy,4,0,0
+47,48,Epidermolysis bullosa,4,0,0
+48,49,Epilepsy / seizures,4,0,0
+49,50,Epstein-Barr virus infection,4,0,0
+50,51,Facial nerve palsy,4,0,0
+51,52,Hyperkalemia,4,0,0
+52,53,IgG4-related disease,4,0,0
+53,54,Leukocytoclastic vasculitis,4,0,0
+54,55,"Lung cancer, other histologic type",4,0,0
+55,56,Lung squamous cell carcinoma,4,0,0
+56,57,Melanoma,4,0,0
+57,58,Morphea,4,0,0
+58,59,Myocardial rupture,4,0,0
+59,60,Other specified cerebrovascular disorder,4,0,1
+60,61,Other specified leukemia,4,0,1
+61,62,Retinal vascular occlusion,4,0,0
+62,63,Sepsis,4,0,0
+63,64,Systemic lupus erythematosus,4,0,0
+64,65,Tuberculosis,4,0,0
+65,66,Acute pancreatitis,3,0,0
+66,67,"Amyloidosis, AL",3,0,0
+67,68,"Amyloidosis, transthyretin",3,0,0
+68,69,Atrioventricular block,3,0,0
+69,70,Atrioventricular nodal reentrant tachycardia,3,0,0
+70,71,Autoimmune encephalitis,3,0,0
+71,72,Bidirectional ventricular tachycardia,3,0,0
+72,73,Bullous pemphigoid,3,0,0
+73,74,Colon adenocarcinoma,3,0,0
+74,75,Cutaneous T-cell lymphoma,3,0,0
+75,76,"Eczema / dermatitis, other specified",3,0,0
+76,77,Endophthalmitis,3,0,0
+77,78,Fascicular ventricular tachycardia,3,0,0
+78,79,Gastric adenocarcinoma,3,0,0
+79,80,Histoplasmosis,3,0,0
+80,81,Langerhans cell histiocytosis,3,0,0
+81,82,Leprosy,3,0,0
+82,83,Lichen planus,3,0,0
+83,84,Listeriosis,3,0,0
+84,85,Mature cystic teratoma,3,0,0
+85,86,Mucormycosis,3,0,0
+86,87,Multisystem inflammatory syndrome,3,0,0
+87,88,Mycosis fungoides,3,0,0
+88,89,Other specified endocrine disorder,3,0,1
+89,90,Other specified hepatobiliary or pancreatic disorder,3,0,1
+90,91,Other specified psychiatric disorder,3,0,1
+91,92,Other specified renal disorder,3,0,1
+92,93,Other specified tachyarrhythmia,3,0,1
+93,94,Paroxysmal atrioventricular block,3,0,0
+94,95,Pemphigus vulgaris,3,0,0
+95,96,Renal cell carcinoma,3,0,0
+96,97,Retinopathy,3,0,0
+97,98,Sarcoidosis,3,0,0
+98,99,"Sarcoma, other specified",3,0,0
+99,100,Schwannoma,3,0,0
+100,101,Sinus node dysfunction,3,0,0
+101,102,Strongyloidiasis,3,0,0
+102,103,ANCA-associated vasculitis,2,0,0
+103,104,Acrodermatitis continua of Hallopeau,2,0,0
+104,105,Acute macular neuroretinopathy,2,0,0
+105,106,"Amyloidosis, other specified",2,0,0
+106,107,Arterial dissection,2,0,0
+107,108,Asthma,2,0,0
+108,109,Bayés syndrome,2,0,0
+109,110,Bladder rupture,2,0,0
+110,111,Bullous emphysema,2,0,0
+111,112,Cholangiocarcinoma,2,0,0
+112,113,Chronic inflammatory demyelinating polyneuropathy,2,0,0
+113,114,Chronic myeloid leukemia,2,0,0
+114,115,Chronic spontaneous urticaria,2,0,0
+115,116,Coccidioidomycosis,2,0,0
+116,117,Compartment syndrome,2,0,0
+117,118,Coronary artery disease,2,0,0
+118,119,Cryptococcosis,2,0,0
+119,120,Cutaneous angiosarcoma,2,0,0
+120,121,"Cutaneous infection, other specified",2,0,0
+121,122,Dengue virus infection,2,0,0
+122,123,Dermatophytosis,2,0,0
+123,124,Endometriosis,2,0,0
+124,125,Follicular lymphoma,2,0,0
+125,126,"Foreign body, other specified",2,0,0
+126,127,Giant cell arteritis,2,0,0
+127,128,Glomerulonephritis,2,0,0
+128,129,Hailey-Hailey disease,2,0,0
+129,130,Head and neck squamous cell carcinoma,2,0,0
+130,131,"Hernia, other specified",2,0,0
+131,132,Hypoglossal nerve palsy,2,0,0
+132,133,Immune thrombocytopenia,2,0,0
+133,134,Infective endocarditis,2,0,0
+134,135,Invasive aspergillosis,2,0,0
+135,136,Liver abscess,2,0,0
+136,137,Marginal zone lymphoma,2,0,0
+137,138,Metastatic Crohn disease,2,0,0
+138,139,Mpox,2,0,0
+139,140,NK/T-cell lymphoma,2,0,0
+140,141,Neuroendocrine tumor,2,0,0
+141,142,Neutrophilic dermatosis,2,0,0
+142,143,Nontuberculous mycobacterial infection,2,0,0
+143,144,Ovarian cancer,2,0,0
+144,145,Paraganglioma,2,0,0
+145,146,Parkinson disease,2,0,0
+146,147,Pericarditis,2,0,0
+147,148,Peripheral T-cell lymphoma,2,0,0
+148,149,Pheochromocytoma,2,0,0
+149,150,Pneumonia,2,0,0
+150,151,Porokeratosis,2,0,0
+151,152,Prostate cancer,2,0,0
+152,153,Prurigo pigmentosa,2,0,0
+153,154,Pulmonary edema,2,0,0
+154,155,Pulmonary hypertension,2,0,0
+155,156,Schistosomiasis,2,0,0
+156,157,Sinusitis,2,0,0
+157,158,Spinal hematoma,2,0,0
+158,159,Squamous cell carcinoma of skin,2,0,0
+159,160,Supraventricular tachycardia,2,0,0
+160,161,Syphilis,2,0,0
+161,162,Thrombotic microangiopathy,2,0,0
+162,163,Thyroid carcinoma,2,0,0
+163,164,Vasospastic angina,2,0,0
+164,165,Ventricular fibrillation,2,0,0
+165,166,Ventricular tachycardia,2,0,0
+166,167,Wellens syndrome,2,0,0
+167,168,Wolff-Parkinson-White syndrome,2,0,0
+168,169,Achalasia,1,0,0
+169,170,Acute kidney injury,1,0,0
+170,171,Acute lymphoblastic leukemia,1,0,0
+171,172,Acute-on-chronic liver failure,1,0,0
+172,173,Adult-onset Still disease,1,0,0
+173,174,Alport syndrome,1,0,0
+174,175,Aortic coarctation,1,0,0
+175,176,Autoimmune hemolytic anemia,1,0,0
+176,177,Basal cell carcinoma,1,0,0
+177,178,Behçet disease,1,0,0
+178,179,Brain abscess,1,0,0
+179,180,Brucellosis,1,0,0
+180,181,Budd-Chiari syndrome,1,0,0
+181,182,Chordoma,1,0,0
+182,183,Chronic kidney disease,1,0,0
+183,184,Colorectal cancer,1,0,0
+184,185,Crohn disease,1,0,0
+185,186,"Diabetes mellitus, acute complication",1,0,0
+186,187,Drug-induced liver injury,1,0,0
+187,188,Endometrial cancer,1,0,0
+188,189,Fournier gangrene,1,0,0
+189,190,Gallstone ileus / Bouveret syndrome,1,0,0
+190,191,Glioblastoma,1,0,0
+191,192,Graves disease,1,0,0
+192,193,HIV infection,1,0,0
+193,194,Heart failure,1,0,0
+194,195,Hemorrhagic stroke,1,0,0
+195,196,Herpes simplex virus infection,1,0,0
+196,197,Herpes zoster / varicella-zoster virus infection,1,0,0
+197,198,Hypercortisolism,1,0,0
+198,199,Hyperparathyroidism,1,0,0
+199,200,Ichthyosis,1,0,0
+200,201,Liver failure,1,0,0
+201,202,Long QT syndrome,1,0,0
+202,203,Marfan syndrome,1,0,0
+203,204,Mastitis,1,0,0
+204,205,"Meningitis, other specified",1,0,0
+205,206,Metastatic cancer of unknown primary,1,0,0
+206,207,Ménière disease,1,0,0
+207,208,Nonseminomatous germ cell tumor,1,0,0
+208,209,Osteomyelitis,1,0,0
+209,210,Other specified genitourinary disorder,1,0,1
+210,211,Pituitary adenoma,1,0,0
+211,212,Plasma cell neoplasm,1,0,0
+212,213,Pleural mesothelioma,1,0,0
+213,214,Preeclampsia / eclampsia,1,0,0
+214,215,Retinoblastoma,1,0,0
+215,216,Salivary gland malignancy,1,0,0
+216,217,Scleroderma,1,0,0
+217,218,Small cell lung carcinoma,1,0,0
+218,219,Spontaneous coronary artery dissection,1,0,0
+219,220,Stevens-Johnson syndrome,1,0,0
+220,221,Subdural hematoma,1,0,0
+221,222,Thymoma,1,0,0
+222,223,Trigeminal neuralgia,1,0,0
+223,224,Urothelial carcinoma,1,0,0
+224,225,Uveitis,1,0,0
+225,226,Venous thromboembolism,1,0,0
+226,227,Whipple disease,1,0,0
+227,228,Antiphospholipid syndrome,0,1,0
+228,229,Ischemic colitis,0,1,0
+229,230,Kaposi sarcoma,0,1,0
+230,231,Peptic ulcer disease,0,1,0
+231,232,Gastroesophageal reflux disease,0,1,0
+232,233,Calciphylaxis,0,1,0
+233,234,Acute respiratory distress syndrome,0,1,0
+234,235,Ulcerative colitis,0,1,0
+235,236,Unstable angina,0,1,0
+236,237,Acute myeloid leukemia,0,1,0
+237,238,Primary adrenal insufficiency,0,1,0
+238,239,Acromegaly,0,1,0
+239,240,Allergic bronchopulmonary aspergillosis,0,1,0
+240,241,Amyotrophic lateral sclerosis,0,1,0
+241,242,Anorexia nervosa,0,1,0
+242,243,Acute disseminated encephalomyelitis,0,1,0
+243,244,Acute mesenteric ischemia,0,1,0
+244,245,Viral hepatitis,0,1,0
+245,246,Atrial fibrillation,0,1,0
+246,247,Multiple sclerosis,0,1,0
+247,248,Guillain-Barré syndrome,0,1,0
+248,249,Liver cirrhosis,0,1,0
+249,250,Rheumatoid arthritis,0,1,0
+250,251,Chronic obstructive pulmonary disease,0,1,0
+251,252,Meningioma,0,1,0
+252,253,Osteoarthritis,0,1,0
+253,254,Pyelonephritis,0,1,0
+254,255,Cholecystitis,0,1,0

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+audit/
+subset_recalculated/
+prepared_cases/
+*.env
+.DS_Store

@@ -1,0 +1,915 @@
+{"case_id":1,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary cutaneous meningioma"}}}
+{"case_id":2,"status":"ok","answers":{"dx_mcq4":{"choice":"Scrotal ulceration secondary to induction chemotherapy with ATRA"}}}
+{"case_id":3,"status":"ok","answers":{"dx_mcq4":{"choice":"Cerebral Cavernous Malformation (CCM1)"}}}
+{"case_id":4,"status":"ok","answers":{"dx_mcq4":{"choice":"Microvenular hemangioma (MVH)"}}}
+{"case_id":5,"status":"ok","answers":{"dx_mcq4":{"choice":"Left maxillary giant cell reparative granuloma (GCRG)"}}}
+{"case_id":6,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic Crohn disease"}}}
+{"case_id":7,"status":"ok","answers":{"dx_mcq4":{"choice":"Segmental stiff skin syndrome (SSS)"}}}
+{"case_id":8,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary cutaneous trichosporonosis caused by Trichosporon mycotoxinivorans"}}}
+{"case_id":9,"status":"ok","answers":{"dx_mcq4":{"choice":"Aquagenic syringeal acrokeratoderma (ASA)"}}}
+{"case_id":10,"status":"ok","answers":{"dx_mcq4":{"choice":"Facial discoid dermatosis (FDD)"}}}
+{"case_id":11,"status":"ok","answers":{"dx_mcq4":{"choice":"Orbital abscess secondary to acute dacryocystitis"}}}
+{"case_id":12,"status":"ok","answers":{"dx_mcq4":{"choice":"Kaposiform hemangioendothelioma (KHE) of the internal auditory canal"}}}
+{"case_id":13,"status":"ok","answers":{"dx_mcq4":{"choice":"Gadolinium-associated plaques (GAP)"}}}
+{"case_id":14,"status":"ok","answers":{"dx_mcq4":{"choice":"Milk-alkali syndrome"}}}
+{"case_id":15,"status":"ok","answers":{"dx_mcq4":{"choice":"Oral histoplasmosis"}}}
+{"case_id":16,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant macroprolactinoma"}}}
+{"case_id":17,"status":"ok","answers":{"dx_mcq4":{"choice":"Nodular amyloid"}}}
+{"case_id":18,"status":"ok","answers":{"dx_mcq4":{"choice":"ERK inhibitor-associated retinopathy (ERKAR)"}}}
+{"case_id":19,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic follicular thyroid carcinoma"}}}
+{"case_id":20,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced ANCA vasculitis secondary to hydralazine"}}}
+{"case_id":21,"status":"ok","answers":{"dx_mcq4":{"choice":"Saturday night retinopathy with orbital compression syndrome"}}}
+{"case_id":22,"status":"ok","answers":{"dx_mcq4":{"choice":"Antimelanoma differentiation associated gene 5 clinically amyopathic dermatomyositis"}}}
+{"case_id":23,"status":"ok","answers":{"dx_mcq4":{"choice":"Clostridioides difficile infection"}}}
+{"case_id":24,"status":"ok","answers":{"dx_mcq4":{"choice":"Foreign body granulomatous reaction due to retained mineral fragments"}}}
+{"case_id":25,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced bilateral choroidal detachment"}}}
+{"case_id":26,"status":"ok","answers":{"dx_mcq4":{"choice":"Chemical burns of the pharynx and esophagus due to e-cigarette injury"}}}
+{"case_id":27,"status":"ok","answers":{"dx_mcq4":{"choice":"Histiocytoid Sweet syndrome"}}}
+{"case_id":28,"status":"ok","answers":{"dx_mcq4":{"choice":"Bayés syndrome (Advanced interatrial block with paroxysmal atrial arrhythmias)"}}}
+{"case_id":29,"status":"ok","answers":{"dx_mcq4":{"choice":"IgG4-related rhinosinusitis with concurrent Streptococcus constellatus bacterial rhinosinusitis"}}}
+{"case_id":30,"status":"ok","answers":{"dx_mcq4":{"choice":"Nevocytic ciliary body nevus with extrascleral extension"}}}
+{"case_id":31,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic dermatophytosis (Tinea) due to Trichophyton rubrum"}}}
+{"case_id":32,"status":"ok","answers":{"dx_mcq4":{"choice":"Extrafacial granuloma faciale"}}}
+{"case_id":33,"status":"ok","answers":{"dx_mcq4":{"choice":"Cardiac metastasis from lung cancer (intracardiac mass)"}}}
+{"case_id":34,"status":"ok","answers":{"dx_mcq4":{"choice":"Toxic encephalopathy due to systemic absorption of topical ketamine-amitriptyline-lidocaine compound"}}}
+{"case_id":35,"status":"ok","answers":{"dx_mcq4":{"choice":"Cardiac Memory (T-wave memory)"}}}
+{"case_id":36,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary cutaneous cryptococcosis (PCC)"}}}
+{"case_id":37,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous plasmablastic posttransplantation lymphoproliferative disorder (pPTLD)"}}}
+{"case_id":38,"status":"ok","answers":{"dx_mcq4":{"choice":"Nevus comedonicus"}}}
+{"case_id":39,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous Crohn's disease"}}}
+{"case_id":40,"status":"ok","answers":{"dx_mcq4":{"choice":"Invasive squamous cell carcinoma arising in a seborrheic keratosis of the eyelid"}}}
+{"case_id":41,"status":"ok","answers":{"dx_mcq4":{"choice":"Catheter-induced cardiac irritation/ectopy"}}}
+{"case_id":42,"status":"ok","answers":{"dx_mcq4":{"choice":"Granulomatous hypersensitivity reaction (foreign-body/sarcoidal) to tattoo pigment"}}}
+{"case_id":43,"status":"ok","answers":{"dx_mcq4":{"choice":"Left posterior fascicular ventricular tachycardia (LPF-VT) associated with anti-ERBB2 therapy"}}}
+{"case_id":44,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated enterovirus infection with bullous lesions"}}}
+{"case_id":45,"status":"ok","answers":{"dx_mcq4":{"choice":"Immune checkpoint inhibitor-induced dermatomyositis"}}}
+{"case_id":46,"status":"ok","answers":{"dx_mcq4":{"choice":"IgG4-related disease"}}}
+{"case_id":47,"status":"ok","answers":{"dx_mcq4":{"choice":"Isorhythmic atrioventricular dissociation (AVD) with atrial ectopic rhythm and junctional rhythm"}}}
+{"case_id":48,"status":"ok","answers":{"dx_mcq4":{"choice":"Borderline Lepromatous Leprosy"}}}
+{"case_id":49,"status":"ok","answers":{"dx_mcq4":{"choice":"Diffuse Axonal Injury"}}}
+{"case_id":50,"status":"ok","answers":{"dx_mcq4":{"choice":"Immune checkpoint inhibitor–induced psoriasiform dermatitis"}}}
+{"case_id":51,"status":"ok","answers":{"dx_mcq4":{"choice":"Bidirectional ventricular tachycardia due to digoxin effect with concurrent hypokalemia"}}}
+{"case_id":52,"status":"ok","answers":{"dx_mcq4":{"choice":"Progressive mucinous histiocytosis (PMH)"}}}
+{"case_id":53,"status":"ok","answers":{"dx_mcq4":{"choice":"Neuronal intranuclear inclusion disease (NIID)"}}}
+{"case_id":54,"status":"ok","answers":{"dx_mcq4":{"choice":"Lymphocytic vasculitis"}}}
+{"case_id":55,"status":"ok","answers":{"dx_mcq4":{"choice":"Degenerative conduction system disease"}}}
+{"case_id":56,"status":"ok","answers":{"dx_mcq4":{"choice":"Arnold nerve reflex (cough due to auricular branch vagus nerve irritation)"}}}
+{"case_id":57,"status":"ok","answers":{"dx_mcq4":{"choice":"Eosinophilic annular erythema (EAE)"}}}
+{"case_id":58,"status":"ok","answers":{"dx_mcq4":{"choice":"Atrial flutter with 1:1 conduction"}}}
+{"case_id":59,"status":"ok","answers":{"dx_mcq4":{"choice":"Anastrozole-associated uveitis with cystoid macular edema"}}}
+{"case_id":60,"status":"ok","answers":{"dx_mcq4":{"choice":"Ostium secundum atrial septal defect (OS-ASD)"}}}
+{"case_id":61,"status":"ok","answers":{"dx_mcq4":{"choice":"Melanocytic neurocristic hamartoma"}}}
+{"case_id":62,"status":"ok","answers":{"dx_mcq4":{"choice":"Type I cryoglobulinemia associated with multiple myeloma"}}}
+{"case_id":63,"status":"ok","answers":{"dx_mcq4":{"choice":"Synchysis scintillans with morning glory disc anomaly and chronic retinal detachment"}}}
+{"case_id":64,"status":"ok","answers":{"dx_mcq4":{"choice":"Tertiary amine-induced epithelial keratopathy"}}}
+{"case_id":65,"status":"ok","answers":{"dx_mcq4":{"choice":"Pigmented Poroma"}}}
+{"case_id":66,"status":"ok","answers":{"dx_mcq4":{"choice":"Intralymphatic histiocytosis"}}}
+{"case_id":67,"status":"ok","answers":{"dx_mcq4":{"choice":"Pneumonia leading to sepsis and encephalopathy"}}}
+{"case_id":68,"status":"ok","answers":{"dx_mcq4":{"choice":"Muscle herniation (fascial defect) of the rectus femoris"}}}
+{"case_id":69,"status":"ok","answers":{"dx_mcq4":{"choice":"Pagetoid reticulosis (Woringer-Kolopp disease)"}}}
+{"case_id":70,"status":"ok","answers":{"dx_mcq4":{"choice":"Cholecystocardial syndrome (CCS) due to poorly differentiated adenocarcinoma of the pancreaticoduodenal junction"}}}
+{"case_id":71,"status":"ok","answers":{"dx_mcq4":{"choice":"Poikilodermatous mycosis fungoides (PMF) stage IB disease"}}}
+{"case_id":72,"status":"ok","answers":{"dx_mcq4":{"choice":"Three-vessel obstructive coronary artery disease"}}}
+{"case_id":73,"status":"ok","answers":{"dx_mcq4":{"choice":"Cytomegalovirus (CMV) vulvar ulceration"}}}
+{"case_id":74,"status":"ok","answers":{"dx_mcq4":{"choice":"Inverted Papilloma"}}}
+{"case_id":75,"status":"ok","answers":{"dx_mcq4":{"choice":"Foreign body (bee stinger) embedded in the laryngeal surface of the epiglottis"}}}
+{"case_id":76,"status":"ok","answers":{"dx_mcq4":{"choice":"Low-grade chondrosarcoma of the mastoid with facial nerve involvement"}}}
+{"case_id":77,"status":"ok","answers":{"dx_mcq4":{"choice":"Deficiency of the interleukin-36 receptor antagonist (DITRA)"}}}
+{"case_id":78,"status":"ok","answers":{"dx_mcq4":{"choice":"Eosinophilic annular erythema (EAE)"}}}
+{"case_id":79,"status":"ok","answers":{"dx_mcq4":{"choice":"Overlap of bullous pemphigoid, anti-p200 pemphigoid, and anti-laminin-332 mucous membrane pemphigoid with anti-CNTN1-positive inflammatory polyneuropathy"}}}
+{"case_id":80,"status":"ok","answers":{"dx_mcq4":{"choice":"Atrioventricular Reciprocating Tachycardia (AVRT) – Wolff-Parkinson-White (WPW) Syndrome"}}}
+{"case_id":81,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Strongyloides stercoralis infection with ocular involvement (choroiditis)"}}}
+{"case_id":82,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe Hyperkalemia"}}}
+{"case_id":83,"status":"ok","answers":{"dx_mcq4":{"choice":"Enhanced S-cone syndrome (ESCS)"}}}
+{"case_id":84,"status":"ok","answers":{"dx_mcq4":{"choice":"CAR T-cell–related graft-versus-host disease–like reaction"}}}
+{"case_id":85,"status":"ok","answers":{"dx_mcq4":{"choice":"Rosacea-like angiosarcoma (Cutaneous angiosarcoma, stage IIB - T2aN0M0G2)"}}}
+{"case_id":86,"status":"ok","answers":{"dx_mcq4":{"choice":"Sinus node dysfunction in the donor heart's right atrium"}}}
+{"case_id":87,"status":"ok","answers":{"dx_mcq4":{"choice":"Myopericarditis"}}}
+{"case_id":88,"status":"ok","answers":{"dx_mcq4":{"choice":"Post-traumatic vidian nerve (pterygopalatine ganglion) injury"}}}
+{"case_id":89,"status":"ok","answers":{"dx_mcq4":{"choice":"Accelerated atrioventricular junctional tachycardia with isorhythmic atrioventricular dissociation"}}}
+{"case_id":90,"status":"ok","answers":{"dx_mcq4":{"choice":"Caruncular melanoma"}}}
+{"case_id":91,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced cutaneous small vessel (lymphocytic) vasculitis"}}}
+{"case_id":92,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous Colletotrichum gloeosporioides infection"}}}
+{"case_id":93,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute inferoposterolateral ST-segment elevation myocardial infarction (STEMI) secondary to coronary vasospasm"}}}
+{"case_id":94,"status":"ok","answers":{"dx_mcq4":{"choice":"Porokeratotic eccrine ostial and dermal duct nevus (PEODDN)"}}}
+{"case_id":95,"status":"ok","answers":{"dx_mcq4":{"choice":"Progressive Ataxia and Palatal Tremor (PAPT), sporadic type"}}}
+{"case_id":96,"status":"ok","answers":{"dx_mcq4":{"choice":"Neutrophilic sebaceous adenitis (NSA)"}}}
+{"case_id":97,"status":"ok","answers":{"dx_mcq4":{"choice":"Anti-TIF-1γ juvenile dermatomyositis (JDM)"}}}
+{"case_id":98,"status":"ok","answers":{"dx_mcq4":{"choice":"Follicular mucinosis"}}}
+{"case_id":99,"status":"ok","answers":{"dx_mcq4":{"choice":"Epidermolysis bullosa pruriginosa (EBP)"}}}
+{"case_id":100,"status":"ok","answers":{"dx_mcq4":{"choice":"Telangiectatic metastatic breast carcinoma (TMBC)"}}}
+{"case_id":101,"status":"ok","answers":{"dx_mcq4":{"choice":"PD-1–associated circumorificial plasmacytosis (CP)"}}}
+{"case_id":102,"status":"ok","answers":{"dx_mcq4":{"choice":"Annular epidermolytic ichthyosis (AEI)"}}}
+{"case_id":103,"status":"ok","answers":{"dx_mcq4":{"choice":"Intra-atrial reentrant tachycardia (IART) with variable atrioventricular block"}}}
+{"case_id":104,"status":"ok","answers":{"dx_mcq4":{"choice":"Junctional epidermolysis bullosa (integrin α3 deficiency)"}}}
+{"case_id":105,"status":"ok","answers":{"dx_mcq4":{"choice":"Mature teratoma of the mandible"}}}
+{"case_id":106,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronically retained intravitreal air with altitude-dependent ocular pain"}}}
+{"case_id":107,"status":"ok","answers":{"dx_mcq4":{"choice":"Keloidal scleroderma"}}}
+{"case_id":108,"status":"ok","answers":{"dx_mcq4":{"choice":"Linear atrophoderma of Moulin"}}}
+{"case_id":109,"status":"ok","answers":{"dx_mcq4":{"choice":"Acrodermatitis continua of Hallopeau (ACH)"}}}
+{"case_id":110,"status":"ok","answers":{"dx_mcq4":{"choice":"Cerebral amyloid angiopathy (CAA) with concurrent immune thrombocytopenic purpura"}}}
+{"case_id":111,"status":"ok","answers":{"dx_mcq4":{"choice":"Inverse lichen planus"}}}
+{"case_id":112,"status":"ok","answers":{"dx_mcq4":{"choice":"Hypomagnesemia secondary to glucose-mediated osmotic diuresis"}}}
+{"case_id":113,"status":"ok","answers":{"dx_mcq4":{"choice":"Wolff-Parkinson-White (WPW) syndrome presenting with ventricular fibrillation"}}}
+{"case_id":114,"status":"ok","answers":{"dx_mcq4":{"choice":"Synthetic Cannabinoid–Induced Toxic Encephalopathy"}}}
+{"case_id":115,"status":"ok","answers":{"dx_mcq4":{"choice":"Chemical burn from alkyl nitrite (poppers/Jungle Juice)"}}}
+{"case_id":116,"status":"ok","answers":{"dx_mcq4":{"choice":"Retinopathy associated with the use of hair dye aromatic amines (RAHDAA)"}}}
+{"case_id":117,"status":"ok","answers":{"dx_mcq4":{"choice":"Staphylococcal bullous infection (e.g., bullous impetigo)"}}}
+{"case_id":118,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19-associated optic neuritis and retinal vasculitis"}}}
+{"case_id":119,"status":"ok","answers":{"dx_mcq4":{"choice":"Eruptive pruritic papular porokeratosis (EPPP)"}}}
+{"case_id":120,"status":"ok","answers":{"dx_mcq4":{"choice":"Myopic macular pit"}}}
+{"case_id":121,"status":"ok","answers":{"dx_mcq4":{"choice":"Definite bilateral Ménière disease"}}}
+{"case_id":122,"status":"ok","answers":{"dx_mcq4":{"choice":"Vagus-mediated paroxysmal atrioventricular block (VP-AVB)"}}}
+{"case_id":123,"status":"ok","answers":{"dx_mcq4":{"choice":"Autoimmune choroidopathy associated with CVID"}}}
+{"case_id":124,"status":"ok","answers":{"dx_mcq4":{"choice":"Axillary mammary-like gland adenocarcinoma"}}}
+{"case_id":125,"status":"ok","answers":{"dx_mcq4":{"choice":"Clear cell (pale cell) basal cell carcinoma"}}}
+{"case_id":126,"status":"ok","answers":{"dx_mcq4":{"choice":"Papular elastorrhexis"}}}
+{"case_id":127,"status":"ok","answers":{"dx_mcq4":{"choice":"Parkinsonian tremor-induced ECG artifacts (pseudo-arrhythmias)"}}}
+{"case_id":128,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous angiosarcoma"}}}
+{"case_id":129,"status":"ok","answers":{"dx_mcq4":{"choice":"Short-coupled polymorphic ventricular tachycardia/ventricular fibrillation (SC-PMVT/VF) variant of idiopathic ventricular fibrillation"}}}
+{"case_id":130,"status":"ok","answers":{"dx_mcq4":{"choice":"Petrified ear"}}}
+{"case_id":131,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 with transient transmural ischemic injury due to coronary vasospasm or coronary thrombus with subsequent lysis"}}}
+{"case_id":132,"status":"ok","answers":{"dx_mcq4":{"choice":"Trifascicular heart block (Bifascicular block with first-degree AV block progressing to complete heart block)"}}}
+{"case_id":133,"status":"ok","answers":{"dx_mcq4":{"choice":"Benign mucosal cysts of the torus tubarius with secondary infection"}}}
+{"case_id":134,"status":"ok","answers":{"dx_mcq4":{"choice":"Lymphomatosis cerebri variant of diffuse large B-cell lymphoma (DLBCL)"}}}
+{"case_id":135,"status":"ok","answers":{"dx_mcq4":{"choice":"Fibrous cephalic plaque (FCP) associated with tuberous sclerosis complex (TSC)"}}}
+{"case_id":136,"status":"ok","answers":{"dx_mcq4":{"choice":"Bifascicular block with infra-Hisian Wenckebach block"}}}
+{"case_id":137,"status":"ok","answers":{"dx_mcq4":{"choice":"Papillary hemangioma"}}}
+{"case_id":138,"status":"ok","answers":{"dx_mcq4":{"choice":"Acrodermatitis continua of Hallopeau (ACH)"}}}
+{"case_id":139,"status":"ok","answers":{"dx_mcq4":{"choice":"Radioiodine-refractory vesicular thyroid carcinoma (VTC) with sinonasal metastasis"}}}
+{"case_id":140,"status":"ok","answers":{"dx_mcq4":{"choice":"Pheochromocytoma-induced cardiomyopathy"}}}
+{"case_id":141,"status":"ok","answers":{"dx_mcq4":{"choice":"Hypertrophic actinic keratosis"}}}
+{"case_id":142,"status":"ok","answers":{"dx_mcq4":{"choice":"Persistent craniopharyngeal canal with ectopic pituitary tissue"}}}
+{"case_id":143,"status":"ok","answers":{"dx_mcq4":{"choice":"Cytomegalovirus (CMV) perianal ulcers"}}}
+{"case_id":144,"status":"ok","answers":{"dx_mcq4":{"choice":"Febrile ulceronecrotic Mucha-Habermann disease (FUMHD)"}}}
+{"case_id":145,"status":"ok","answers":{"dx_mcq4":{"choice":"Aconitine poisoning-induced ventricular tachycardia with cardiogenic shock"}}}
+{"case_id":146,"status":"ok","answers":{"dx_mcq4":{"choice":"Atypical acral melanocytic nevus"}}}
+{"case_id":147,"status":"ok","answers":{"dx_mcq4":{"choice":"Linear or annular lupus erythematosus panniculitis of the scalp (LALPS)"}}}
+{"case_id":148,"status":"ok","answers":{"dx_mcq4":{"choice":"Oral Colloid Milium"}}}
+{"case_id":149,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant cell tumor of soft tissue (GCT-ST)"}}}
+{"case_id":150,"status":"ok","answers":{"dx_mcq4":{"choice":"Transient left abducens (cranial nerve VI) nerve palsy"}}}
+{"case_id":151,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute ischemic stroke (cardioembolic origin secondary to atrial fibrillation)"}}}
+{"case_id":152,"status":"ok","answers":{"dx_mcq4":{"choice":"Achalasia Type III"}}}
+{"case_id":153,"status":"ok","answers":{"dx_mcq4":{"choice":"Halo scalp ring (pressure necrosis)"}}}
+{"case_id":154,"status":"ok","answers":{"dx_mcq4":{"choice":"Dominant dystrophic epidermolysis bullosa (EB)"}}}
+{"case_id":155,"status":"ok","answers":{"dx_mcq4":{"choice":"BRASH syndrome (Bradycardia, Renal failure, AV blockade, Shock, and Hyperkalemia)"}}}
+{"case_id":156,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced blepharitis and ectropion associated with TNF-α inhibitors (infliximab and adalimumab)"}}}
+{"case_id":157,"status":"ok","answers":{"dx_mcq4":{"choice":"Erdafitinib-associated retinopathy"}}}
+{"case_id":158,"status":"ok","answers":{"dx_mcq4":{"choice":"Bullous pilomatricoma"}}}
+{"case_id":159,"status":"ok","answers":{"dx_mcq4":{"choice":"Mature cystic teratoma of the cerebellopontine angle (CPA)"}}}
+{"case_id":160,"status":"ok","answers":{"dx_mcq4":{"choice":"Complete orbital enucleation as a complication of functional endoscopic sinus surgery (FESS)"}}}
+{"case_id":161,"status":"ok","answers":{"dx_mcq4":{"choice":"Hemosiderotic fibrolipomatous tumor (HFLT)"}}}
+{"case_id":162,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated nontuberculous mycobacterial infection with anti-IFN-γ autoantibodies"}}}
+{"case_id":163,"status":"ok","answers":{"dx_mcq4":{"choice":"FIP1L1-PDGFRA–positive chronic eosinophilic leukemia (CEL) with associated generalized eruptive histiocytosis (GEH)"}}}
+{"case_id":164,"status":"ok","answers":{"dx_mcq4":{"choice":"Blastic plasmacytoid dendritic cell neoplasm (BPDCN) with polyradiculopathy"}}}
+{"case_id":165,"status":"ok","answers":{"dx_mcq4":{"choice":"Nocardia brasiliensis skin infection"}}}
+{"case_id":166,"status":"ok","answers":{"dx_mcq4":{"choice":"Idiopathic localized lipoatrophy"}}}
+{"case_id":167,"status":"ok","answers":{"dx_mcq4":{"choice":"Chikungunya virus-induced bilateral stromal keratouveitis"}}}
+{"case_id":168,"status":"ok","answers":{"dx_mcq4":{"choice":"Traumatic bacterial endophthalmitis (Cellulosimicrobium cellulans)"}}}
+{"case_id":169,"status":"ok","answers":{"dx_mcq4":{"choice":"Well-differentiated liposarcoma"}}}
+{"case_id":170,"status":"ok","answers":{"dx_mcq4":{"choice":"Nonsexually acquired genital ulceration (NSAGU)/Lipschütz ulcers associated with Mycoplasma fermentans infection"}}}
+{"case_id":171,"status":"ok","answers":{"dx_mcq4":{"choice":"Paradoxical eczematous reaction to biologics"}}}
+{"case_id":172,"status":"ok","answers":{"dx_mcq4":{"choice":"Retinitis pigmentosa"}}}
+{"case_id":173,"status":"ok","answers":{"dx_mcq4":{"choice":"Netherton syndrome"}}}
+{"case_id":174,"status":"ok","answers":{"dx_mcq4":{"choice":"Intravascular NK/T-cell lymphoma, nasal type"}}}
+{"case_id":175,"status":"ok","answers":{"dx_mcq4":{"choice":"Bidirectional ventricular tachycardia (BVT) induced by cocaine use with associated myocardial injury"}}}
+{"case_id":176,"status":"ok","answers":{"dx_mcq4":{"choice":"Syndromic craniosynostosis (USP9X-associated)"}}}
+{"case_id":177,"status":"ok","answers":{"dx_mcq4":{"choice":"Subacute left ventricular free wall rupture (LVFWR) complicating acute myocardial infarction"}}}
+{"case_id":178,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute lymphoblastic leukemia relapse"}}}
+{"case_id":179,"status":"ok","answers":{"dx_mcq4":{"choice":"Lymphatic thrombosis with recanalization (post-surgical)"}}}
+{"case_id":180,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent lung cancer with malignant compression of the pulmonary arteries"}}}
+{"case_id":181,"status":"ok","answers":{"dx_mcq4":{"choice":"Benign lymphangioendothelioma (BLAE)"}}}
+{"case_id":182,"status":"ok","answers":{"dx_mcq4":{"choice":"Fibrofatty residua of involuted infantile hemangioma"}}}
+{"case_id":183,"status":"ok","answers":{"dx_mcq4":{"choice":"Glioblastoma (World Health Organization grade IV) with optic nerve invasion and intraocular extension"}}}
+{"case_id":184,"status":"ok","answers":{"dx_mcq4":{"choice":"Prurigo pigmentosa"}}}
+{"case_id":185,"status":"ok","answers":{"dx_mcq4":{"choice":"Prurigo pigmentosa"}}}
+{"case_id":186,"status":"ok","answers":{"dx_mcq4":{"choice":"Pseudoxanthoma elasticum-like disorder with coagulation deficiency"}}}
+{"case_id":187,"status":"ok","answers":{"dx_mcq4":{"choice":"Xanthoma disseminatum"}}}
+{"case_id":188,"status":"ok","answers":{"dx_mcq4":{"choice":"Coronary Artery Disease (CAD) with Giant R-wave Syndrome"}}}
+{"case_id":189,"status":"ok","answers":{"dx_mcq4":{"choice":"Cerebrospinal fluid (CSF) venous fistula causing spontaneous intracranial hypotension (SIH)"}}}
+{"case_id":190,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic frontal sinusitis with cutaneous fistula"}}}
+{"case_id":191,"status":"ok","answers":{"dx_mcq4":{"choice":"Idiopathic Ventricular Tachycardia (likely Fascicular VT or RVOT VT)"}}}
+{"case_id":192,"status":"ok","answers":{"dx_mcq4":{"choice":"Eruptive atypical melanocytic nevi"}}}
+{"case_id":193,"status":"ok","answers":{"dx_mcq4":{"choice":"Pacemaker lead displacement or malfunction"}}}
+{"case_id":194,"status":"ok","answers":{"dx_mcq4":{"choice":"Emulsified silicone oil in a lamellar macular hole"}}}
+{"case_id":195,"status":"ok","answers":{"dx_mcq4":{"choice":"Post-stroke stereotypy secondary to acute left thalamic infarct"}}}
+{"case_id":196,"status":"ok","answers":{"dx_mcq4":{"choice":"Grover’s disease (transient acantholytic dermatosis)"}}}
+{"case_id":197,"status":"ok","answers":{"dx_mcq4":{"choice":"Dupilumab-associated cicatrizing conjunctivitis"}}}
+{"case_id":198,"status":"ok","answers":{"dx_mcq4":{"choice":"Lynch syndrome–associated endometrial carcinoma"}}}
+{"case_id":199,"status":"ok","answers":{"dx_mcq4":{"choice":"Mpox"}}}
+{"case_id":200,"status":"ok","answers":{"dx_mcq4":{"choice":"Ocular syphilis (acute syphilitic posterior placoid chorioretinitis)"}}}
+{"case_id":201,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous leiomyoma"}}}
+{"case_id":202,"status":"ok","answers":{"dx_mcq4":{"choice":"Mesenteric lymphoma with bowel ischemia"}}}
+{"case_id":203,"status":"ok","answers":{"dx_mcq4":{"choice":"Propylthiouracil-induced ANCA-associated vasculitis"}}}
+{"case_id":204,"status":"ok","answers":{"dx_mcq4":{"choice":"Complete right bundle-branch block (CRBBB) with left anterior fascicular block (LAFB), with an apparent change to CRBBB with left posterior fascicular block (LPFB) due to lead reversal error"}}}
+{"case_id":205,"status":"ok","answers":{"dx_mcq4":{"choice":"Methimazole-induced vasculitis"}}}
+{"case_id":206,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute inferior ST-elevation myocardial infarction (secondary to saphenous vein graft occlusion)"}}}
+{"case_id":207,"status":"ok","answers":{"dx_mcq4":{"choice":"Ocular Cicatricial Pemphigoid"}}}
+{"case_id":208,"status":"ok","answers":{"dx_mcq4":{"choice":"Retained catheter fragment leading to cerebrospinal fluid (CSF) leak"}}}
+{"case_id":209,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous malakoplakia"}}}
+{"case_id":210,"status":"ok","answers":{"dx_mcq4":{"choice":"Pyogenic granuloma (lobular capillary hemangioma)"}}}
+{"case_id":211,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary hyperparathyroidism with osteitis fibrosa cystica and brown tumor"}}}
+{"case_id":212,"status":"ok","answers":{"dx_mcq4":{"choice":"Dexamethasone implant-induced retinal indentation and damage following pars plana vitrectomy with sulfur hexafluoride gas"}}}
+{"case_id":213,"status":"ok","answers":{"dx_mcq4":{"choice":"Ocular surface squamous neoplasia (conjunctival squamous cell carcinoma in situ or invasive)"}}}
+{"case_id":214,"status":"ok","answers":{"dx_mcq4":{"choice":"Macular retinal vein occlusion with chronic cystoid macular edema"}}}
+{"case_id":215,"status":"ok","answers":{"dx_mcq4":{"choice":"Post-traumatic dehisced wound following degloving injury"}}}
+{"case_id":216,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 pneumonia"}}}
+{"case_id":217,"status":"ok","answers":{"dx_mcq4":{"choice":"Subcutaneous dirofilariasis"}}}
+{"case_id":218,"status":"ok","answers":{"dx_mcq4":{"choice":"Annular atrophic lichen planus (AALP)"}}}
+{"case_id":219,"status":"ok","answers":{"dx_mcq4":{"choice":"Multiple hereditary infundibulocystic basal cell carcinoma syndrome (MHIBCC)"}}}
+{"case_id":220,"status":"ok","answers":{"dx_mcq4":{"choice":"Plasmablastic lymphoma (PBL), stage 1 with high-risk features"}}}
+{"case_id":221,"status":"ok","answers":{"dx_mcq4":{"choice":"Pembrolizumab-induced birdshot-like chorioretinopathy"}}}
+{"case_id":222,"status":"ok","answers":{"dx_mcq4":{"choice":"RET inhibitor-associated reversible macular outer retinal segment abnormality"}}}
+{"case_id":223,"status":"ok","answers":{"dx_mcq4":{"choice":"Paradoxical nail psoriasis (drug-induced onychopathy due to secukinumab)"}}}
+{"case_id":224,"status":"ok","answers":{"dx_mcq4":{"choice":"Generalized Lichen nitidus"}}}
+{"case_id":225,"status":"ok","answers":{"dx_mcq4":{"choice":"Richter's transformation presenting as penile ulcer (transformation of chronic lymphocytic leukemia to diffuse large B-cell lymphoma)"}}}
+{"case_id":226,"status":"ok","answers":{"dx_mcq4":{"choice":"Actinic prurigo with associated cheilitis"}}}
+{"case_id":227,"status":"ok","answers":{"dx_mcq4":{"choice":"Bullous amyloidosis"}}}
+{"case_id":228,"status":"ok","answers":{"dx_mcq4":{"choice":"Systemic amyloidosis"}}}
+{"case_id":229,"status":"ok","answers":{"dx_mcq4":{"choice":"Rheumatoid meningitis"}}}
+{"case_id":230,"status":"ok","answers":{"dx_mcq4":{"choice":"Left posterior fascicular ventricular tachycardia with cardiac memory (T-wave memory)"}}}
+{"case_id":231,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic urothelial carcinoma (renal pelvis) with paraneoplastic malignant acanthosis nigricans"}}}
+{"case_id":232,"status":"ok","answers":{"dx_mcq4":{"choice":"Bilateral foveal photoreceptor and retinal pigment epithelium damage secondary to repeated low-level red-light laser exposure"}}}
+{"case_id":233,"status":"ok","answers":{"dx_mcq4":{"choice":"Multisystem Langerhans cell histiocytosis"}}}
+{"case_id":234,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe hyperkalemia due to potassium chloride overdose"}}}
+{"case_id":235,"status":"ok","answers":{"dx_mcq4":{"choice":"Multiple subacute ischemic strokes (multi-territory cerebrovascular infarctions)"}}}
+{"case_id":236,"status":"ok","answers":{"dx_mcq4":{"choice":"Reflex Syncope (Cardioinhibitory Type)"}}}
+{"case_id":237,"status":"ok","answers":{"dx_mcq4":{"choice":"Intergluteal and sacral hyperhidrosis"}}}
+{"case_id":238,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced hyperkalemia"}}}
+{"case_id":239,"status":"ok","answers":{"dx_mcq4":{"choice":"Other viral or paraviral papulosquamous eruption"}}}
+{"case_id":240,"status":"ok","answers":{"dx_mcq4":{"choice":"Traumatic tympanic membrane perforation with secondary bacterial otitis media and facial neuritis"}}}
+{"case_id":241,"status":"ok","answers":{"dx_mcq4":{"choice":"Polymicrobial bacterial iris abscess (Streptococcus intermedius and likely Actinomyces)"}}}
+{"case_id":242,"status":"ok","answers":{"dx_mcq4":{"choice":"Branch retinal vein occlusion with preretinal neovascularization"}}}
+{"case_id":243,"status":"ok","answers":{"dx_mcq4":{"choice":"Juvenile spring eruption (JSE) associated with parvovirus B19 infection"}}}
+{"case_id":244,"status":"ok","answers":{"dx_mcq4":{"choice":"Cricopharyngeus muscle dysfunction secondary to hypoglossal nerve stimulation therapy"}}}
+{"case_id":245,"status":"ok","answers":{"dx_mcq4":{"choice":"Topical fluorouracil-induced cerebellar ataxia"}}}
+{"case_id":246,"status":"ok","answers":{"dx_mcq4":{"choice":"Tufted angioma with somatic KDR mutation"}}}
+{"case_id":247,"status":"ok","answers":{"dx_mcq4":{"choice":"Long QT Syndrome (potentially congenital) with macroscopic T-wave alternans"}}}
+{"case_id":248,"status":"ok","answers":{"dx_mcq4":{"choice":"Omphalomesenteric duct polyp"}}}
+{"case_id":249,"status":"ok","answers":{"dx_mcq4":{"choice":"CD8-positive granulomatous cutaneous T-cell lymphoma"}}}
+{"case_id":250,"status":"ok","answers":{"dx_mcq4":{"choice":"Bilateral retinoblastoma with subsequent cerebral infarction following intra-arterial chemotherapy"}}}
+{"case_id":251,"status":"ok","answers":{"dx_mcq4":{"choice":"Paroxysmal atrioventricular block with bifascicular block (trifascicular block)"}}}
+{"case_id":252,"status":"ok","answers":{"dx_mcq4":{"choice":"Folliculocentric lichen sclerosus et atrophicus"}}}
+{"case_id":253,"status":"ok","answers":{"dx_mcq4":{"choice":"Nonocclusive intra-arterial metallic foreign body embolization to retinal artery"}}}
+{"case_id":254,"status":"ok","answers":{"dx_mcq4":{"choice":"Pyomyositis of the levator scapulae muscle caused by Fusobacterium necrophorum"}}}
+{"case_id":255,"status":"ok","answers":{"dx_mcq4":{"choice":"Pemphigus erythematosus (Senear-Usher syndrome)"}}}
+{"case_id":256,"status":"ok","answers":{"dx_mcq4":{"choice":"Paracentral acute middle maculopathy in sickle cell disease"}}}
+{"case_id":257,"status":"ok","answers":{"dx_mcq4":{"choice":"HTRA1-related autosomal dominant cerebral small vessel disease"}}}
+{"case_id":258,"status":"ok","answers":{"dx_mcq4":{"choice":"Donor sinus node dysfunction in a post-heart transplant patient with dual sinus node activity"}}}
+{"case_id":259,"status":"ok","answers":{"dx_mcq4":{"choice":"Right Bundle Branch Block (RBBB) with cardiac arrest due to hypoxemia from COPD exacerbation"}}}
+{"case_id":260,"status":"ok","answers":{"dx_mcq4":{"choice":"Hyperkalemia-induced arrhythmia/cardiac dysfunction"}}}
+{"case_id":261,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous malakoplakia"}}}
+{"case_id":262,"status":"ok","answers":{"dx_mcq4":{"choice":"Crohn disease"}}}
+{"case_id":263,"status":"ok","answers":{"dx_mcq4":{"choice":"EBV-positive plasmacytoma in immunocompetent patient (EPIC)"}}}
+{"case_id":264,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced pigmented purpuric dermatosis"}}}
+{"case_id":265,"status":"ok","answers":{"dx_mcq4":{"choice":"Autosomal recessive hypotrichosis (Hypotrichosis 14) due to LSS gene variants"}}}
+{"case_id":266,"status":"ok","answers":{"dx_mcq4":{"choice":"Arrhythmogenic cardiomyopathy (AC) with biventricular involvement"}}}
+{"case_id":267,"status":"ok","answers":{"dx_mcq4":{"choice":"Tuberculous serpiginous-like choroiditis"}}}
+{"case_id":268,"status":"ok","answers":{"dx_mcq4":{"choice":"Left thalamic intracerebral hemorrhage with intraventricular extension"}}}
+{"case_id":269,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe generalized recessive dystrophic epidermolysis bullosa (RDEB) with revertant mosaicism"}}}
+{"case_id":270,"status":"ok","answers":{"dx_mcq4":{"choice":"Pacemaker-mediated tachycardia"}}}
+{"case_id":271,"status":"ok","answers":{"dx_mcq4":{"choice":"Annular lichenoid dermatitis of youth (ALDY)"}}}
+{"case_id":272,"status":"ok","answers":{"dx_mcq4":{"choice":"Window-Period Acute Myocardial Infarction"}}}
+{"case_id":273,"status":"ok","answers":{"dx_mcq4":{"choice":"Combined atopic dermatitis and allergic contact dermatitis"}}}
+{"case_id":274,"status":"ok","answers":{"dx_mcq4":{"choice":"Preretinal pigmented cell growth with epiretinal membrane formation following human embryonic stem cell–derived retinal pigment epithelial cell transplantation"}}}
+{"case_id":275,"status":"ok","answers":{"dx_mcq4":{"choice":"Pigment incontinence following treatment of melanoma with TVEC"}}}
+{"case_id":276,"status":"ok","answers":{"dx_mcq4":{"choice":"Carcinoma en cuirasse (cutaneous lymphatic metastasis)"}}}
+{"case_id":277,"status":"ok","answers":{"dx_mcq4":{"choice":"Chilblain lupus erythematosus"}}}
+{"case_id":278,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous metastatic mucinous carcinoma from rectal carcinoma"}}}
+{"case_id":279,"status":"ok","answers":{"dx_mcq4":{"choice":"Genipin-induced drug‐related hyperpigmentation"}}}
+{"case_id":280,"status":"ok","answers":{"dx_mcq4":{"choice":"SARS-CoV-2–associated reactive infectious mucocutaneous eruption (RIME)"}}}
+{"case_id":281,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic cutaneous melanoma"}}}
+{"case_id":282,"status":"ok","answers":{"dx_mcq4":{"choice":"Nasal epidermoid (sebaceous) cyst"}}}
+{"case_id":283,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent infiltrative basal cell carcinoma"}}}
+{"case_id":284,"status":"ok","answers":{"dx_mcq4":{"choice":"Malignant pleural mesothelioma with tongue metastasis"}}}
+{"case_id":285,"status":"ok","answers":{"dx_mcq4":{"choice":"Nivolumab-associated choroidal depigmentation with disappearance of choroidal nevi"}}}
+{"case_id":286,"status":"ok","answers":{"dx_mcq4":{"choice":"Eosinophilic, polymorphic, and pruritic eruption associated with radiotherapy (EPPER)"}}}
+{"case_id":287,"status":"ok","answers":{"dx_mcq4":{"choice":"Euthyroid pretibial mucinosis"}}}
+{"case_id":288,"status":"ok","answers":{"dx_mcq4":{"choice":"Malignant J wave syndrome"}}}
+{"case_id":289,"status":"ok","answers":{"dx_mcq4":{"choice":"Amyotrophic lateral sclerosis-frontotemporal dementia (ALS-FTD) spectrum disorder (TBK1-related)"}}}
+{"case_id":290,"status":"ok","answers":{"dx_mcq4":{"choice":"Wellens syndrome with critical left anterior descending coronary artery stenosis"}}}
+{"case_id":291,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated xanthosiderohistiocytosis (DXSH)"}}}
+{"case_id":292,"status":"ok","answers":{"dx_mcq4":{"choice":"Schwannoma of the cervical esophagus"}}}
+{"case_id":293,"status":"ok","answers":{"dx_mcq4":{"choice":"TEMPI syndrome"}}}
+{"case_id":294,"status":"ok","answers":{"dx_mcq4":{"choice":"Mucinous nevus"}}}
+{"case_id":295,"status":"ok","answers":{"dx_mcq4":{"choice":"Generalized morphea (GM)"}}}
+{"case_id":296,"status":"ok","answers":{"dx_mcq4":{"choice":"Erdheim-Chester Disease"}}}
+{"case_id":297,"status":"ok","answers":{"dx_mcq4":{"choice":"Iododerma secondary to amiodarone therapy"}}}
+{"case_id":298,"status":"ok","answers":{"dx_mcq4":{"choice":"Minocycline-induced ocular pigmentation with retinal pigment epithelium structural changes"}}}
+{"case_id":299,"status":"ok","answers":{"dx_mcq4":{"choice":"Exophytic Schneiderian papilloma"}}}
+{"case_id":300,"status":"ok","answers":{"dx_mcq4":{"choice":"Umbilical endometriosis"}}}
+{"case_id":301,"status":"ok","answers":{"dx_mcq4":{"choice":"Bradycardia-dependent (phase 4) His-Purkinje block"}}}
+{"case_id":302,"status":"ok","answers":{"dx_mcq4":{"choice":"Folliculotropic mycosis fungoides"}}}
+{"case_id":303,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Nocardia infection"}}}
+{"case_id":304,"status":"ok","answers":{"dx_mcq4":{"choice":"Type 2 acute macular neuroretinopathy (AMN)"}}}
+{"case_id":305,"status":"ok","answers":{"dx_mcq4":{"choice":"Leukemia-associated Hyperviscosity Syndrome with Inner Ear Involvement"}}}
+{"case_id":306,"status":"ok","answers":{"dx_mcq4":{"choice":"Fungal meningoencephalitis (Candida tropicalis)"}}}
+{"case_id":307,"status":"ok","answers":{"dx_mcq4":{"choice":"Bullous Wells syndrome"}}}
+{"case_id":308,"status":"ok","answers":{"dx_mcq4":{"choice":"Periorbital Discoid Lupus Erythematosus (DLE)"}}}
+{"case_id":309,"status":"ok","answers":{"dx_mcq4":{"choice":"Bullous pemphigoid"}}}
+{"case_id":310,"status":"ok","answers":{"dx_mcq4":{"choice":"Traumatic spinal cord injury with spinal cord compression and anterolisthesis"}}}
+{"case_id":311,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous T-cell lymphoma (CTCL) stage IIIB (T2N0M0B2)"}}}
+{"case_id":312,"status":"ok","answers":{"dx_mcq4":{"choice":"Fabry disease"}}}
+{"case_id":313,"status":"ok","answers":{"dx_mcq4":{"choice":"Community-acquired methicillin-resistant Staphylococcus aureus (CA-MRSA) sepsis with septic vasculopathy"}}}
+{"case_id":314,"status":"ok","answers":{"dx_mcq4":{"choice":"Peeling skin syndrome"}}}
+{"case_id":315,"status":"ok","answers":{"dx_mcq4":{"choice":"Wellens syndrome"}}}
+{"case_id":316,"status":"ok","answers":{"dx_mcq4":{"choice":"Dual Atrial Rhythm (Recipient and Donor Atrial Activity)"}}}
+{"case_id":317,"status":"ok","answers":{"dx_mcq4":{"choice":"Pyoderma vegetans"}}}
+{"case_id":318,"status":"ok","answers":{"dx_mcq4":{"choice":"Dual tachyarrhythmias (atrial tachycardia plus slow ventricular tachycardia)"}}}
+{"case_id":319,"status":"ok","answers":{"dx_mcq4":{"choice":"Erythema annulare centrifugum"}}}
+{"case_id":320,"status":"ok","answers":{"dx_mcq4":{"choice":"Peristomal localized pemphigus vulgaris"}}}
+{"case_id":321,"status":"ok","answers":{"dx_mcq4":{"choice":"Syringocystadenocarcinoma papilliferum in situ (SCACPIS) arising in a precursor lesion of syringocystadenoma papilliferum (SCAP) with macular amyloidosis"}}}
+{"case_id":322,"status":"ok","answers":{"dx_mcq4":{"choice":"Arteriovenous malformation (low-flow type)"}}}
+{"case_id":323,"status":"ok","answers":{"dx_mcq4":{"choice":"Necrolytic migratory erythema (NME)-like eruption induced by gefitinib"}}}
+{"case_id":324,"status":"ok","answers":{"dx_mcq4":{"choice":"Central serous chorioretinopathy-related pigment epithelial detachment (CSCR-related PED)"}}}
+{"case_id":325,"status":"ok","answers":{"dx_mcq4":{"choice":"Pigmented extramammary Paget disease"}}}
+{"case_id":326,"status":"ok","answers":{"dx_mcq4":{"choice":"Hydroxyurea-induced squamous dysplasia"}}}
+{"case_id":327,"status":"ok","answers":{"dx_mcq4":{"choice":"Ipilimumab-induced Vogt-Koyanagi-Harada–like syndrome"}}}
+{"case_id":328,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic Spontaneous Urticaria"}}}
+{"case_id":329,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent cardiac infiltration of diffuse large B-cell lymphoma"}}}
+{"case_id":330,"status":"ok","answers":{"dx_mcq4":{"choice":"Trifascicular block (Right bundle-branch block with alternating left anterior and left posterior fascicular block)"}}}
+{"case_id":331,"status":"ok","answers":{"dx_mcq4":{"choice":"Neurosarcoidosis"}}}
+{"case_id":332,"status":"ok","answers":{"dx_mcq4":{"choice":"Branch Retinal Artery Occlusion (BRAO) associated with a congenital prepapillary vascular loop"}}}
+{"case_id":333,"status":"ok","answers":{"dx_mcq4":{"choice":"Rhombencephalitis caused by Listeria monocytogenes"}}}
+{"case_id":334,"status":"ok","answers":{"dx_mcq4":{"choice":"Phaeohyphomycosis"}}}
+{"case_id":335,"status":"ok","answers":{"dx_mcq4":{"choice":"Parathyroid hemangioma"}}}
+{"case_id":336,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic calcinosis cutis associated with FGFR inhibitor therapy"}}}
+{"case_id":337,"status":"ok","answers":{"dx_mcq4":{"choice":"Spindle cell lipoma (SCL) with focal intramuscular involvement"}}}
+{"case_id":338,"status":"ok","answers":{"dx_mcq4":{"choice":"Thyroidosis (deposition of thyroid implants following initial surgery)"}}}
+{"case_id":339,"status":"ok","answers":{"dx_mcq4":{"choice":"Acquired epidermodysplasia verruciformis"}}}
+{"case_id":340,"status":"ok","answers":{"dx_mcq4":{"choice":"Polymer microemboli from intravascular stent coating"}}}
+{"case_id":341,"status":"ok","answers":{"dx_mcq4":{"choice":"Leukemia cutis secondary to juvenile myelomonocytic leukemia (JMML)"}}}
+{"case_id":342,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital malignant melanoma"}}}
+{"case_id":343,"status":"ok","answers":{"dx_mcq4":{"choice":"Spontaneous cervical chyle leak"}}}
+{"case_id":344,"status":"ok","answers":{"dx_mcq4":{"choice":"Brimonidine topical gel poisoning"}}}
+{"case_id":345,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe hyperkalemia (secondary to inadequate dialysis)"}}}
+{"case_id":346,"status":"ok","answers":{"dx_mcq4":{"choice":"Late cutaneous bilharziasis (LCB)"}}}
+{"case_id":347,"status":"ok","answers":{"dx_mcq4":{"choice":"Nonbullous neutrophilic lupus erythematosus"}}}
+{"case_id":348,"status":"ok","answers":{"dx_mcq4":{"choice":"Asymptomatic posterior corneal dystrophy"}}}
+{"case_id":349,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous cryptococcosis"}}}
+{"case_id":350,"status":"ok","answers":{"dx_mcq4":{"choice":"Infrahisian Mobitz type I second-degree AV block (Wenckebach phenomenon occurring in His-Purkinje system)"}}}
+{"case_id":351,"status":"ok","answers":{"dx_mcq4":{"choice":"Focal (partial) epilepsy arising from the right anteromedial thalamic–mammillothalamic tract lesion"}}}
+{"case_id":352,"status":"ok","answers":{"dx_mcq4":{"choice":"Neurocysticercosis"}}}
+{"case_id":353,"status":"ok","answers":{"dx_mcq4":{"choice":"Atypical epidermolysis bullosa nevus (benign)"}}}
+{"case_id":354,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19-associated papulovesicular eruption with endotheliitis-like changes"}}}
+{"case_id":355,"status":"ok","answers":{"dx_mcq4":{"choice":"Advanced interatrial block (IAB) with Bayés syndrome"}}}
+{"case_id":356,"status":"ok","answers":{"dx_mcq4":{"choice":"Cystinosis"}}}
+{"case_id":357,"status":"ok","answers":{"dx_mcq4":{"choice":"Squamous cell carcinoma"}}}
+{"case_id":358,"status":"ok","answers":{"dx_mcq4":{"choice":"Multiple minute digitate hyperkeratosis (MMDH)"}}}
+{"case_id":359,"status":"ok","answers":{"dx_mcq4":{"choice":"Wolff-Parkinson-White (WPW) pattern with heart failure exacerbation"}}}
+{"case_id":360,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute macular neuroretinopathy (AMN)"}}}
+{"case_id":361,"status":"ok","answers":{"dx_mcq4":{"choice":"Atrioventricular Reentrant Tachycardia"}}}
+{"case_id":362,"status":"ok","answers":{"dx_mcq4":{"choice":"Pemphigus herpetiformis"}}}
+{"case_id":363,"status":"ok","answers":{"dx_mcq4":{"choice":"Sirolimus-induced impaired wound healing"}}}
+{"case_id":364,"status":"ok","answers":{"dx_mcq4":{"choice":"Acne aestivalis (Mallorca acne)"}}}
+{"case_id":365,"status":"ok","answers":{"dx_mcq4":{"choice":"Meperidine-induced panniculitis"}}}
+{"case_id":366,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary intralymphatic histiocytosis (ILH) of the larynx"}}}
+{"case_id":367,"status":"ok","answers":{"dx_mcq4":{"choice":"Ciliary body myxoma"}}}
+{"case_id":368,"status":"ok","answers":{"dx_mcq4":{"choice":"Ichthyosiform mycosis fungoides"}}}
+{"case_id":369,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Emmonsiosis"}}}
+{"case_id":370,"status":"ok","answers":{"dx_mcq4":{"choice":"EBV-positive diffuse large B-cell lymphoma"}}}
+{"case_id":371,"status":"ok","answers":{"dx_mcq4":{"choice":"Adrenal adenoma with subclinical Cushing’s syndrome"}}}
+{"case_id":372,"status":"ok","answers":{"dx_mcq4":{"choice":"Elevated Lipoprotein(a) causing discordance between direct and calculated LDL cholesterol measurements"}}}
+{"case_id":373,"status":"ok","answers":{"dx_mcq4":{"choice":"Anastrozole-associated crystalline retinopathy"}}}
+{"case_id":374,"status":"ok","answers":{"dx_mcq4":{"choice":"Atypical Atrioventricular Nodal Reentrant Tachycardia (Atypical AVNRT)"}}}
+{"case_id":375,"status":"ok","answers":{"dx_mcq4":{"choice":"Herpes vegetans"}}}
+{"case_id":376,"status":"ok","answers":{"dx_mcq4":{"choice":"Brugada phenocopy induced by hyperkalemia"}}}
+{"case_id":377,"status":"ok","answers":{"dx_mcq4":{"choice":"Cricopharyngeal Dysfunction"}}}
+{"case_id":378,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced skin xerosis secondary to antiestrogen therapy"}}}
+{"case_id":379,"status":"ok","answers":{"dx_mcq4":{"choice":"Neurotropic melanoma with orbital spread"}}}
+{"case_id":380,"status":"ok","answers":{"dx_mcq4":{"choice":"Anorexia nervosa with severe malnutrition and electrolyte imbalance"}}}
+{"case_id":381,"status":"ok","answers":{"dx_mcq4":{"choice":"Good syndrome"}}}
+{"case_id":382,"status":"ok","answers":{"dx_mcq4":{"choice":"Porokeratosis Ptychotropica"}}}
+{"case_id":383,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary cutaneous embryonal rhabdomyosarcoma"}}}
+{"case_id":384,"status":"ok","answers":{"dx_mcq4":{"choice":"Acquired nonpigmented vitreous cyst associated with regressed neovascularization of the disc (NVD) from proliferative diabetic retinopathy"}}}
+{"case_id":385,"status":"ok","answers":{"dx_mcq4":{"choice":"Dextroversion (situs solitus dextrocardia)"}}}
+{"case_id":386,"status":"ok","answers":{"dx_mcq4":{"choice":"Common Variable Immunodeficiency (CVID)"}}}
+{"case_id":387,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary B-cell lymphoma of the iris (CD20+)"}}}
+{"case_id":388,"status":"ok","answers":{"dx_mcq4":{"choice":"Systemic transthyretin amyloidosis acquired through domino liver transplantation"}}}
+{"case_id":389,"status":"ok","answers":{"dx_mcq4":{"choice":"Bacterial skull base osteomyelitis (secondary to complicated rhinosinusitis)"}}}
+{"case_id":390,"status":"ok","answers":{"dx_mcq4":{"choice":"Exercise-induced Left Bundle Branch Block (LBBB)"}}}
+{"case_id":391,"status":"ok","answers":{"dx_mcq4":{"choice":"Lepromatous leprosy with type 2 leprosy reaction (T2R)"}}}
+{"case_id":392,"status":"ok","answers":{"dx_mcq4":{"choice":"Pigmented onychomatricoma"}}}
+{"case_id":393,"status":"ok","answers":{"dx_mcq4":{"choice":"Cerebellar stroke sequelae affecting the dentatorubral-olivary pathway (Guillain-Mollaret triangle)"}}}
+{"case_id":394,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital dorsal dermal sinus"}}}
+{"case_id":395,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced Fanconi syndrome"}}}
+{"case_id":396,"status":"ok","answers":{"dx_mcq4":{"choice":"Clear cell papulosis (CCP)"}}}
+{"case_id":397,"status":"ok","answers":{"dx_mcq4":{"choice":"Mirror-image dextrocardia with acute inferior wall and right ventricular myocardial infarction due to proximal right coronary artery occlusion"}}}
+{"case_id":398,"status":"ok","answers":{"dx_mcq4":{"choice":"Poikilodermatous plaque-like hemangioma (PPH)"}}}
+{"case_id":399,"status":"ok","answers":{"dx_mcq4":{"choice":"Atrioventricular nodal reentrant tachycardia (AVNRT)"}}}
+{"case_id":400,"status":"ok","answers":{"dx_mcq4":{"choice":"REM Sleep Behavior Disorder (RBD)"}}}
+{"case_id":401,"status":"ok","answers":{"dx_mcq4":{"choice":"Accelerated Ventricular Rhythm (AVR)"}}}
+{"case_id":402,"status":"ok","answers":{"dx_mcq4":{"choice":"Tuberculosis (Extrapulmonary, Sinonasal TB)"}}}
+{"case_id":403,"status":"ok","answers":{"dx_mcq4":{"choice":"Hydroxyurea-induced dermatopathy"}}}
+{"case_id":404,"status":"ok","answers":{"dx_mcq4":{"choice":"Pemetrexed-induced inflammatory and sclerotic edema"}}}
+{"case_id":405,"status":"ok","answers":{"dx_mcq4":{"choice":"Atherosclerotic aortoiliac occlusive disease (Leriche syndrome)"}}}
+{"case_id":406,"status":"ok","answers":{"dx_mcq4":{"choice":"Tracheal fistula (post-thyroidectomy)"}}}
+{"case_id":407,"status":"ok","answers":{"dx_mcq4":{"choice":"Filler-induced choroidal infarction (acute choroidal ischemia)"}}}
+{"case_id":408,"status":"ok","answers":{"dx_mcq4":{"choice":"Generalized verrucosis (GV) copresenting with 3C syndrome"}}}
+{"case_id":409,"status":"ok","answers":{"dx_mcq4":{"choice":"Syphilitic uveitis"}}}
+{"case_id":410,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous cholesterol embolism"}}}
+{"case_id":411,"status":"ok","answers":{"dx_mcq4":{"choice":"Left posterior fascicular ventricular tachycardia (FVT)"}}}
+{"case_id":412,"status":"ok","answers":{"dx_mcq4":{"choice":"Nevus Trichofollicularis"}}}
+{"case_id":413,"status":"ok","answers":{"dx_mcq4":{"choice":"Langerhans cell histiocytosis associated with clonal hematologic malignancy"}}}
+{"case_id":414,"status":"ok","answers":{"dx_mcq4":{"choice":"LTBP2‐related ectopia lentis and open‐angle glaucoma"}}}
+{"case_id":415,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute myocardial infarction due to critical stenosis of the proximal left anterior descending artery, presenting with de Winter ECG pattern evolving to Wellens syndrome"}}}
+{"case_id":416,"status":"ok","answers":{"dx_mcq4":{"choice":"Dextrocardia with situs inversus totalis"}}}
+{"case_id":417,"status":"ok","answers":{"dx_mcq4":{"choice":"Retained organic foreign body"}}}
+{"case_id":418,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutis aplasia with hair collar sign"}}}
+{"case_id":419,"status":"ok","answers":{"dx_mcq4":{"choice":"Demodex folliculorum–associated spinulosus"}}}
+{"case_id":420,"status":"ok","answers":{"dx_mcq4":{"choice":"Fulminant Myocarditis"}}}
+{"case_id":421,"status":"ok","answers":{"dx_mcq4":{"choice":"Rowell syndrome"}}}
+{"case_id":422,"status":"ok","answers":{"dx_mcq4":{"choice":"Propafenone toxicity (excessive sodium channel blockade)"}}}
+{"case_id":423,"status":"ok","answers":{"dx_mcq4":{"choice":"Leptomeningeal lymphoma (B-cell origin with plasmacytic differentiation)"}}}
+{"case_id":424,"status":"ok","answers":{"dx_mcq4":{"choice":"Hyperkeratosis lenticularis perstans (HLP), unilateral presentation"}}}
+{"case_id":425,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic lymphocytic leukemia (CLL)-associated warm autoimmune hemolytic anemia"}}}
+{"case_id":426,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous B-cell pseudolymphoma (CBPL)"}}}
+{"case_id":427,"status":"ok","answers":{"dx_mcq4":{"choice":"Tracheal erosion due to tracheostomy tube pressure"}}}
+{"case_id":428,"status":"ok","answers":{"dx_mcq4":{"choice":"Alcohol-induced Coronary Vasospasm (Vasospastic Angina)"}}}
+{"case_id":429,"status":"ok","answers":{"dx_mcq4":{"choice":"Dermatomyositis flare (amyopathic variant)"}}}
+{"case_id":430,"status":"ok","answers":{"dx_mcq4":{"choice":"Eruptive syringomas"}}}
+{"case_id":431,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent melanoma"}}}
+{"case_id":432,"status":"ok","answers":{"dx_mcq4":{"choice":"Hepatitis C-associated nail lichen planus"}}}
+{"case_id":433,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe hyperkalemia (leading to characteristic ECG changes and conduction disturbances)"}}}
+{"case_id":434,"status":"ok","answers":{"dx_mcq4":{"choice":"Dermatophytosis (Tinea) caused by Trichophyton mentagrophytes"}}}
+{"case_id":435,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous IgM macroglobulinosis"}}}
+{"case_id":436,"status":"ok","answers":{"dx_mcq4":{"choice":"Erythema papulosa semicircularis recidivans (EPSR)"}}}
+{"case_id":437,"status":"ok","answers":{"dx_mcq4":{"choice":"Masquerading bundle-branch block (MBBB) with progression to advanced atrioventricular block"}}}
+{"case_id":438,"status":"ok","answers":{"dx_mcq4":{"choice":"Combined central retinal artery occlusion (CRAO) and central retinal vein occlusion (CRVO) from a central retinal arteriovenous fistula (CRAVF) secondary to retrobulbar anesthesia"}}}
+{"case_id":439,"status":"ok","answers":{"dx_mcq4":{"choice":"Lightning-induced retinopathy with delayed-onset cystoid macular abnormalities"}}}
+{"case_id":440,"status":"ok","answers":{"dx_mcq4":{"choice":"Intrauterine pregnancy with hyperthyroidism (gestational thyrotoxicosis)"}}}
+{"case_id":441,"status":"ok","answers":{"dx_mcq4":{"choice":"Segmental Darier disease-like epidermal nevus due to postzygotic GJB2 mutation"}}}
+{"case_id":442,"status":"ok","answers":{"dx_mcq4":{"choice":"Pansclerotic morphea"}}}
+{"case_id":443,"status":"ok","answers":{"dx_mcq4":{"choice":"Mild ocular chemical injury due to electronic cigarette liquid exposure"}}}
+{"case_id":444,"status":"ok","answers":{"dx_mcq4":{"choice":"Nivolumab-related Giant cell arteritis (GCA)"}}}
+{"case_id":445,"status":"ok","answers":{"dx_mcq4":{"choice":"Clinical tumor lysis syndrome with severe hyperkalemia"}}}
+{"case_id":446,"status":"ok","answers":{"dx_mcq4":{"choice":"Autoimmune/inflammatory syndrome induced by adjuvants (ASIA) due to poly-l-lactic acid dermal filler"}}}
+{"case_id":447,"status":"ok","answers":{"dx_mcq4":{"choice":"Nivolumab-induced scleroderma-like reaction"}}}
+{"case_id":448,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated protothecosis"}}}
+{"case_id":449,"status":"ok","answers":{"dx_mcq4":{"choice":"Coronary artery disease with acute coronary syndrome"}}}
+{"case_id":450,"status":"ok","answers":{"dx_mcq4":{"choice":"Synchronous cerebrospinal fluid fistulae through the oval and round windows"}}}
+{"case_id":451,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital cholesteatoma with fistula formation in the setting of otomandibular syndrome"}}}
+{"case_id":452,"status":"ok","answers":{"dx_mcq4":{"choice":"Antiplakin dermatosis"}}}
+{"case_id":453,"status":"ok","answers":{"dx_mcq4":{"choice":"Nasopharyngeal mucocele following balloon eustachian tuboplasty (BET)"}}}
+{"case_id":454,"status":"ok","answers":{"dx_mcq4":{"choice":"Sycosis vaccinatum"}}}
+{"case_id":455,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital disseminated pyogenic granuloma (CDPG)"}}}
+{"case_id":456,"status":"ok","answers":{"dx_mcq4":{"choice":"Iatrogenic stylalgia caused by retained bony fragment in parapharyngeal space following tonsillectomy"}}}
+{"case_id":457,"status":"ok","answers":{"dx_mcq4":{"choice":"Atrophia maculosa varioliformis cutis (AMVC)"}}}
+{"case_id":458,"status":"ok","answers":{"dx_mcq4":{"choice":"LMNA-mediated atrioventricular block with tachyarrhythmias"}}}
+{"case_id":459,"status":"ok","answers":{"dx_mcq4":{"choice":"Arrhythmia-induced cardiomyopathy due to paroxysmal ectopic atrial tachycardia"}}}
+{"case_id":460,"status":"ok","answers":{"dx_mcq4":{"choice":"Nivolumab-associated severe oral ulcers with GVH-like reactions"}}}
+{"case_id":461,"status":"ok","answers":{"dx_mcq4":{"choice":"Cutaneous pseudolymphoma arising as Wolf's post-herpetic isotopic response"}}}
+{"case_id":462,"status":"ok","answers":{"dx_mcq4":{"choice":"Mycobacterium marinum endophthalmitis"}}}
+{"case_id":463,"status":"ok","answers":{"dx_mcq4":{"choice":"Flecainide-associated 2:1 atrial flutter with QRS widening due to use-dependent toxic effects"}}}
+{"case_id":464,"status":"ok","answers":{"dx_mcq4":{"choice":"Septic emboli with skin necrosis"}}}
+{"case_id":465,"status":"ok","answers":{"dx_mcq4":{"choice":"Malignant myopericytoma"}}}
+{"case_id":466,"status":"ok","answers":{"dx_mcq4":{"choice":"Painful Left Bundle-Branch Block (LBBB) Syndrome"}}}
+{"case_id":467,"status":"ok","answers":{"dx_mcq4":{"choice":"Epithelial Downgrowth (Donor-Derived)"}}}
+{"case_id":468,"status":"ok","answers":{"dx_mcq4":{"choice":"Xanthoma disseminatum"}}}
+{"case_id":469,"status":"ok","answers":{"dx_mcq4":{"choice":"Type B Aortic Intramural Hematoma"}}}
+{"case_id":470,"status":"ok","answers":{"dx_mcq4":{"choice":"Rhabdomyomatous mesenchymal hamartoma (RMH) of the cartilaginous portion of the eustachian tube"}}}
+{"case_id":471,"status":"ok","answers":{"dx_mcq4":{"choice":"Iatrogenic cerebrospinal fluid leak with pre-existing skull base defect"}}}
+{"case_id":472,"status":"ok","answers":{"dx_mcq4":{"choice":"Hypertrophic obstructive cardiomyopathy (HOCM)"}}}
+{"case_id":473,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 (SARS-CoV-2 infection)"}}}
+{"case_id":474,"status":"ok","answers":{"dx_mcq4":{"choice":"Multisystem inflammatory syndrome in children (MIS-C)"}}}
+{"case_id":475,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe poisoning with a Novichok nerve agent (organophosphorus nerve agent)"}}}
+{"case_id":476,"status":"ok","answers":{"dx_mcq4":{"choice":"Neonatal multisystem inflammatory syndrome (MIS-N) associated with maternal SARS-CoV-2 exposure"}}}
+{"case_id":477,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19–associated cerebral vasculitis (ischemic stroke)"}}}
+{"case_id":478,"status":"ok","answers":{"dx_mcq4":{"choice":"Viral Pneumonitis"}}}
+{"case_id":479,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute Epstein-Barr Virus (EBV) infection / Infectious Mononucleosis"}}}
+{"case_id":480,"status":"ok","answers":{"dx_mcq4":{"choice":"Non-cardiogenic pulmonary edema (avalanche lung/negative pressure pulmonary edema)"}}}
+{"case_id":481,"status":"ok","answers":{"dx_mcq4":{"choice":"Influenza A (H3N2) pneumonia with acute respiratory distress syndrome (ARDS)"}}}
+{"case_id":482,"status":"ok","answers":{"dx_mcq4":{"choice":"Peripheral T-cell non-Hodgkin lymphoma"}}}
+{"case_id":483,"status":"ok","answers":{"dx_mcq4":{"choice":"Orbital venous hypertension secondary to left brachiocephalic vein occlusion from the dialysis fistula"}}}
+{"case_id":484,"status":"ok","answers":{"dx_mcq4":{"choice":"Tuberculosis (disseminated/miliary)"}}}
+{"case_id":485,"status":"ok","answers":{"dx_mcq4":{"choice":"Focal segmental necrotising immune-complex glomerulonephritis triggered by chronic LVAD infection with Corynebacterium jeikeium"}}}
+{"case_id":486,"status":"ok","answers":{"dx_mcq4":{"choice":"Histoid leprosy"}}}
+{"case_id":487,"status":"ok","answers":{"dx_mcq4":{"choice":"Atypical Tuberous Myxoedema (Scleromyxoedema variant)"}}}
+{"case_id":488,"status":"ok","answers":{"dx_mcq4":{"choice":"Myelodysplastic syndrome (MDS) with refractory anaemia with excess blasts-1 presenting with leukaemic vasculitis"}}}
+{"case_id":489,"status":"ok","answers":{"dx_mcq4":{"choice":"Pseudohypoparathyroidism type Ib (confirmed by genetic testing showing broad GNAS methylation changes with loss of all maternal methylation imprints)"}}}
+{"case_id":490,"status":"ok","answers":{"dx_mcq4":{"choice":"Ulcerative colitis"}}}
+{"case_id":491,"status":"ok","answers":{"dx_mcq4":{"choice":"IgLON5 Antibody-Associated Sleep Disorder"}}}
+{"case_id":492,"status":"ok","answers":{"dx_mcq4":{"choice":"Granulomatous Sarcoid Aortitis"}}}
+{"case_id":493,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe dengue infection (with probable cardiopulmonary involvement)"}}}
+{"case_id":494,"status":"ok","answers":{"dx_mcq4":{"choice":"Bacterial endocarditis with septic emboli"}}}
+{"case_id":495,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute decompensated right heart failure due to nocturnal central hypoventilation following left medullary stroke"}}}
+{"case_id":496,"status":"ok","answers":{"dx_mcq4":{"choice":"Listeria monocytogenes infection in a liver transplant recipient"}}}
+{"case_id":497,"status":"ok","answers":{"dx_mcq4":{"choice":"Cardioembolic stroke with underlying hypercoagulable state due to metastatic breast cancer and autoimmune hemolytic anemia"}}}
+{"case_id":498,"status":"ok","answers":{"dx_mcq4":{"choice":"Hydatidiform mole with complications"}}}
+{"case_id":499,"status":"ok","answers":{"dx_mcq4":{"choice":"Type 3 endoleak with migration and fractured endograft in recurrent abdominal aortic aneurysm post-EVAR"}}}
+{"case_id":500,"status":"ok","answers":{"dx_mcq4":{"choice":"Immunotherapy-induced acute lipodermatosclerosis-like eruption"}}}
+{"case_id":501,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary adrenal lymphoma"}}}
+{"case_id":502,"status":"ok","answers":{"dx_mcq4":{"choice":"Delayed Post-transfusion Hyperhemolysis Syndrome"}}}
+{"case_id":503,"status":"ok","answers":{"dx_mcq4":{"choice":"Duodenal perforation with retroperitoneal abscess following ERCP"}}}
+{"case_id":504,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe Mpox in a patient with advanced HIV"}}}
+{"case_id":505,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant cell arteritis (temporal arteritis)"}}}
+{"case_id":506,"status":"ok","answers":{"dx_mcq4":{"choice":"Neuro-Behçet Disease"}}}
+{"case_id":507,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary isolated cardiac myeloid sarcoma"}}}
+{"case_id":508,"status":"ok","answers":{"dx_mcq4":{"choice":"Subcutaneous panniculitis-like T-cell lymphoma (SPTCL) with hemophagocytic lymphohistiocytosis (HLH)"}}}
+{"case_id":509,"status":"ok","answers":{"dx_mcq4":{"choice":"Mediport-related Gram-positive rod bacteremia (e.g., Cutibacterium species)"}}}
+{"case_id":510,"status":"ok","answers":{"dx_mcq4":{"choice":"Overlap syndrome involving diffuse systemic sclerosis and systemic lupus erythematosus"}}}
+{"case_id":511,"status":"ok","answers":{"dx_mcq4":{"choice":"Sepsis due to Capnocytophaga canimorsus infection"}}}
+{"case_id":512,"status":"ok","answers":{"dx_mcq4":{"choice":"Aortic Obstruction Syndrome with critical stenosis of the aortic arch"}}}
+{"case_id":513,"status":"ok","answers":{"dx_mcq4":{"choice":"Perivascular endothelial carcinoma (PEComa) of the liver"}}}
+{"case_id":514,"status":"ok","answers":{"dx_mcq4":{"choice":"Constrictive pericarditis"}}}
+{"case_id":515,"status":"ok","answers":{"dx_mcq4":{"choice":"Amiodarone-induced bone marrow granuloma"}}}
+{"case_id":516,"status":"ok","answers":{"dx_mcq4":{"choice":"Linezolid-induced pancytopenia"}}}
+{"case_id":517,"status":"ok","answers":{"dx_mcq4":{"choice":"Leukocytoclastic vasculitis induced by immunotherapy (nivolumab)"}}}
+{"case_id":518,"status":"ok","answers":{"dx_mcq4":{"choice":"Catastrophic Adult-onset Still Disease (AOSD) with secondary hemophagocytic lymphohistiocytosis/macrophage activation syndrome (MAS)"}}}
+{"case_id":519,"status":"ok","answers":{"dx_mcq4":{"choice":"Concurrent arterial and venous thromboembolism with heparin resistance"}}}
+{"case_id":520,"status":"ok","answers":{"dx_mcq4":{"choice":"Uremic myoclonus (metabolic encephalopathy due to advanced renal failure)"}}}
+{"case_id":521,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary Chylopericardium"}}}
+{"case_id":522,"status":"ok","answers":{"dx_mcq4":{"choice":"Catatonia (possibly due to major depressive disorder)"}}}
+{"case_id":523,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute-on-chronic liver failure due to acute hepatitis C virus infection"}}}
+{"case_id":524,"status":"ok","answers":{"dx_mcq4":{"choice":"Embolic stroke from thoracic aortic mural thrombus"}}}
+{"case_id":525,"status":"ok","answers":{"dx_mcq4":{"choice":"Paraneoplastic hypercalcemia secondary to a new primary squamous cell lung carcinoma"}}}
+{"case_id":526,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic pancreatic neuroendocrine tumor with transformation from gastrinoma to ectopic ACTH-secreting tumor"}}}
+{"case_id":527,"status":"ok","answers":{"dx_mcq4":{"choice":"Compound heterozygosity for Hemoglobin Tak and Hemoglobin E with polycythemia"}}}
+{"case_id":528,"status":"ok","answers":{"dx_mcq4":{"choice":"Subacute Combined Degeneration due to Nitrous Oxide Exposure"}}}
+{"case_id":529,"status":"ok","answers":{"dx_mcq4":{"choice":"Ganciclovir-resistant cytomegalovirus (CMV) infection"}}}
+{"case_id":530,"status":"ok","answers":{"dx_mcq4":{"choice":"Calcinosis cutis in Sjögren syndrome"}}}
+{"case_id":531,"status":"ok","answers":{"dx_mcq4":{"choice":"VEXAS syndrome with nonischemic cardiomyopathy"}}}
+{"case_id":532,"status":"ok","answers":{"dx_mcq4":{"choice":"Cardiac lipomatous hypertrophy with SVC involvement"}}}
+{"case_id":533,"status":"ok","answers":{"dx_mcq4":{"choice":"Lambl’s excrescence"}}}
+{"case_id":534,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Coccidioidomycosis with endovascular invasion"}}}
+{"case_id":535,"status":"ok","answers":{"dx_mcq4":{"choice":"Bilateral facial nerve palsy induced by nab-paclitaxel"}}}
+{"case_id":536,"status":"ok","answers":{"dx_mcq4":{"choice":"Subacute Invasive Aspergillosis (SAIA) with pneumothorax"}}}
+{"case_id":537,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced acute dystonia caused by sacubitril/valsartan combination therapy"}}}
+{"case_id":538,"status":"ok","answers":{"dx_mcq4":{"choice":"Loperamide-induced acute pancreatitis with associated pancreatic duct leak"}}}
+{"case_id":539,"status":"ok","answers":{"dx_mcq4":{"choice":"Pancreatitis, Panniculitis, and Polyarthritis (PPP) syndrome secondary to pancreatic-venous fistula associated with intraductal papillary mucinous neoplasm (IPMN)"}}}
+{"case_id":540,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute Oxalate Nephropathy"}}}
+{"case_id":541,"status":"ok","answers":{"dx_mcq4":{"choice":"Crohn’s disease with ileal involvement"}}}
+{"case_id":542,"status":"ok","answers":{"dx_mcq4":{"choice":"Cytomegalovirus (CMV) Proctitis"}}}
+{"case_id":543,"status":"ok","answers":{"dx_mcq4":{"choice":"Legionella myocarditis"}}}
+{"case_id":544,"status":"ok","answers":{"dx_mcq4":{"choice":"Spondylodysplastic Ehlers-Danlos syndrome (e.g., B3GALT6-related)"}}}
+{"case_id":545,"status":"ok","answers":{"dx_mcq4":{"choice":"Leptomeningeal Immunoglobulin G4–Related Disease (IgG4-RD)"}}}
+{"case_id":546,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 Vaccine–Induced Cutaneous Small-Vessel Vasculitis (CSVV)"}}}
+{"case_id":547,"status":"ok","answers":{"dx_mcq4":{"choice":"High-grade lung adenocarcinoma with paraneoplastic leukemoid reaction"}}}
+{"case_id":548,"status":"ok","answers":{"dx_mcq4":{"choice":"Rhabdomyolysis-induced acute kidney injury"}}}
+{"case_id":549,"status":"ok","answers":{"dx_mcq4":{"choice":"Systemic Lupus Erythematosus with IgA Nephropathy and Acute Progressive Glomerulonephritis"}}}
+{"case_id":550,"status":"ok","answers":{"dx_mcq4":{"choice":"Silicone breast implant rupture-induced granulomatous disease with symptomatic hypercalcemia"}}}
+{"case_id":551,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute Pancreatitis"}}}
+{"case_id":552,"status":"ok","answers":{"dx_mcq4":{"choice":"Reversible left ventricular calcification postsepsis"}}}
+{"case_id":553,"status":"ok","answers":{"dx_mcq4":{"choice":"Succinate dehydrogenase (SDH)-deficient paraganglioma of the prostate with multiple and recurrent paragangliomas"}}}
+{"case_id":554,"status":"ok","answers":{"dx_mcq4":{"choice":"Silicone-associated localized scleroderma-like syndrome"}}}
+{"case_id":555,"status":"ok","answers":{"dx_mcq4":{"choice":"Euglycemic Diabetic Ketoacidosis"}}}
+{"case_id":556,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Strongyloides infection with concurrent Aspergillus infection"}}}
+{"case_id":557,"status":"ok","answers":{"dx_mcq4":{"choice":"Persistent pityriasis rosea (PPR)"}}}
+{"case_id":558,"status":"ok","answers":{"dx_mcq4":{"choice":"Iatrogenic left pulmonary artery stenosis due to foreign body (suture/granuloma)"}}}
+{"case_id":559,"status":"ok","answers":{"dx_mcq4":{"choice":"Skin necrosis induced by low-molecular-weight heparin, produced at a distance from the point of heparin inoculation"}}}
+{"case_id":560,"status":"ok","answers":{"dx_mcq4":{"choice":"Graves' disease with thyrotoxic cardiomyopathy"}}}
+{"case_id":561,"status":"ok","answers":{"dx_mcq4":{"choice":"Epstein-Barr Virus (EBV) infection presenting as acute acalculous cholecystitis and hepatitis"}}}
+{"case_id":562,"status":"ok","answers":{"dx_mcq4":{"choice":"Quadricuspid aortic valve stenosis in Noonan syndrome with acromegaly"}}}
+{"case_id":563,"status":"ok","answers":{"dx_mcq4":{"choice":"Gram-negative bacterial sepsis (Enterobacteriaceae)"}}}
+{"case_id":564,"status":"ok","answers":{"dx_mcq4":{"choice":"Sevelamer-induced colitis"}}}
+{"case_id":565,"status":"ok","answers":{"dx_mcq4":{"choice":"ALK-positive lung adenocarcinoma with paraneoplastic RS3PE (Remitting Seronegative Symmetrical Synovitis with Pitting Edema)"}}}
+{"case_id":566,"status":"ok","answers":{"dx_mcq4":{"choice":"Diffuse large B-cell lymphoma"}}}
+{"case_id":567,"status":"ok","answers":{"dx_mcq4":{"choice":"Neisseria meningitidis bacteremia/sepsis"}}}
+{"case_id":568,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary Cardiac Synovial Sarcoma (PCSS)"}}}
+{"case_id":569,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19-induced inflammatory cardiac channelopathy with refractory ventricular fibrillation"}}}
+{"case_id":570,"status":"ok","answers":{"dx_mcq4":{"choice":"Metabolic crisis (e.g., organic acidemia or fatty acid oxidation defect)"}}}
+{"case_id":571,"status":"ok","answers":{"dx_mcq4":{"choice":"Autoimmune Polyglandular Syndrome 2 (APS2)"}}}
+{"case_id":572,"status":"ok","answers":{"dx_mcq4":{"choice":"Gas-embolic stroke secondary to necrotizing pneumonia"}}}
+{"case_id":573,"status":"ok","answers":{"dx_mcq4":{"choice":"B-cell Acute Lymphoblastic Leukemia (B-ALL) with Philadelphia chromosome"}}}
+{"case_id":574,"status":"ok","answers":{"dx_mcq4":{"choice":"Mixed Langerhans cell histiocytosis (LCH) and Erdheim-Chester disease (ECD) with renovascular hypertension"}}}
+{"case_id":575,"status":"ok","answers":{"dx_mcq4":{"choice":"Plasmodium falciparum malaria"}}}
+{"case_id":576,"status":"ok","answers":{"dx_mcq4":{"choice":"Acquired hemophilia A (Factor VIII inhibitor)"}}}
+{"case_id":577,"status":"ok","answers":{"dx_mcq4":{"choice":"Hyperviscosity Syndrome in Rheumatoid Arthritis"}}}
+{"case_id":578,"status":"ok","answers":{"dx_mcq4":{"choice":"Thymic squamous cell carcinoma"}}}
+{"case_id":579,"status":"ok","answers":{"dx_mcq4":{"choice":"Gas-containing brain abscess"}}}
+{"case_id":580,"status":"ok","answers":{"dx_mcq4":{"choice":"Intravascular large T-cell lymphoma"}}}
+{"case_id":581,"status":"ok","answers":{"dx_mcq4":{"choice":"Intraperitoneal bladder rupture"}}}
+{"case_id":582,"status":"ok","answers":{"dx_mcq4":{"choice":"Extrahepatic cholangiocarcinoma with paraneoplastic myositis"}}}
+{"case_id":583,"status":"ok","answers":{"dx_mcq4":{"choice":"Surfer's Myelopathy"}}}
+{"case_id":584,"status":"ok","answers":{"dx_mcq4":{"choice":"Hepatitis C-related thrombocytopenia"}}}
+{"case_id":585,"status":"ok","answers":{"dx_mcq4":{"choice":"Hereditary transthyretin cardiac amyloidosis (ATTRv) with Ala19Asp variant"}}}
+{"case_id":586,"status":"ok","answers":{"dx_mcq4":{"choice":"Rifampin-induced immune hemolytic anemia with hemoglobin-mediated acute tubular injury"}}}
+{"case_id":587,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced interstitial lung disease (pneumonitis)"}}}
+{"case_id":588,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant bullous emphysema with infected lung bulla secondary to chronic right bronchial foreign body (coin)"}}}
+{"case_id":589,"status":"ok","answers":{"dx_mcq4":{"choice":"Edwardsiella tarda infection with empyema"}}}
+{"case_id":590,"status":"ok","answers":{"dx_mcq4":{"choice":"Left Ventricular Pseudoaneurysm after Inferior Myocardial Infarction"}}}
+{"case_id":591,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent plaque erosion presenting as Non-ST-segment elevation myocardial infarction (NSTEMI)"}}}
+{"case_id":592,"status":"ok","answers":{"dx_mcq4":{"choice":"Pulmonary Reperfusion Injury after catheter-directed thrombectomy for acute pulmonary embolism"}}}
+{"case_id":593,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute pulmonary embolism"}}}
+{"case_id":594,"status":"ok","answers":{"dx_mcq4":{"choice":"Bartonella quintana Endocarditis"}}}
+{"case_id":595,"status":"ok","answers":{"dx_mcq4":{"choice":"Platypnea-Orthodeoxia Syndrome due to Patent Foramen Ovale"}}}
+{"case_id":596,"status":"ok","answers":{"dx_mcq4":{"choice":"Renal sarcoidosis with Fanconi syndrome"}}}
+{"case_id":597,"status":"ok","answers":{"dx_mcq4":{"choice":"Cryptococcal meningoencephalitis"}}}
+{"case_id":598,"status":"ok","answers":{"dx_mcq4":{"choice":"Substance-induced bullous emphysema (tobacco and methamphetamine)"}}}
+{"case_id":599,"status":"ok","answers":{"dx_mcq4":{"choice":"Gastric pneumatosis"}}}
+{"case_id":600,"status":"ok","answers":{"dx_mcq4":{"choice":"Anti–SUMO-activating enzyme (SAE) dermatomyositis"}}}
+{"case_id":601,"status":"ok","answers":{"dx_mcq4":{"choice":"Ectopic ACTH syndrome due to malignant parotid neoplasm"}}}
+{"case_id":602,"status":"ok","answers":{"dx_mcq4":{"choice":"Dermatomyositis with calcinosis"}}}
+{"case_id":603,"status":"ok","answers":{"dx_mcq4":{"choice":"Large Saccular Aneurysm of the Abdominal Aorta"}}}
+{"case_id":604,"status":"ok","answers":{"dx_mcq4":{"choice":"Lymphomatoid Granulomatosis (LYG) Grade 3 (EBV+ B-cell lymphoma)"}}}
+{"case_id":605,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital Thrombotic Thrombocytopenic Purpura (cTTP)"}}}
+{"case_id":606,"status":"ok","answers":{"dx_mcq4":{"choice":"Ruptured hepatic subcapsular hematoma with active bleeding, complicated by hemorrhagic shock"}}}
+{"case_id":607,"status":"ok","answers":{"dx_mcq4":{"choice":"Massive idiopathic myocardial calcification with ANK2 gene mutation"}}}
+{"case_id":608,"status":"ok","answers":{"dx_mcq4":{"choice":"Isolated cardiac sarcoidosis"}}}
+{"case_id":609,"status":"ok","answers":{"dx_mcq4":{"choice":"Hypoglossal nerve palsy secondary to sublingual space abscess"}}}
+{"case_id":610,"status":"ok","answers":{"dx_mcq4":{"choice":"MPO-ANCA−associated orbital inflammatory syndrome"}}}
+{"case_id":611,"status":"ok","answers":{"dx_mcq4":{"choice":"Multisystem Inflammatory Syndrome after SARS-CoV-2 vaccination (MIS-V) with myocardial infarction"}}}
+{"case_id":612,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic skull base involvement (e.g., from primary lung cancer)"}}}
+{"case_id":613,"status":"ok","answers":{"dx_mcq4":{"choice":"Jejunal diverticulitis"}}}
+{"case_id":614,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic signet ring cell gastric adenocarcinoma with Krukenberg tumor"}}}
+{"case_id":615,"status":"ok","answers":{"dx_mcq4":{"choice":"Hypervirulent Klebsiella pneumoniae (hvKp) infection with multifocal manifestations including bacteremia, tibial osteomyelitis, pyogenic liver abscess, and multifocal osteomyelitis"}}}
+{"case_id":616,"status":"ok","answers":{"dx_mcq4":{"choice":"Celiacomesenteric trunk and superior mesenteric artery dissection"}}}
+{"case_id":617,"status":"ok","answers":{"dx_mcq4":{"choice":"Alanine Aminotransferase (ALT) Deficiency due to compound heterozygous variants in the GPT gene"}}}
+{"case_id":618,"status":"ok","answers":{"dx_mcq4":{"choice":"CD5+ Diffuse Large B-Cell Lymphoma presenting as Cavernous Sinus Syndrome"}}}
+{"case_id":619,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 vaccine-associated multisystem inflammatory syndrome (MIS-A-like)"}}}
+{"case_id":620,"status":"ok","answers":{"dx_mcq4":{"choice":"Magnusiomyces capitatus fungemia with hepatosplenic abscesses"}}}
+{"case_id":621,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary Adrenal Choriocarcinoma with pulmonary metastases"}}}
+{"case_id":622,"status":"ok","answers":{"dx_mcq4":{"choice":"Diffuse idiopathic skeletal hyperostosis (DISH) with cervical osteophyte-induced dysphagia"}}}
+{"case_id":623,"status":"ok","answers":{"dx_mcq4":{"choice":"Extensive hemorrhagic soft-tissue injury with dissecting hematoma (possibly compounded by anticoagulation)"}}}
+{"case_id":624,"status":"ok","answers":{"dx_mcq4":{"choice":"Monomorphic post-transplant lymphoproliferative disorder (PTLD) – Diffuse large B-cell lymphoma (DLBCL)"}}}
+{"case_id":625,"status":"ok","answers":{"dx_mcq4":{"choice":"Bouveret Syndrome"}}}
+{"case_id":626,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant Coronary Artery Aneurysm (GCAA) of the obtuse marginal 1 (OM1) coronary artery"}}}
+{"case_id":627,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute pancreatitis with pancreatic pseudocyst and pancreatic-pleural fistula"}}}
+{"case_id":628,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute coronary syndrome with early post-infarction pericarditis"}}}
+{"case_id":629,"status":"ok","answers":{"dx_mcq4":{"choice":"Pancreatitis-Associated Thrombotic Microangiopathy"}}}
+{"case_id":630,"status":"ok","answers":{"dx_mcq4":{"choice":"Horner syndrome secondary to invasive Blastomyces pneumonia"}}}
+{"case_id":631,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary Cardiac Angiosarcoma"}}}
+{"case_id":632,"status":"ok","answers":{"dx_mcq4":{"choice":"Hydroxychloroquine-induced cardiomyopathy"}}}
+{"case_id":633,"status":"ok","answers":{"dx_mcq4":{"choice":"Coccidioides meningitis presenting as pseudosubarachnoid hemorrhage"}}}
+{"case_id":634,"status":"ok","answers":{"dx_mcq4":{"choice":"Stage 3c (pT4a pN2a M0) Sarcomatoid Carcinoma of the sigmoid colon"}}}
+{"case_id":635,"status":"ok","answers":{"dx_mcq4":{"choice":"Warfarin-induced hemorrhagic pericardial effusion with cardiac tamponade"}}}
+{"case_id":636,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent postpartum mastitis with concurrent lactotroph hyperplasia"}}}
+{"case_id":637,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute urticaria (idiopathic)"}}}
+{"case_id":638,"status":"ok","answers":{"dx_mcq4":{"choice":"Laryngeal histoplasmosis"}}}
+{"case_id":639,"status":"ok","answers":{"dx_mcq4":{"choice":"Brucella melitensis soft tissue abscess related to ventriculoperitoneal shunt"}}}
+{"case_id":640,"status":"ok","answers":{"dx_mcq4":{"choice":"Type 3 Spontaneous Coronary Artery Dissection (SCAD) involving the distal first obtuse marginal artery"}}}
+{"case_id":641,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic mesenteric ischemia (gastric ischemia secondary to mesenteric artery stenosis)"}}}
+{"case_id":642,"status":"ok","answers":{"dx_mcq4":{"choice":"Pylephlebitis with Fusobacterium bacteremia and hepatic abscesses"}}}
+{"case_id":643,"status":"ok","answers":{"dx_mcq4":{"choice":"Gastric hyperplastic polyp with intramucosal adenocarcinoma"}}}
+{"case_id":644,"status":"ok","answers":{"dx_mcq4":{"choice":"Urinary bladder paraganglioma (bladder pheochromocytoma)"}}}
+{"case_id":645,"status":"ok","answers":{"dx_mcq4":{"choice":"Focal epilepsy with occipital and temporal involvement (likely post-COVID-19 or autoimmune-related)"}}}
+{"case_id":646,"status":"ok","answers":{"dx_mcq4":{"choice":"Radiation-induced solitary rectal ulcer"}}}
+{"case_id":647,"status":"ok","answers":{"dx_mcq4":{"choice":"Ruptured paraumbilical varices secondary to portal hypertension"}}}
+{"case_id":648,"status":"ok","answers":{"dx_mcq4":{"choice":"Neurotoxicity from supratherapeutic ivermectin ingestion"}}}
+{"case_id":649,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe COVID-19 pneumonia with ARDS in pregnancy requiring V-V ECMO support"}}}
+{"case_id":650,"status":"ok","answers":{"dx_mcq4":{"choice":"PVC-induced Idiopathic Ventricular Fibrillation"}}}
+{"case_id":651,"status":"ok","answers":{"dx_mcq4":{"choice":"Thrombotic leukocytoclastic vasculitis"}}}
+{"case_id":652,"status":"ok","answers":{"dx_mcq4":{"choice":"Catheter-related bloodstream infection (CRBSI) with gram-negative bacilli"}}}
+{"case_id":653,"status":"ok","answers":{"dx_mcq4":{"choice":"Common hepatic artery thrombosis"}}}
+{"case_id":654,"status":"ok","answers":{"dx_mcq4":{"choice":"IgG4-related mitral valve disease with thromboembolic complications"}}}
+{"case_id":655,"status":"ok","answers":{"dx_mcq4":{"choice":"Right vertebral artery pseudoaneurysm with active hemorrhage"}}}
+{"case_id":656,"status":"ok","answers":{"dx_mcq4":{"choice":"Subdural Hygroma"}}}
+{"case_id":657,"status":"ok","answers":{"dx_mcq4":{"choice":"Perivascular epithelioid cell tumor (PEComa) of the jugular foramen"}}}
+{"case_id":658,"status":"ok","answers":{"dx_mcq4":{"choice":"Auditory verbal agnosia due to bilateral temporal lesions"}}}
+{"case_id":659,"status":"ok","answers":{"dx_mcq4":{"choice":"Ovarian sex cord-stromal tumor"}}}
+{"case_id":660,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent stage IIIC papillary serous adenocarcinoma of the ovary with BRCA1-positive somatic mutation"}}}
+{"case_id":661,"status":"ok","answers":{"dx_mcq4":{"choice":"Tubal angiomyofibroblastoma"}}}
+{"case_id":662,"status":"ok","answers":{"dx_mcq4":{"choice":"Kikuchi-Fujimoto disease (KFD) complicated by hemophagocytosis and aseptic meningitis"}}}
+{"case_id":663,"status":"ok","answers":{"dx_mcq4":{"choice":"Squamous inclusion cyst in cervical lymph node"}}}
+{"case_id":664,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic inflammatory demyelinating polyneuropathy with monoclonal gammopathy of undetermined significance (CIDP-MGUS)"}}}
+{"case_id":665,"status":"ok","answers":{"dx_mcq4":{"choice":"HPV-related squamous cell carcinoma of the base of the tongue"}}}
+{"case_id":666,"status":"ok","answers":{"dx_mcq4":{"choice":"Dropped Head Syndrome (Cervical Kyphosis)"}}}
+{"case_id":667,"status":"ok","answers":{"dx_mcq4":{"choice":"Transient ischemic attack (TIA) secondary to paradoxical embolism via patent foramen ovale"}}}
+{"case_id":668,"status":"ok","answers":{"dx_mcq4":{"choice":"Focal onset epilepsy (right frontal lobe epilepsy)"}}}
+{"case_id":669,"status":"ok","answers":{"dx_mcq4":{"choice":"ANCA-associated vasculitis induced by propylthiouracil (PTU)"}}}
+{"case_id":670,"status":"ok","answers":{"dx_mcq4":{"choice":"Persistent or recurrent dorsal subarachnoid cyst causing compressive myelopathy"}}}
+{"case_id":671,"status":"ok","answers":{"dx_mcq4":{"choice":"Spontaneous Intracranial Hypotension (SIH)"}}}
+{"case_id":672,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe Self-Mutilation Secondary to Acute Psychotic Episode"}}}
+{"case_id":673,"status":"ok","answers":{"dx_mcq4":{"choice":"Osseous hydatidosis"}}}
+{"case_id":674,"status":"ok","answers":{"dx_mcq4":{"choice":"Myxopapillary ependymoma"}}}
+{"case_id":675,"status":"ok","answers":{"dx_mcq4":{"choice":"Complete atrioventricular block"}}}
+{"case_id":676,"status":"ok","answers":{"dx_mcq4":{"choice":"Neuroleptic malignant syndrome"}}}
+{"case_id":677,"status":"ok","answers":{"dx_mcq4":{"choice":"Ancient schwannoma"}}}
+{"case_id":678,"status":"ok","answers":{"dx_mcq4":{"choice":"Clivus chordoma associated with Tuberous Sclerosis Complex (TSC)"}}}
+{"case_id":679,"status":"ok","answers":{"dx_mcq4":{"choice":"Sciatic hernia with ureteral obstruction"}}}
+{"case_id":680,"status":"ok","answers":{"dx_mcq4":{"choice":"Amiodarone-induced pneumonitis"}}}
+{"case_id":681,"status":"ok","answers":{"dx_mcq4":{"choice":"Cardiac amyloidosis"}}}
+{"case_id":682,"status":"ok","answers":{"dx_mcq4":{"choice":"Proximally migrated pancreatic stent with distal end embedded in branch pancreatic duct"}}}
+{"case_id":683,"status":"ok","answers":{"dx_mcq4":{"choice":"Partial edentulism with multiple posterior and anterior tooth loss"}}}
+{"case_id":684,"status":"ok","answers":{"dx_mcq4":{"choice":"Persistent apical periodontitis due to complex canal anatomy"}}}
+{"case_id":685,"status":"ok","answers":{"dx_mcq4":{"choice":"Chemotherapy-induced arrhythmia"}}}
+{"case_id":686,"status":"ok","answers":{"dx_mcq4":{"choice":"Pediatric heart failure with LVAD-associated complications"}}}
+{"case_id":687,"status":"ok","answers":{"dx_mcq4":{"choice":"Epstein-Barr virus (EBV) meningoencephalitis"}}}
+{"case_id":688,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute cerebral infarction of posterior circulation associated with vertebral artery fenestration deformity"}}}
+{"case_id":689,"status":"ok","answers":{"dx_mcq4":{"choice":"Volar dislocation of distal radioulnar joint (DRUJ)"}}}
+{"case_id":690,"status":"ok","answers":{"dx_mcq4":{"choice":"Myoid Hamartoma of the breast (MHB)"}}}
+{"case_id":691,"status":"ok","answers":{"dx_mcq4":{"choice":"Ruxolitinib withdrawal–associated systemic inflammatory response"}}}
+{"case_id":692,"status":"ok","answers":{"dx_mcq4":{"choice":"Infected mediastinal cyst (e.g., bronchogenic or esophageal duplication cyst)"}}}
+{"case_id":693,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant perinephric abscess caused by Klebsiella pneumoniae ssp pneumoniae in a patient with decompensated liver cirrhosis"}}}
+{"case_id":694,"status":"ok","answers":{"dx_mcq4":{"choice":"Vascular parkinsonism (small-vessel cerebrovascular disease)"}}}
+{"case_id":695,"status":"ok","answers":{"dx_mcq4":{"choice":"Olanzapine-induced Restless Arms Syndrome (RAS)"}}}
+{"case_id":696,"status":"ok","answers":{"dx_mcq4":{"choice":"Traumatic subcutaneous air tracking along neurovascular structures"}}}
+{"case_id":697,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-Induced Hypersensitivity Syndrome (DIHS/DRESS)"}}}
+{"case_id":698,"status":"ok","answers":{"dx_mcq4":{"choice":"Fungal brain abscess secondary to pulmonary infection"}}}
+{"case_id":699,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant cystic meconium peritonitis"}}}
+{"case_id":700,"status":"ok","answers":{"dx_mcq4":{"choice":"Patent foramen ovale (PFO) with flow-driven right-to-left shunting secondary to traumatic tricuspid regurgitation"}}}
+{"case_id":701,"status":"ok","answers":{"dx_mcq4":{"choice":"Ruptured pseudoaneurysm of the left branch of the inferior mesenteric artery"}}}
+{"case_id":702,"status":"ok","answers":{"dx_mcq4":{"choice":"Strangulated sciatic hernia with intestinal perforation"}}}
+{"case_id":703,"status":"ok","answers":{"dx_mcq4":{"choice":"Extrapyramidal syndromes of chronic kidney disease and dialysis (EPS-CKDD)"}}}
+{"case_id":704,"status":"ok","answers":{"dx_mcq4":{"choice":"Mitochondrial nephropathy associated with m.3243A>G mutation"}}}
+{"case_id":705,"status":"ok","answers":{"dx_mcq4":{"choice":"Listeria monocytogenes ST87 bacteremia in pregnancy"}}}
+{"case_id":706,"status":"ok","answers":{"dx_mcq4":{"choice":"Non-traumatic acute bilateral compartment syndrome with rhabdomyolysis"}}}
+{"case_id":707,"status":"ok","answers":{"dx_mcq4":{"choice":"Diffuse panbronchiolitis (DPB)"}}}
+{"case_id":708,"status":"ok","answers":{"dx_mcq4":{"choice":"Unbalanced complex chromosomal rearrangement (CCR) with 8p23.1 duplication syndrome"}}}
+{"case_id":709,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Tuberculosis with Hemophagocytic Lymphohistiocytosis (TB-HLH)"}}}
+{"case_id":710,"status":"ok","answers":{"dx_mcq4":{"choice":"Atypical popliteal cyst"}}}
+{"case_id":711,"status":"ok","answers":{"dx_mcq4":{"choice":"Allergic Bronchopulmonary Mycosis (ABPM) due to Curvularia"}}}
+{"case_id":712,"status":"ok","answers":{"dx_mcq4":{"choice":"Idiopathic Fibrosing Mediastinitis"}}}
+{"case_id":713,"status":"ok","answers":{"dx_mcq4":{"choice":"Near-fatal asthma with type II respiratory failure and respiratory acidosis"}}}
+{"case_id":714,"status":"ok","answers":{"dx_mcq4":{"choice":"Vibrio vulnificus sepsis"}}}
+{"case_id":715,"status":"ok","answers":{"dx_mcq4":{"choice":"Cystic Fibrosis"}}}
+{"case_id":716,"status":"ok","answers":{"dx_mcq4":{"choice":"Nonseminomatous germ cell tumor metastatic to the lymph nodes, liver and bone marrow (stage T4 N3 M1b)"}}}
+{"case_id":717,"status":"ok","answers":{"dx_mcq4":{"choice":"Ascending aortic anastomosis pseudoaneurysm at the distal anastomosis of the Bentall graft"}}}
+{"case_id":718,"status":"ok","answers":{"dx_mcq4":{"choice":"Immune checkpoint inhibitor-induced myocarditis"}}}
+{"case_id":719,"status":"ok","answers":{"dx_mcq4":{"choice":"Right peripheral-type facial palsy due to dorsolateral pontine infarction"}}}
+{"case_id":720,"status":"ok","answers":{"dx_mcq4":{"choice":"Spontaneous rupture of the bladder (SRUB) with peritonitis"}}}
+{"case_id":721,"status":"ok","answers":{"dx_mcq4":{"choice":"Persistent SARS-CoV-2 infection in an immunocompromised patient (long COVID)"}}}
+{"case_id":722,"status":"ok","answers":{"dx_mcq4":{"choice":"Esophageal foreign body (fish bone) with risk of carotid artery injury"}}}
+{"case_id":723,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute pancreatitis with renal failure"}}}
+{"case_id":724,"status":"ok","answers":{"dx_mcq4":{"choice":"Type A thymoma with MINOCA (Myocardial Infarction with Non-Obstructive Coronary Arteries)"}}}
+{"case_id":725,"status":"ok","answers":{"dx_mcq4":{"choice":"Isolated Right Ventricular Takotsubo Cardiomyopathy (RV-TTC)"}}}
+{"case_id":726,"status":"ok","answers":{"dx_mcq4":{"choice":"Plexiform schwannomas of the sciatic nerve"}}}
+{"case_id":727,"status":"ok","answers":{"dx_mcq4":{"choice":"Spindle cell hemangioendothelioma (SCH) of the spinal cord"}}}
+{"case_id":728,"status":"ok","answers":{"dx_mcq4":{"choice":"Neuropathic pain due to spinal cord stimulator lead migration"}}}
+{"case_id":729,"status":"ok","answers":{"dx_mcq4":{"choice":"Myocardial rupture with hemopericardium"}}}
+{"case_id":730,"status":"ok","answers":{"dx_mcq4":{"choice":"Organized thrombus formation on native bicuspid aortic valve with ascending aortic aneurysm"}}}
+{"case_id":731,"status":"ok","answers":{"dx_mcq4":{"choice":"Mature cystic teratoma in the posterior fossa"}}}
+{"case_id":732,"status":"ok","answers":{"dx_mcq4":{"choice":"Anaerobic pyogenic liver abscess"}}}
+{"case_id":733,"status":"ok","answers":{"dx_mcq4":{"choice":"Photic maculopathy derived from LED light exposure"}}}
+{"case_id":734,"status":"ok","answers":{"dx_mcq4":{"choice":"Vertebral osteomyelitis (spondylitis) due to Vibrio infection (likely Vibrio parahaemolyticus or Vibrio vulnificus)"}}}
+{"case_id":735,"status":"ok","answers":{"dx_mcq4":{"choice":"Lymphoma-associated hemophagocytic lymphohistiocytosis (HLH)"}}}
+{"case_id":736,"status":"ok","answers":{"dx_mcq4":{"choice":"Spinal infection (discitis) due to S. cristatus"}}}
+{"case_id":737,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent/parasitic pelvic leiomyoma"}}}
+{"case_id":738,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe congenital neutropenia (SCN) with hepatic abscess caused by Staphylococcus aureus"}}}
+{"case_id":739,"status":"ok","answers":{"dx_mcq4":{"choice":"HIV-associated diffuse large B-cell lymphoma of the spleen"}}}
+{"case_id":740,"status":"ok","answers":{"dx_mcq4":{"choice":"Scar (abdominal wall) endometriosis"}}}
+{"case_id":741,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary acinic cell carcinoma of the breast"}}}
+{"case_id":742,"status":"ok","answers":{"dx_mcq4":{"choice":"Focal variant of Chronic Inflammatory Demyelinating Polyneuropathy (CIDP) affecting transplanted sciatic nerve"}}}
+{"case_id":743,"status":"ok","answers":{"dx_mcq4":{"choice":"Gastric band erosion with migration to jejunum causing intestinal obstruction and jejunal perforation"}}}
+{"case_id":744,"status":"ok","answers":{"dx_mcq4":{"choice":"Glial fibrillary acidic protein astrocytopathy (GFAP-A)"}}}
+{"case_id":745,"status":"ok","answers":{"dx_mcq4":{"choice":"Schizophrenia with catatonic features and chronic intestinal pseudo-obstruction (CIPO)"}}}
+{"case_id":746,"status":"ok","answers":{"dx_mcq4":{"choice":"Obstructive pneumonia due to bronchial foreign body (fish bone)"}}}
+{"case_id":747,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe Mycoplasma pneumoniae pneumonia (MPP) with coronary artery dilation (CAD) and necrotizing pneumonia"}}}
+{"case_id":748,"status":"ok","answers":{"dx_mcq4":{"choice":"Pyogenic liver abscess caused by Klebsiella oxytoca with metastatic complications (septic pulmonary embolism, right hepatic vein thrombosis, spondylodiscitis, and retroperitoneal abscess)"}}}
+{"case_id":749,"status":"ok","answers":{"dx_mcq4":{"choice":"Interface fluid syndrome (IFS) secondary to Posner Schlossman Syndrome (PSS)"}}}
+{"case_id":750,"status":"ok","answers":{"dx_mcq4":{"choice":"Pulmonary sarcomatoid carcinoma (PSC), stage IVA (cT4N2M1a)"}}}
+{"case_id":751,"status":"ok","answers":{"dx_mcq4":{"choice":"Rhodococcus equi infection causing necrotizing pneumonia, bacteremia, and brain abscess in an HIV-positive patient"}}}
+{"case_id":752,"status":"ok","answers":{"dx_mcq4":{"choice":"Spontaneous spinal epidural hematoma (SSEH) with underlying vascular malformation"}}}
+{"case_id":753,"status":"ok","answers":{"dx_mcq4":{"choice":"Developmental and Epileptic Encephalopathy-94 (DEE-94) caused by pathogenic CHD2 gene variant"}}}
+{"case_id":754,"status":"ok","answers":{"dx_mcq4":{"choice":"Concurrent Microcephaly-capillary malformation syndrome (MIC-CAP) and Mowat-Wilson syndrome (MWS)"}}}
+{"case_id":755,"status":"ok","answers":{"dx_mcq4":{"choice":"Multiclass drug-resistant (MDR) HIV infection during pregnancy"}}}
+{"case_id":756,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute epididymal orchitis with testicular infarction caused by Pseudomonas aeruginosa infection"}}}
+{"case_id":757,"status":"ok","answers":{"dx_mcq4":{"choice":"WDR19-related NPHP13 (Nephronophthisis 13) with Caroli disease"}}}
+{"case_id":758,"status":"ok","answers":{"dx_mcq4":{"choice":"Fulminant COVID-19 myocarditis"}}}
+{"case_id":759,"status":"ok","answers":{"dx_mcq4":{"choice":"Odoribacter splanchnicus bacteremia"}}}
+{"case_id":760,"status":"ok","answers":{"dx_mcq4":{"choice":"Phlegmonous enteritis"}}}
+{"case_id":761,"status":"ok","answers":{"dx_mcq4":{"choice":"Superior vena cava stenosis with severe calcification complicated by stent migration"}}}
+{"case_id":762,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital Myopathy (e.g., Nemaline Myopathy)"}}}
+{"case_id":763,"status":"ok","answers":{"dx_mcq4":{"choice":"Harel-Yoon syndrome (HAYOS) caused by ATAD3A gene mutation"}}}
+{"case_id":764,"status":"ok","answers":{"dx_mcq4":{"choice":"Bronchial artery hemorrhage (e.g., Dieulafoy lesion or hypertrophy)"}}}
+{"case_id":765,"status":"ok","answers":{"dx_mcq4":{"choice":"Familial progressive cardiac conduction defect (e.g., Lenègre disease)"}}}
+{"case_id":766,"status":"ok","answers":{"dx_mcq4":{"choice":"Monkeypox with Myocarditis"}}}
+{"case_id":767,"status":"ok","answers":{"dx_mcq4":{"choice":"Diffuse large B-cell lymphoma"}}}
+{"case_id":768,"status":"ok","answers":{"dx_mcq4":{"choice":"Concurrent Campylobacter coli enteritis and Campylobacter fetus bacteremia complicated by discitis and cardiac implantable electronic device (CIED)-related endocarditis"}}}
+{"case_id":769,"status":"ok","answers":{"dx_mcq4":{"choice":"Hereditary Leiomyomatosis and Renal Cell Carcinoma (HLRCC)-associated uterine leiomyosarcoma"}}}
+{"case_id":770,"status":"ok","answers":{"dx_mcq4":{"choice":"Leptospirosis with severe pneumonia, acute kidney injury, and acute liver injury"}}}
+{"case_id":771,"status":"ok","answers":{"dx_mcq4":{"choice":"Post-COVID-19 syndrome with osteoarticular and neurological manifestations"}}}
+{"case_id":772,"status":"ok","answers":{"dx_mcq4":{"choice":"Contained ascending aortic rupture"}}}
+{"case_id":773,"status":"ok","answers":{"dx_mcq4":{"choice":"Idiopathic Pulmonary Arterial Hypertension (IPAH) with Patent Foramen Ovale (PFO)"}}}
+{"case_id":774,"status":"ok","answers":{"dx_mcq4":{"choice":"Klebsiella pneumoniae invasive syndrome with multiple organ involvement (liver, lungs, kidneys, and brain) complicated by extensive cerebral infarction and pneumocephalus"}}}
+{"case_id":775,"status":"ok","answers":{"dx_mcq4":{"choice":"Mixed mold infection with Rhizopus microsporus and Mucor racemosus causing disseminated mucormycosis"}}}
+{"case_id":776,"status":"ok","answers":{"dx_mcq4":{"choice":"Intraneural perineurioma of the left sciatic nerve"}}}
+{"case_id":777,"status":"ok","answers":{"dx_mcq4":{"choice":"Coinfection of Hantaan virus (HTNV) and SARS-CoV-2"}}}
+{"case_id":778,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute pneumonia caused by Tropheryma whipplei infection"}}}
+{"case_id":779,"status":"ok","answers":{"dx_mcq4":{"choice":"Pulmonary large-cell neuroendocrine carcinoma (LCNEC), stage cT4N2M0 (Stage IIIB)"}}}
+{"case_id":780,"status":"ok","answers":{"dx_mcq4":{"choice":"Left atrial appendage occluder device embolization with secondary mitral valve damage and acute hemodynamic compromise"}}}
+{"case_id":781,"status":"ok","answers":{"dx_mcq4":{"choice":"Pachyonychia congenita type 6a (PC-k6a)"}}}
+{"case_id":782,"status":"ok","answers":{"dx_mcq4":{"choice":"Anti-DPPX encephalitis"}}}
+{"case_id":783,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute coronary artery air embolism following CT-guided percutaneous lung biopsy"}}}
+{"case_id":784,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 pneumonia with acute respiratory distress syndrome (ARDS)"}}}
+{"case_id":785,"status":"ok","answers":{"dx_mcq4":{"choice":"Fontan Failure with significant energy loss in the Fontan circulation pathway"}}}
+{"case_id":786,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital myasthenic syndrome"}}}
+{"case_id":787,"status":"ok","answers":{"dx_mcq4":{"choice":"KMT5B-related neurodevelopmental disorder caused by a novel heterozygous frameshift variant c.438_439ins[TCTT; KT192064.1:1_310] in the KMT5B gene"}}}
+{"case_id":788,"status":"ok","answers":{"dx_mcq4":{"choice":"Cervical hematoma compressing the trachea"}}}
+{"case_id":789,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent or metastatic gastric adenocarcinoma (diffuse type), likely involving the liver and ascending colon"}}}
+{"case_id":790,"status":"ok","answers":{"dx_mcq4":{"choice":"Müllerian cyst (serous cystadenoma)"}}}
+{"case_id":791,"status":"ok","answers":{"dx_mcq4":{"choice":"Titinopathy (TTN-related myopathy)"}}}
+{"case_id":792,"status":"ok","answers":{"dx_mcq4":{"choice":"Lung adenocarcinoma with EML4-ALK fusion and acquired NCOA4-RET fusion"}}}
+{"case_id":793,"status":"ok","answers":{"dx_mcq4":{"choice":"Trigeminal neuralgia secondary to dural arteriovenous fistula"}}}
+{"case_id":794,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary localized lacrimal sac amyloidosis"}}}
+{"case_id":795,"status":"ok","answers":{"dx_mcq4":{"choice":"Subarachnoid hemorrhage with multiple intracerebral hemorrhages"}}}
+{"case_id":796,"status":"ok","answers":{"dx_mcq4":{"choice":"Cytomegalovirus-induced duodenal ulcer in an AIDS patient"}}}
+{"case_id":797,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Mycobacterium tuberculosis infection"}}}
+{"case_id":798,"status":"ok","answers":{"dx_mcq4":{"choice":"Infrapositioned implant in maxillary left central incisor region with associated soft tissue deficiency (Class IVa according to Zuchelli classification)"}}}
+{"case_id":799,"status":"ok","answers":{"dx_mcq4":{"choice":"Multidrug-resistant Gram-negative bacterial pneumonia (likely due to blaNDM-1 and blaTEM-producing pathogen)"}}}
+{"case_id":800,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic Lyme Disease (Neuroborreliosis)"}}}
+{"case_id":801,"status":"ok","answers":{"dx_mcq4":{"choice":"Secondary parkinsonism induced by mercury intoxication"}}}
+{"case_id":802,"status":"ok","answers":{"dx_mcq4":{"choice":"ALK-positive advanced lung adenocarcinoma with transformation to small cell lung cancer"}}}
+{"case_id":803,"status":"ok","answers":{"dx_mcq4":{"choice":"Hypertrophic cardiomyopathy-related left ventricular pseudoaneurysm"}}}
+{"case_id":804,"status":"ok","answers":{"dx_mcq4":{"choice":"Fulminant giant cell myocarditis"}}}
+{"case_id":805,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent Clostridioides difficile infection (rCDI) with chronic lymphocytic leukemia (CLL)"}}}
+{"case_id":806,"status":"ok","answers":{"dx_mcq4":{"choice":"Brittle cornea syndrome"}}}
+{"case_id":807,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated mucormycosis with hepatic abscess"}}}
+{"case_id":808,"status":"ok","answers":{"dx_mcq4":{"choice":"Pulmonary Aspergillosis caused by Aspergillus quadrilineatus"}}}
+{"case_id":809,"status":"ok","answers":{"dx_mcq4":{"choice":"Pseudohypoglycemia secondary to PEG-rhG-CSF administration in a patient with small cell lung cancer"}}}
+{"case_id":810,"status":"ok","answers":{"dx_mcq4":{"choice":"Pulmonary coinfection with Cedecea lapagei and Aspergillus sydowii"}}}
+{"case_id":811,"status":"ok","answers":{"dx_mcq4":{"choice":"Fournier's gangrene caused by Clostridium ramosum infection"}}}
+{"case_id":812,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary leiomyosarcoma of the breast"}}}
+{"case_id":813,"status":"ok","answers":{"dx_mcq4":{"choice":"HIV-associated immunodeficiency-related multiple malignancies"}}}
+{"case_id":814,"status":"ok","answers":{"dx_mcq4":{"choice":"Florid cemento-osseous dysplasia (FCOD)"}}}
+{"case_id":815,"status":"ok","answers":{"dx_mcq4":{"choice":"Pityriasis rubra pilaris (PRP) with secondary Kaposi's varicelliform eruption (KVE) and methicillin-resistant Staphylococcus aureus (MRSA) infections"}}}
+{"case_id":816,"status":"ok","answers":{"dx_mcq4":{"choice":"Hemophagocytic Lymphohistiocytosis (HLH)"}}}
+{"case_id":817,"status":"ok","answers":{"dx_mcq4":{"choice":"Congenital Hemihyperplasia with laryngeal anomalies"}}}
+{"case_id":818,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Strongyloides stercoralis infection with Syndrome of Inappropriate Anti-diuretic Hormone Secretion (SIADH)"}}}
+{"case_id":819,"status":"ok","answers":{"dx_mcq4":{"choice":"Segmental arterial mediolysis"}}}
+{"case_id":820,"status":"ok","answers":{"dx_mcq4":{"choice":"Traumatic hemopneumothorax with pulmonary hemorrhage"}}}
+{"case_id":821,"status":"ok","answers":{"dx_mcq4":{"choice":"Tuberous sclerosis complex (TSC)-associated renal lesion"}}}
+{"case_id":822,"status":"ok","answers":{"dx_mcq4":{"choice":"Pheochromocytoma presenting as left adrenal incidentaloma with diffuse alveolar hemorrhage"}}}
+{"case_id":823,"status":"ok","answers":{"dx_mcq4":{"choice":"Indapamide-induced bilateral ciliary effusion and secondary angle closure"}}}
+{"case_id":824,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary anterior mediastinum mucinous adenocarcinoma with HER-2 mutation"}}}
+{"case_id":825,"status":"ok","answers":{"dx_mcq4":{"choice":"Mycobacterium marinum infection"}}}
+{"case_id":826,"status":"ok","answers":{"dx_mcq4":{"choice":"Nephrostomy catheter misplacement into the inferior vena cava with subsequent catheter-related thrombosis"}}}
+{"case_id":827,"status":"ok","answers":{"dx_mcq4":{"choice":"Varicella-zoster virus (VZV) meningoencephalitis"}}}
+{"case_id":828,"status":"ok","answers":{"dx_mcq4":{"choice":"Idiopathic Systemic Capillary Leak Syndrome (ISCLS) triggered by COVID-19 infection"}}}
+{"case_id":829,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent hepatic cystic echinococcosis (Echinococcus granulosus)"}}}
+{"case_id":830,"status":"ok","answers":{"dx_mcq4":{"choice":"Septic shock with myocarditis"}}}
+{"case_id":831,"status":"ok","answers":{"dx_mcq4":{"choice":"Crossed aphasia due to right middle cerebral artery infarction"}}}
+{"case_id":832,"status":"ok","answers":{"dx_mcq4":{"choice":"Inflammatory pseudotumor of the caudate lobe of the liver caused by fish bone foreign body"}}}
+{"case_id":833,"status":"ok","answers":{"dx_mcq4":{"choice":"Ischemic stroke with extensive posterior circulation involvement"}}}
+{"case_id":834,"status":"ok","answers":{"dx_mcq4":{"choice":"Dyke-Davidoff-Masson Syndrome (DDMS)"}}}
+{"case_id":835,"status":"ok","answers":{"dx_mcq4":{"choice":"Severe descending thoracic aortic coarctation"}}}
+{"case_id":836,"status":"ok","answers":{"dx_mcq4":{"choice":"Retroperitoneal hemorrhage secondary to L3 vertebral fracture"}}}
+{"case_id":837,"status":"ok","answers":{"dx_mcq4":{"choice":"Secondary Budd-Chiari syndrome caused by compression of suprahepatic inferior vena cava due to bile accumulation in liver caudate lobe"}}}
+{"case_id":838,"status":"ok","answers":{"dx_mcq4":{"choice":"Post-infectious (COVID-19) new-onset asthma"}}}
+{"case_id":839,"status":"ok","answers":{"dx_mcq4":{"choice":"Dengue virus serotype 1 infection complicated by rhabdomyolysis"}}}
+{"case_id":840,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant hepatic hemangioma"}}}
+{"case_id":841,"status":"ok","answers":{"dx_mcq4":{"choice":"TRIOBP-related deafness and neurodevelopmental disorder"}}}
+{"case_id":842,"status":"ok","answers":{"dx_mcq4":{"choice":"Spinal subdural hematoma (SSDH) secondary to tenecteplase treatment"}}}
+{"case_id":843,"status":"ok","answers":{"dx_mcq4":{"choice":"Academic anxiety disorder specifically related to thesis writing"}}}
+{"case_id":844,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary hepatic neuroendocrine tumor (PHNET), Grade 2"}}}
+{"case_id":845,"status":"ok","answers":{"dx_mcq4":{"choice":"Sinus of Valsalva aneurysm with right coronary artery compression"}}}
+{"case_id":846,"status":"ok","answers":{"dx_mcq4":{"choice":"Traumatic hemorrhage (gluteal hematoma) complicating anticoagulant therapy"}}}
+{"case_id":847,"status":"ok","answers":{"dx_mcq4":{"choice":"Quincke's disease (isolated angioedema of the uvula) secondary to Entresto (Valsartan/Sacubitril) use"}}}
+{"case_id":848,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated tuberculosis (miliary TB)"}}}
+{"case_id":849,"status":"ok","answers":{"dx_mcq4":{"choice":"Kimura disease"}}}
+{"case_id":850,"status":"ok","answers":{"dx_mcq4":{"choice":"Tacrolimus-induced encephalopathy"}}}
+{"case_id":851,"status":"ok","answers":{"dx_mcq4":{"choice":"Hemolytic anemia following percutaneous coronary intervention (PCI)"}}}
+{"case_id":852,"status":"ok","answers":{"dx_mcq4":{"choice":"Pseudohypoaldosteronism type II (PHAII) with associated sensory neuronopathy due to KLHL3 gene mutation (c.1582C > T, p.(Arg528Cys))"}}}
+{"case_id":853,"status":"ok","answers":{"dx_mcq4":{"choice":"Area postrema syndrome associated with systemic lupus erythematosus (SLE)"}}}
+{"case_id":854,"status":"ok","answers":{"dx_mcq4":{"choice":"Autosomal dominant Alport syndrome"}}}
+{"case_id":855,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated Listeria monocytogenes infection (meningoencephalitis, endocarditis, and sepsis)"}}}
+{"case_id":856,"status":"ok","answers":{"dx_mcq4":{"choice":"Epileptic encephalopathy with polymorphic seizures, resistant form"}}}
+{"case_id":857,"status":"ok","answers":{"dx_mcq4":{"choice":"Portopulmonary Hypertension due to idiopathic non-cirrhotic portal hypertension"}}}
+{"case_id":858,"status":"ok","answers":{"dx_mcq4":{"choice":"Thoracic splenosis"}}}
+{"case_id":859,"status":"ok","answers":{"dx_mcq4":{"choice":"Hyaluronic acid filler-induced systemic complications (respiratory failure and encephalopathy)"}}}
+{"case_id":860,"status":"ok","answers":{"dx_mcq4":{"choice":"Chronic post-traumatic pseudochylothorax"}}}
+{"case_id":861,"status":"ok","answers":{"dx_mcq4":{"choice":"IBD-associated airways disease and inflammatory bronchiectasis"}}}
+{"case_id":862,"status":"ok","answers":{"dx_mcq4":{"choice":"Infliximab-induced interstitial lung disease"}}}
+{"case_id":863,"status":"ok","answers":{"dx_mcq4":{"choice":"Allergic bronchopulmonary aspergillosis (ABPA)"}}}
+{"case_id":864,"status":"ok","answers":{"dx_mcq4":{"choice":"Vaping-associated lung injury (EVALI) or inhalation-induced lung injury"}}}
+{"case_id":865,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 pneumonia with pulmonary artery pseudoaneurysm"}}}
+{"case_id":866,"status":"ok","answers":{"dx_mcq4":{"choice":"Accelerated pulmonary nodulosis with bilateral pneumothoraces in rheumatoid arthritis"}}}
+{"case_id":867,"status":"ok","answers":{"dx_mcq4":{"choice":"Type I cystic pleuropulmonary blastoma (PPB)"}}}
+{"case_id":868,"status":"ok","answers":{"dx_mcq4":{"choice":"Intralobar Pulmonary Sequestration"}}}
+{"case_id":869,"status":"ok","answers":{"dx_mcq4":{"choice":"Extranodal marginal zone lymphoma (EMZL) of the pleura"}}}
+{"case_id":870,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute schistosomiasis (Katayama fever) due to Schistosoma mansoni"}}}
+{"case_id":871,"status":"ok","answers":{"dx_mcq4":{"choice":"Renal Cell Carcinoma"}}}
+{"case_id":872,"status":"ok","answers":{"dx_mcq4":{"choice":"M0 Castration-Resistant Prostate Cancer (CRPC)"}}}
+{"case_id":873,"status":"ok","answers":{"dx_mcq4":{"choice":"Clear-cell renal cell carcinoma with genomically distinct local recurrence"}}}
+{"case_id":874,"status":"ok","answers":{"dx_mcq4":{"choice":"Prostate cancer, clinical stage T3, ISUP Grade 2"}}}
+{"case_id":875,"status":"ok","answers":{"dx_mcq4":{"choice":"Heterotopic pancreas in the distal esophagus"}}}
+{"case_id":876,"status":"ok","answers":{"dx_mcq4":{"choice":"Disseminated tuberculosis"}}}
+{"case_id":877,"status":"ok","answers":{"dx_mcq4":{"choice":"Diffuse type of liver metastasis from renal cell carcinoma"}}}
+{"case_id":878,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced liver injury (DILI) from herbal supplement"}}}
+{"case_id":879,"status":"ok","answers":{"dx_mcq4":{"choice":"Kaposi’s sarcoma"}}}
+{"case_id":880,"status":"ok","answers":{"dx_mcq4":{"choice":"Leukocytoclastic vasculitis secondary to inflammatory bowel disease"}}}
+{"case_id":881,"status":"ok","answers":{"dx_mcq4":{"choice":"Submucosal hemangioma of the colon"}}}
+{"case_id":882,"status":"ok","answers":{"dx_mcq4":{"choice":"Sporadic (mismatch repair–proficient) cecal adenocarcinoma"}}}
+{"case_id":883,"status":"ok","answers":{"dx_mcq4":{"choice":"Lanthanum-induced gastric polyposis"}}}
+{"case_id":884,"status":"ok","answers":{"dx_mcq4":{"choice":"IgG4-related disease"}}}
+{"case_id":885,"status":"ok","answers":{"dx_mcq4":{"choice":"Cecal adenocarcinoma with malignant bowel obstruction and hepatic metastases"}}}
+{"case_id":886,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute myeloid leukemia with extramedullary infiltration (myeloid sarcoma)"}}}
+{"case_id":887,"status":"ok","answers":{"dx_mcq4":{"choice":"Q fever (Coxiella burnetti infection)"}}}
+{"case_id":888,"status":"ok","answers":{"dx_mcq4":{"choice":"Hepatic AL (light-chain) amyloidosis"}}}
+{"case_id":889,"status":"ok","answers":{"dx_mcq4":{"choice":"Acute-on-chronic nonalcoholic steatohepatitis (NASH)"}}}
+{"case_id":890,"status":"ok","answers":{"dx_mcq4":{"choice":"Silicone-induced granulomatous hepatitis"}}}
+{"case_id":891,"status":"ok","answers":{"dx_mcq4":{"choice":"Low-grade follicular lymphoma (FL), a peripheral B-cell non-Hodgkin's lymphoma"}}}
+{"case_id":892,"status":"ok","answers":{"dx_mcq4":{"choice":"Glycogen storage disease type IX (PHKG2 deficiency)"}}}
+{"case_id":893,"status":"ok","answers":{"dx_mcq4":{"choice":"ALK-rearranged lung adenocarcinoma with SCLC-like transformation in metastatic lesions"}}}
+{"case_id":894,"status":"ok","answers":{"dx_mcq4":{"choice":"Primary basaloid squamous cell carcinoma of the lung"}}}
+{"case_id":895,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic non-small cell lung cancer (NSCLC)"}}}
+{"case_id":896,"status":"ok","answers":{"dx_mcq4":{"choice":"EGFR-mutant non-small cell lung cancer (NSCLC) with T790M mutation and CNS metastases"}}}
+{"case_id":897,"status":"ok","answers":{"dx_mcq4":{"choice":"Drug-induced interstitial lung disease (EGFR-TKI-related)"}}}
+{"case_id":898,"status":"ok","answers":{"dx_mcq4":{"choice":"ALK-positive lung adenocarcinoma"}}}
+{"case_id":899,"status":"ok","answers":{"dx_mcq4":{"choice":"Immune checkpoint inhibitor-induced ANCA-associated vasculitis"}}}
+{"case_id":900,"status":"ok","answers":{"dx_mcq4":{"choice":"Elastofibroma dorsi"}}}
+{"case_id":901,"status":"ok","answers":{"dx_mcq4":{"choice":"DICER1 Syndrome"}}}
+{"case_id":902,"status":"ok","answers":{"dx_mcq4":{"choice":"COVID-19 pneumonia in an asymptomatic patient"}}}
+{"case_id":903,"status":"ok","answers":{"dx_mcq4":{"choice":"Stage IV lung adenocarcinoma with EGFR mutation (exon 19 deletion, T790M, and C797S mutations)"}}}
+{"case_id":904,"status":"ok","answers":{"dx_mcq4":{"choice":"Histologic transformation of EGFR mutant lung adenocarcinoma to squamous cell carcinoma"}}}
+{"case_id":905,"status":"ok","answers":{"dx_mcq4":{"choice":"Thymic hyperplasia following treatment of Cushing's disease with concurrent primary hyperparathyroidism as part of Multiple Endocrine Neoplasia type 1"}}}
+{"case_id":906,"status":"ok","answers":{"dx_mcq4":{"choice":"MET-driven advanced lung cancer with treatment-emergent resistance mutations"}}}
+{"case_id":907,"status":"ok","answers":{"dx_mcq4":{"choice":"Giant cell (sarcomatoid) carcinoma of the lung (metastatic)"}}}
+{"case_id":908,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic EGFR-mutant non-small cell lung cancer (adenocarcinoma) with acquired resistance mutations (T790M and G724S)"}}}
+{"case_id":909,"status":"ok","answers":{"dx_mcq4":{"choice":"Metastatic non-small cell lung cancer (adenocarcinoma) with high PD-L1 expression"}}}
+{"case_id":910,"status":"ok","answers":{"dx_mcq4":{"choice":"Stage IV lung adenocarcinoma with MET copy number gain"}}}
+{"case_id":911,"status":"ok","answers":{"dx_mcq4":{"choice":"MET Exon 14 Skipping Mutation-positive Sarcomatoid Non-Small-Cell Lung Cancer"}}}
+{"case_id":912,"status":"ok","answers":{"dx_mcq4":{"choice":"Stage IV lung adenocarcinoma with EGFR mutation and MET amplification"}}}
+{"case_id":913,"status":"ok","answers":{"dx_mcq4":{"choice":"Recurrent/advanced lung adenocarcinoma with MET exon 13-15 fusion"}}}
+{"case_id":914,"status":"ok","answers":{"dx_mcq4":{"choice":"Non-small cell lung cancer with acquired EGFR L861R mutation"}}}
+{"case_id":915,"status":"ok","answers":{"dx_mcq4":{"choice":"ALK-positive lung adenocarcinoma"}}}

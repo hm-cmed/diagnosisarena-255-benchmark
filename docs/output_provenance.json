@@ -1,0 +1,206 @@
+[
+  {
+    "published_path": "source/raw/pilot_A.jsonl",
+    "original_sha256": "b6dba164e12c6648305f6d4c5473657b3c08b2987efdf6947875641b23588d82",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/pilot_B.jsonl",
+    "original_sha256": "e899e68e11ef383375d24d4e44886a9a744d880edc9ba8acd34c81b1a743536f",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/pilot_C.jsonl",
+    "original_sha256": "974efec5b10f9b5ec9d0995a333337667e9cf15cc70c0beb2c69933a4550d3e9",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_gemini_choice.jsonl",
+    "original_sha256": "9bb45b291b4ec51d266b0a0017891cdc021631bf25219c1177d62569f3ebb01d",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_gemini_noul.jsonl",
+    "original_sha256": "a51e051da14c8c219cb05a0e6cbb298591e5cb7da7e16c6b308cc17459931fe5",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_openai_choice.jsonl",
+    "original_sha256": "7a36a1a2e9b012f10736e89bdda12d2ba188a462fa0b0697ef58e613883c568d",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_openai_noul.jsonl",
+    "original_sha256": "1d3154819714616f731d6342c3d4953bcaacf1527ddccd3e96afb30053671183",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_clef_hosted_choice.jsonl",
+    "original_sha256": "60e0bd9d55ef99beae9f7218b438495b8f0aafcf585a09d28ec25491e7f3cf85",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_clef_hosted_noul.jsonl",
+    "original_sha256": "723ad3399cd14808e1dd96adfcf08969e43ca610c98ede41004d3f9e466b3b46",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_local_clef_choice.jsonl",
+    "original_sha256": "0fe743803022fb4e404088e0937eca803c384c8ecd96f6308e6ef0c39d1c0031",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_local_clef_noul.jsonl",
+    "original_sha256": "f9b80e0c8eeca5fd6adedc0283eb6604ac06c401061213b89dedd0cce437588d",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_local_d1_choice.jsonl",
+    "original_sha256": "7d4b7e20cdbbf221250b37abab43689a9d7a25eb04712f6942ac938db4e9ff58",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_local_d1_noul.jsonl",
+    "original_sha256": "01adb74c96518af6e9bce51a31e2400af2baddf3d0cf1b298d0605eeb5b94796",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_glide_choice.jsonl",
+    "original_sha256": "e89a464b43ce031fb6526433fb744c9485832988372836c69a432ce541749a2f",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_glide_noul.jsonl",
+    "original_sha256": "13d52125fb32da30a73b805bed8a686845b0ef25f6321b902ef9c440a21ec445",
+    "records": 918,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_drex_choice.jsonl",
+    "original_sha256": "2c15d8e30d6a8c5b406cc652742f27b9f675ea7b213afdd104b4e97751b9c3ed",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_drex_noul.jsonl",
+    "original_sha256": "ffe057bfa179e3a7da816c95c71f7b7c9f76374bee41bf065a3622a35f6ad1a6",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_liquid_choice.jsonl",
+    "original_sha256": "69e7b9b55dab2b48acb73ba0a043f104e42c2ef219c8efef45b4208c8bae4ffa",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_liquid_noul.jsonl",
+    "original_sha256": "941c49f9436b8303ea5ef14c7a8bdbf0bc07e6dd0f9c73bc8a3807f4b37150f6",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_celeris_choice.jsonl",
+    "original_sha256": "c70a07d8866a489b1b2188d5adfade4e82ca1d7faf60478f1acc4686580540b5",
+    "records": 917,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_celeris_noul.jsonl",
+    "original_sha256": "9bb8f8c0e9a680bc289a5b9373c00686e77311af0af57ab4962a0ce521d17f28",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_microsoft_choice.jsonl",
+    "original_sha256": "41bb4e06afa05de3fbccb2ad878df30187e2f72ee4b8fab827aa6ec13eac8e47",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/E_microsoft_noul.jsonl",
+    "original_sha256": "ad0448e43b87698029b900fa02324d9ca486409274e595cea8cf6350cd520d43",
+    "records": 917,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_gpt_D1.jsonl",
+    "original_sha256": "5b201beffa991105402afe2871e0d7d8a0c61e0a419f5ebcb44d0d29e28cd387",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_gpt_D2.jsonl",
+    "original_sha256": "45236d1d2420ba97b0b7173ac0e2fcbf183a05ce49020c593a38cd7adabef967",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_claude_D1.jsonl",
+    "original_sha256": "890f68dc4eaba0420b22f24ef5bf007099e01c6eaf2ba2f21813310f0f5dcdc4",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_claude_D2.jsonl",
+    "original_sha256": "f27840f38f0e70f0db6eafe37dc6fc81361d2cea05d7dd928f888ff86065f96b",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_gemini_D1.jsonl",
+    "original_sha256": "5e6102d115c83c7d5e74273ec0f321009fd29fbb14933f2e4e834226230d31f0",
+    "records": 919,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_gemini_D2.jsonl",
+    "original_sha256": "f500a65fee603d9da0fdad986ad72c47f73f306c1b3d196e676f433238f00c5c",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_local_qwen25_7b_D1.jsonl",
+    "original_sha256": "ef37e1cf7310632b0997049a18cae1707d79190b29aca3c1c731579ab2c858e8",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_local_qwen25_3b_D1.jsonl",
+    "original_sha256": "df5e2ff3b3a1d87dd7411200b4fbaade0bbf27caf16cbcd7f0226424ec1428f7",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_local_qwen3_4b_D1.jsonl",
+    "original_sha256": "a3d39b4d1abf9b7f13787662ae6194b18b353a419a783f6b73c28e33c418d8c4",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_local_gemma3_4b_D1.jsonl",
+    "original_sha256": "636f471bf22a43572478629102b1025e5efc258a77818f5477688a45624fbbc4",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  },
+  {
+    "published_path": "source/raw/D_local_medgemma_4b_D1.jsonl",
+    "original_sha256": "32af1f4969e6c351ba2688f723d3c37f676f4dc4159809ca21be8cecea1a9406",
+    "records": 915,
+    "transformation": "scoring-field allowlist; scoring values and generative response_text unchanged"
+  }
+]
