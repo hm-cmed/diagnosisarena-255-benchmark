@@ -1,6 +1,6 @@
 # DiagnosisArena-255 benchmark resource
 
-Version **1.0.0**, released **6 December 2026**.
+Version **1.0.1**, released **6 December 2026**.
 
 Research materials for *Decision Models Versus Generative Large Language Models
 for Differential Diagnosis Over a Fixed 255-Category List: Paired Benchmark Evaluation*,
@@ -87,7 +87,7 @@ not include the earlier internal hardware-cost scenarios or unpublished drafts.
 
 ## Versioning, attribution and reuse
 
-Mapping **v1** is the study's diagnostic mapping version; release **v1.0.0** is this
+Mapping **v1** is the study's diagnostic mapping version; release **v1.0.1** is this
 repository's packaging version. They are distinct. Cite the pinned release and
 the original DiagnosisArena paper; use [CITATION.cff](CITATION.cff) for authorship.
 The [MIT license](LICENSE) and [source notices](THIRD_PARTY_NOTICES.md) explain scope.

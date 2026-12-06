@@ -1,5 +1,5 @@
 {
-  "release": "v1.0.0",
+  "release": "v1.0.1",
   "date": "2026-12-06",
   "files": [
     {
@@ -13,44 +13,74 @@
       "sha256": "b7f79c33620b38b095cddc5eb58ab685110cb1197000d8b0d0140aa279346398"
     },
     {
+      "path": "CHANGELOG.md",
+      "bytes": 465,
+      "sha256": "c3c3375d6eea20d8305a71bfb1972fa503c7432d1253750bcbf4e76ae069372f"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 728,
+      "sha256": "f50f1536bed532b418b4bdfd6910007cf98e3ff86ea162b12ed64b95154c35e2"
+    },
+    {
+      "path": "KS_subset_case_masks.csv",
+      "bytes": 7245,
+      "sha256": "068060c6a1e0483db76f1284cc17369edc069c2807bad321ac8e07f109e95eba"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1109,
+      "sha256": "9452ff84dc155acb5c297ae3bc346b31d539c335c94814820763604873798972"
+    },
+    {
+      "path": "LICENSES/DiagnosisArena-MIT.txt",
+      "bytes": 1067,
+      "sha256": "7df4499f13af3f744f51256e5b947bf23c78db7382c0d62552e6e94b4277c679"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5594,
+      "sha256": "d6255898d5f0dfd946ddfa1e34b177ecae6daf365afe7e33d0510f210aa806de"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1178,
+      "sha256": "c163be5905e5941a3f74e13c7bf4806829a6db88c3992eb54ec779e26227d8fc"
+    },
+    {
       "path": "arm_labels.json",
       "bytes": 2341,
       "sha256": "4d449270aa261c7fe13f32c30e098511c45ff08c668aeca3065e78253c5b31c9"
     },
     {
       "path": "audited_results/calibration_bins.json",
-      "bytes": 15826,
-      "sha256": "62fc0bef646965e829543ecfb6cc82a96be78fa27cd241891281b8206c643006"
+      "bytes": 15119,
+      "sha256": "143c0154213b61cf9464f0cfc5ea7a14bc9f528c7ee535403a4158d0a457fffd"
     },
     {
       "path": "audited_results/extra.json",
-      "bytes": 23923,
-      "sha256": "ebcbb7ad76860a56f8f5bfa90ecbbfdafd9e0eeb4e1dd9c47084d2ba6c3f2e76"
+      "bytes": 22857,
+      "sha256": "2599c16679e0a4700db1cc2a2180513d040a0dc3b2750116ab45d22c29b84a8f"
     },
     {
       "path": "audited_results/metrics.json",
-      "bytes": 83104,
-      "sha256": "c7d9a8068d5a142504601d50f33d9b68900c136c8f3b83a33e110d6f34bd73fb"
+      "bytes": 79971,
+      "sha256": "a1728d66151c441192b5e57058f97da002c9d5fa2baadd06d91c7fcb59e3ac9f"
     },
     {
       "path": "audited_results/paired.json",
-      "bytes": 3489,
-      "sha256": "206e2cf2288780dfcde7ae0b36446553bf398e080ea34460b35d2b3d35eec16c"
-    },
-    {
-      "path": "CITATION.cff",
-      "bytes": 728,
-      "sha256": "2761779775a71b63bc2aba98be216a0ac4decd60321715c25ba3c296c1ec9448"
+      "bytes": 3344,
+      "sha256": "6b3a14eb3b95c870c005027734b39170708d3a02c9333336117ca69054beba53"
     },
     {
       "path": "data/cases.csv",
-      "bytes": 92364,
-      "sha256": "d0f89f854bf7baab1a4f5cb832cb617ed4303491c46ec8724cae7134cb254fc1"
+      "bytes": 91448,
+      "sha256": "a7e11b14b1b1ec3efafa9a8de97eb4c2ce3ae15e5bb5237e8248353a41be38bd"
     },
     {
       "path": "data/categories.csv",
-      "bytes": 9787,
-      "sha256": "d55a28e8d0a7664ae8d7a140203b61da2470a83086909c1d6a55cac81c553d49"
+      "bytes": 9531,
+      "sha256": "e7c7ee2a9e8797cb190dccdcecbbb4f9b21bd10cb8d2842dfd1cda54e89d5705"
     },
     {
       "path": "docs/DATA_DICTIONARY.md",
@@ -73,24 +103,14 @@
       "sha256": "16d4b82ad04f5bd07fe6ca50a2ad35424b33fafb907da1cd167bc91cfd4b2e82"
     },
     {
-      "path": "KS_subset_case_masks.csv",
-      "bytes": 8161,
-      "sha256": "71ace81db44f2e59caf13ea68feea2fca906c1dd7a40e9cd43cc85dde9d62be2"
-    },
-    {
-      "path": "LICENSE",
-      "bytes": 1109,
-      "sha256": "9452ff84dc155acb5c297ae3bc346b31d539c335c94814820763604873798972"
-    },
-    {
-      "path": "LICENSES/DiagnosisArena-MIT.txt",
-      "bytes": 1067,
-      "sha256": "7df4499f13af3f744f51256e5b947bf23c78db7382c0d62552e6e94b4277c679"
-    },
-    {
       "path": "prepare_cases.py",
       "bytes": 1720,
       "sha256": "01e13b236931b43efd9e278554aa5674ba26becf48d6ee344b1321810347c1e3"
+    },
+    {
+      "path": "prompts/README.md",
+      "bytes": 1020,
+      "sha256": "d8809f9a43028166ab13c1928711e6a74d130dc707428220c30adc02d65301b7"
     },
     {
       "path": "prompts/decision.py",
@@ -101,16 +121,6 @@
       "path": "prompts/generative.py",
       "bytes": 2104,
       "sha256": "b87171587ad5c46b8bf39e7e28b0403deab269fcbc20a4d9684430cb438cd452"
-    },
-    {
-      "path": "prompts/README.md",
-      "bytes": 1020,
-      "sha256": "d8809f9a43028166ab13c1928711e6a74d130dc707428220c30adc02d65301b7"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5594,
-      "sha256": "1762835e58648e88453c10c274bfaee979b7a46bb602dbd65643898c8046e330"
     },
     {
       "path": "recalculate.py",
@@ -126,11 +136,6 @@
       "path": "rescore_subsets.py",
       "bytes": 4724,
       "sha256": "6711761409ba62a2a8ef4710d0ae3eacd6ac2e44d1fc7fab867b94c91ffa7dad"
-    },
-    {
-      "path": "source/raw/cases.jsonl",
-      "bytes": 209438,
-      "sha256": "a05ddec051b428f502ea5e2144e194e76dee36f1867276826adb022b832163ea"
     },
     {
       "path": "source/raw/D_claude_D1.jsonl",
@@ -191,16 +196,6 @@
       "path": "source/raw/D_local_qwen3_4b_D1.jsonl",
       "bytes": 318998,
       "sha256": "568e6c4095058cf8d12f02d2c526bf443d91d6bfdecdd5b97e9b5f37760de383"
-    },
-    {
-      "path": "source/raw/disease_list_255.json",
-      "bytes": 7523,
-      "sha256": "c0342c0e15742370b525e470809e63a606f15dc50863c22a20b6853ccfc25d83"
-    },
-    {
-      "path": "source/raw/distractor_mapping_chosen_wrong_reconstructed.csv",
-      "bytes": 29825,
-      "sha256": "8e367034faba4f4dcaf6d1bd9d5590a5dcb260ad2d532031e38bf1087c2b81fc"
     },
     {
       "path": "source/raw/E_celeris_choice.jsonl",
@@ -303,9 +298,24 @@
       "sha256": "dcf5c3d01471740cc1680128d267e3b48037e21fcc58de4ac493f5d1e0e3d8d9"
     },
     {
+      "path": "source/raw/cases.jsonl",
+      "bytes": 209438,
+      "sha256": "a05ddec051b428f502ea5e2144e194e76dee36f1867276826adb022b832163ea"
+    },
+    {
+      "path": "source/raw/disease_list_255.json",
+      "bytes": 7523,
+      "sha256": "c0342c0e15742370b525e470809e63a606f15dc50863c22a20b6853ccfc25d83"
+    },
+    {
+      "path": "source/raw/distractor_mapping_chosen_wrong_reconstructed.csv",
+      "bytes": 29466,
+      "sha256": "abc7732758fa894d797a5a0f70262f7d6e8f2d92b444293c1844d65fb06d5c44"
+    },
+    {
       "path": "source/raw/mapping_table.csv",
-      "bytes": 105748,
-      "sha256": "f773c95f9f387bf17df01bbdc6dc47d6fc2654e5837b844e3b67092d9d752f49"
+      "bytes": 104837,
+      "sha256": "d3b72bfee70e90d3d308070efc0b183047a08dc30d958e6c0dd65758519fdb70"
     },
     {
       "path": "source/raw/pilot_A.jsonl",
@@ -329,23 +339,18 @@
     },
     {
       "path": "subset_results/KS_subset_all_33_arms.csv",
-      "bytes": 21414,
-      "sha256": "de7ff9e094fd6700ee8620cae943c21fb10c726b9b1d5115c10bcda20c7842a4"
+      "bytes": 21314,
+      "sha256": "87fff98dfd75b998fbc12e7385885fd9ec4f1a835e979dfd40e376d4d844f39b"
     },
     {
       "path": "subset_results/KS_subset_complete.json",
-      "bytes": 66157,
-      "sha256": "10705bccd39e56e92aba9c1f19fc6628b4d9134f5dd6bf590cc1ce4011e0cc75"
+      "bytes": 63500,
+      "sha256": "251d3804628e101bc8f777e7be3421ebd83b196d62c18d4027aa98141b7ae675"
     },
     {
       "path": "subset_results/KS_subset_paired_comparisons.csv",
-      "bytes": 2312,
-      "sha256": "641626edf94cd9064eab7fc4d9ffc396599051567058084b86913f4b3b4b168d"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 1178,
-      "sha256": "c163be5905e5941a3f74e13c7bf4806829a6db88c3992eb54ec779e26227d8fc"
+      "bytes": 2296,
+      "sha256": "5df3c95a64a44fb7fa50531090f8cbdb664d75fdc7eba158a2015d64c9d73283"
     },
     {
       "path": "verify_release.py",

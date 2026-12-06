@@ -12,7 +12,7 @@ authors:
   - family-names: Shikino
     given-names: Kiyoshi
     orcid: "https://orcid.org/0000-0002-3721-3443"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-06
 url: "https://github.com/hm-cmed/diagnosisarena-255-benchmark"
 repository-code: "https://github.com/hm-cmed/diagnosisarena-255-benchmark"
